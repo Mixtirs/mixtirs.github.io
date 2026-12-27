@@ -1,0 +1,1100 @@
+{
+ "date": "2026-12-19",
+ "date_label": "Saturday, 19 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "A Houthi projectile hit an electricity station in Jazan on Friday, and the group claimed strikes on a Riyadh refinery and the Hawiyah gas plant that Saudi Arabia has not confirmed. In AI, Anthropic said its next Opus model will block LLM pretraining research, while Google, OpenAI and Meta all released new models.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic will block LLM pretraining research, starting with its next Opus model",
+     "date": "18 Dec",
+     "published": "2026-12-18T21",
+     "what": "Anthropic says its next Opus model will block work on LLM pretraining: data, tokenizers, model architectures, optimizers and scaling, at every model size. Blocked requests in its apps fall back to an older Claude model, and the block is visible to the user. Most reinforcement learning work and non-LLM machine learning stay allowed. Since Fable 5.2, it has also been training public models to improve more slowly at this kind of research.",
+     "why": "The aim is to slow AI that speeds up its own development. It matters if you want to build or fine-tune models: Claude will stop helping with the first stage of that work. Anthropic's internal research models do not have these limits.",
+     "source_name": "Anthropic",
+     "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "keywords": [
+      "next Opus model",
+      "pretraining",
+      "at every model size",
+      "fall back to an older Claude model",
+      "improve more slowly"
+     ],
+     "note": "Anthropic gives no release date for the next Opus model. It says the block may also catch some legitimate LLM work."
+    },
+    {
+     "title": "US stocks rise for a third day; Anthropic passes $2 trillion in value",
+     "date": "18 Dec",
+     "published": "2026-12-18T21",
+     "what": "Follow-up (first covered 18 Dec: 17 Dec rally). New: on Friday the Nasdaq rose 1.92% and the S&P 500 rose 1.46%. Anthropic (ANT) jumped 12.78% to a record close of $155.07, worth about $2.07 trillion. Micron fell about 6% after its results.",
+     "why": "CNBC calls it the best three-day run for both indexes since April 2025. Anthropic joins the Nasdaq-100 on Monday 21 Dec, so index funds have to buy it.",
+     "source_name": "CNBC",
+     "source_url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+     "keywords": [
+      "Nasdaq rose 1.92%",
+      "12.78%",
+      "$155.07",
+      "$2.07 trillion",
+      "Monday 21 Dec"
+     ],
+     "note": "CNBC is the source for the index moves. The Anthropic market value comes from secondary market sites."
+    },
+    {
+     "title": "Google launches Gemini Helium, a cheaper everyday model",
+     "date": "18 Dec",
+     "published": "2026-12-18T17",
+     "what": "Gemini Helium replaces Gemini 4 Hydrogen after only five weeks. It costs the same, $1.50 input and $7.50 output per 1M tokens, with a 1M-token context window. Google says it uses over 40% fewer output tokens and cuts live coding costs by up to 30%. It is rolling out in the Gemini app, the API and AI Mode in Search for paid subscribers.",
+     "why": "Fewer tokens at the same price means lower real bills. It is aimed at high-volume work such as coding agents and office tasks.",
+     "source_name": "Google blog",
+     "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "keywords": [
+      "$1.50 input and $7.50 output",
+      "1M-token context window",
+      "over 40% fewer output tokens",
+      "up to 30%"
+     ],
+     "note": "The efficiency and benchmark figures are Google's own."
+    },
+    {
+     "title": "Meta releases Muse Glimmer 1.5, an open 30B model that runs on one PC",
+     "date": "18 Dec",
+     "published": "2026-12-18T17",
+     "what": "Muse Glimmer 1.5 is a 30B open-weight model under Apache 2.0. It takes text, images and video and handles about 1M tokens of context. Meta reports 74.1 on DeepSWE v1.1, up from 4.4 for version 1.0, and says 32 GB of RAM is enough for the full context. Meta also open-sourced muse-inference, a program for running it locally.",
+     "why": "You could download it, run it at home and fine-tune it, with commercial use allowed.",
+     "source_name": "SiliconANGLE",
+     "source_url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
+     "keywords": [
+      "30B open-weight model",
+      "Apache 2.0",
+      "74.1 on DeepSWE v1.1",
+      "32 GB of RAM",
+      "muse-inference"
+     ],
+     "note": "Scores are Meta's own. SiliconANGLE does not name the licence; Apache 2.0 comes from the model card on Hugging Face. Its \"32 gigawatts of RAM\" is an error for gigabytes."
+    },
+    {
+     "title": "OpenAI's GPT-Live-1.2 lets ChatGPT listen, speak and watch video at once",
+     "date": "18 Dec",
+     "published": "2026-12-18T17",
+     "what": "GPT-Live-1.2 is the new default voice model for paid ChatGPT plans, with live camera and screen sharing on iOS and Android. Free and Go users get an audio-only version called Quip. In the API it costs $0.05 per minute, or $0.07 per minute with video.",
+     "why": "Voice assistants can now react to what you show them while they talk. OpenAI warns it can miss fast motion or misread small text.",
+     "source_name": "OpenAI API docs",
+     "source_url": "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+     "keywords": [
+      "GPT-Live-1.2",
+      "live camera and screen sharing",
+      "$0.05 per minute",
+      "$0.07 per minute with video"
+     ],
+     "note": "Benchmark claims differ between reports (SiliconANGLE: best or tied on four tests; others: best on 4 of 5). The limits warning comes from secondary reports."
+    },
+    {
+     "title": "Thinking Machines opens a preview of Inkling Interaction, a real-time voice and video model",
+     "date": "17 Dec",
+     "published": "2026-12-17T18",
+     "what": "Inkling Interaction can listen, speak and follow video or a screen at the same time. It is built on the Inkling 2 family, with about 410B total and 11.6B active parameters. A free playground is open to adults in the US. The API is limited to selected partners, with a waitlist.",
+     "why": "It shows real-time voice and video becoming a main race between AI labs. OpenAI shipped a rival model the next day.",
+     "source_name": "Thinking Machines",
+     "source_url": "https://thinkingmachines.ai/news/inkling-interaction/",
+     "keywords": [
+      "Inkling Interaction",
+      "410B total and 11.6B active",
+      "free playground",
+      "waitlist"
+     ],
+     "note": "The page gives no API price and does not say whether the weights will be released."
+    },
+    {
+     "title": "Google releases an open biomedical search model, EmbeddingGemma for Biomedicine",
+     "date": "Reported 17–18 Dec",
+     "published": "2026-12-17T16",
+     "what": "The open model searches medical images, health records and cell data. Versions under 200 MB run offline. Google says it beat MedSigLIP on 26 of 27 benchmarks.",
+     "why": "Small offline models let hospitals search sensitive data without sending it to the cloud.",
+     "source_name": "The Neuron",
+     "source_url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
+     "keywords": [
+      "medical images, health records and cell data",
+      "under 200 MB run offline",
+      "26 of 27 benchmarks"
+     ],
+     "note": "Taken from a news digest. I did not open Google's own post, and the exact release day and licence were not checked."
+    },
+    {
+     "title": "Mercor confirms some AI customers paused work after a security incident",
+     "date": "Attack late Nov · confirmed 17 Dec",
+     "published": "2026-12-17T15",
+     "what": "Mercor supplies human-made training data to AI labs. Its CEO confirmed that some customers paused \"a small subset\" of projects after the incident. Forbes reported that Google and Anthropic paused work. Anthropic said it had no evidence that its models or customer data were compromised.",
+     "why": "Data suppliers see sensitive details of how top models are trained, so one breach can touch several labs.",
+     "source_name": "TechCrunch",
+     "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+     "keywords": [
+      "Mercor",
+      "paused",
+      "Google and Anthropic",
+      "no evidence"
+     ],
+     "note": "Mercor has not said what happened or what data, if any, was taken."
+    },
+    {
+     "title": "Anthropic in talks to borrow about $17 billion for Nvidia chips",
+     "date": "Reported 16–17 Dec",
+     "published": "2026-12-17T14",
+     "what": "Goldman Sachs, Apollo and Blackstone are discussing the loan of about $17 billion, according to Bloomberg, Reuters and Semafor. It would be the first deal under Nvidia's $500 billion financing plan. Nvidia would stand behind up to 25% of it.",
+     "why": "It shows AI labs paying for computing power with debt, with chip makers sharing the risk.",
+     "source_name": "Semafor",
+     "source_url": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape",
+     "keywords": [
+      "$17 billion",
+      "$500 billion financing plan",
+      "up to 25%"
+     ],
+     "note": "Based on unnamed sources. Talks are at an early stage and a deal is expected in the new year."
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Trump says his ministers have settled their fight over Nvidia chips for China",
+     "date": "18 Dec",
+     "published": "2026-12-18T22",
+     "what": "Follow-up (first covered 18 Dec: Lutnick's Senate hearing). New: Trump says Commerce Secretary Lutnick and Treasury Secretary Bessent met and \"straightened out\" their dispute over AI chip exports to China. Lutnick also says a rule is coming, possibly within a month, that would make chips shut down if they reach China.",
+     "why": "US policy on selling AI chips abroad is still unclear. A forced location check and shutdown would affect every buyer of Nvidia chips, including in the Gulf.",
+     "source_name": "Reuters via US News",
+     "source_url": "https://www.usnews.com/news/us/articles/2026-12-18/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute",
+     "keywords": [
+      "\"straightened out\"",
+      "chips shut down if they reach China",
+      "possibly within a month"
+     ],
+     "note": "No details of the agreed policy were given. The shutdown rule comes from Lutnick's 17 Dec testimony, reported by Fortune."
+    },
+    {
+     "title": "Mitel confirms eight phone-system flaws are being exploited",
+     "date": "Confirmed 17 Dec",
+     "published": "2026-12-18T17",
+     "what": "Follow-up (first covered 27 Nov: five Mitel MiCollab zero-days). New: Mitel now lists eight exploited flaws in MiCollab and MiVoice. The worst scores 9.9, and another at 9.0 works without a login if the attacker has a conference call ID. The fix is MiCollab 10.3 HF1 or later.",
+     "why": "Office phone and meeting systems sit on the network edge and are often patched late.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+     "keywords": [
+      "eight exploited flaws",
+      "9.9",
+      "conference call ID",
+      "MiCollab 10.3 HF1"
+     ],
+     "note": "The source does not say whether the newly listed flaws were attacked before their fixes (zero-day) or after (n-day)."
+    },
+    {
+     "title": "Broadcom patches VMware flaws that could let attackers escape a virtual machine",
+     "date": "Patched 17 Dec",
+     "published": "2026-12-18T16",
+     "what": "Three flaws rated 9.3 affect Workstation and Fusion, and one of them, CVE-2026-149556, also affects ESX. An attacker inside a virtual machine could run code on the host computer. vCenter, Workstation, Fusion and Remote Console also get fixes.",
+     "why": "One host often runs many company servers, so a VM escape can expose all of them.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+     "keywords": [
+      "9.3",
+      "CVE-2026-149556",
+      "run code on the host computer",
+      "VM escape"
+     ],
+     "note": "No exploitation is reported. The article is inconsistent: the headline says four critical flaws, the text says three, after one score was lowered to 8.8. A patch for vCenter 9.0 is still pending."
+    },
+    {
+     "title": "New SUOMIRAT backdoor spreads through fake \"paste this command\" pages",
+     "date": "Reported 18 Dec",
+     "published": "2026-12-18T15",
+     "what": "Elastic found a Windows backdoor, SUOMIRAT, delivered by ClickFix pages on hacked WordPress sites. It includes a worm module that attackers can switch on to spread across shared network folders. On 1 Dec Elastic took over three of its control domains and saw 170 infected addresses in 10 countries.",
+     "why": "The trick relies on people pasting a command themselves. No real website needs you to do that.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+     "keywords": [
+      "SUOMIRAT",
+      "ClickFix",
+      "worm module",
+      "170 infected addresses in 10 countries"
+     ],
+     "note": "Elastic has not seen the worm module used in real attacks."
+    },
+    {
+     "title": "1Password hack began with a fake job interview",
+     "date": "Attack 14–26 Nov · report 17 Dec",
+     "published": "2026-12-18T12",
+     "what": "Follow-up (first covered 27 Nov: backend breach through a hijacked GitHub account). New: a developer ran a \"coding test\" from a fake recruiter on a personal computer on 14 Nov. It stole a GitHub token. On 19 Nov the attacker pushed malicious code live three times in 21 minutes and downloaded customer names, emails and sign-in data. 1Password says encrypted vaults were not taken.",
+     "why": "It is a clear warning for job seekers: never run a recruiter's code on a computer that holds work logins.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+     "keywords": [
+      "fake recruiter",
+      "GitHub token",
+      "three times in 21 minutes",
+      "encrypted vaults were not taken"
+     ],
+     "note": "1Password has not said how many customers were affected. The attacker is not identified. Only its US hosting region was hit."
+    },
+    {
+     "title": "ServiceNow fixes a critical flaw in its AI Platform that may already have been used",
+     "date": "Disclosed 17 Dec",
+     "published": "2026-12-18T11",
+     "what": "CVE-2026-138442 (CVSS 9.3) lets someone without a login escape the script sandbox and run code. ServiceNow has updated the instances it hosts. Companies that host it themselves must install the update.",
+     "why": "Many large companies run IT and HR requests on ServiceNow, so one takeover can expose a lot.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "keywords": [
+      "CVE-2026-138442",
+      "without a login",
+      "must install the update"
+     ],
+     "note": "Sources conflict: the CVE record says limited exploitation was detected before the fix (zero-day), while ServiceNow's own advisory is reported to say it found no evidence of exploitation."
+    },
+    {
+     "title": "SonicWall fixes a critical login bypass in SMA 1000 after suspected attacks",
+     "date": "Disclosed 17–18 Dec",
+     "published": "2026-12-18T10",
+     "what": "CVE-2026-152654 (CVSS 9.8) lets attackers skip login on the management console of SMA 1000 remote-access devices. It affects firmware 12.4.x. The fix is 12.4.3-04052 or later.",
+     "why": "Remote-access devices are a favourite way into company networks.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+     "keywords": [
+      "CVE-2026-152654",
+      "skip login",
+      "12.4.3-04052"
+     ],
+     "note": "SonicWall reports suspected attempts but has not confirmed any customer system was exploited."
+    },
+    {
+     "title": "Critical PingAM login-server flaw is under attack, US agency warns",
+     "date": "KEV 17 Dec",
+     "published": "2026-12-18T09",
+     "what": "CISA added CVE-2026-133146 (CVSS 9.5) to its KEV list. It affects default, self-hosted PingAM servers where self-registration is open, and gives attackers elevated access. US agencies must act by 20 Dec.",
+     "why": "PingAM controls who can sign in to other systems, so a takeover can open many doors at once.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+     "keywords": [
+      "CVE-2026-133146",
+      "self-hosted PingAM",
+      "elevated access",
+      "20 Dec"
+     ],
+     "note": "Ping's advisory is behind a customer login, so no fixed version could be confirmed. Whether it was a zero-day is not stated."
+    },
+    {
+     "title": "Drupal and Barracuda flaws: zero-day use and hidden files confirmed",
+     "date": "Updates 17–18 Dec",
+     "published": "2026-12-18T08",
+     "what": "Follow-up (first covered 18 Dec: both patched 16 Dec). New: Drupal's CVE-2026-154269 appears to have been exploited as a zero-day, with attacks seen the same day as the patch. On Barracuda email gateways, CVE-2026-151754 (also a zero-day) gave attackers root access, and they deleted logs and planted persistent files. Both are now on the KEV list, due 20 Dec.",
+     "why": "For Barracuda, patching alone does not remove an intruder. Devices need to be checked for a past break-in.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+     "keywords": [
+      "CVE-2026-154269",
+      "CVE-2026-151754",
+      "root access",
+      "planted persistent files",
+      "due 20 Dec"
+     ],
+     "note": "The number of victims is not given. The Drupal details come from a separate SecurityWeek report."
+    },
+    {
+     "title": "Hackers use two more flaws in Acronis Backup for cPanel",
+     "date": "CVE records 17 Dec",
+     "published": "2026-12-18T08",
+     "what": "Follow-up (first covered 5 Dec: CVE-2026-87887). New: Acronis confirms targeted attacks using CVE-2026-152070 and CVE-2026-152079, both rated 8.8. They let a low-level local user gain higher rights. The fix is build 1.9.3.1039.",
+     "why": "cPanel runs many shared web hosts, so one cheap account could be used to take over a server.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+     "keywords": [
+      "CVE-2026-152070",
+      "CVE-2026-152079",
+      "1.9.3.1039"
+     ],
+     "note": "Version 1.9.4 has no fix yet, and users are told to move back to 1.9.3. When the attacks began is not stated."
+    },
+    {
+     "title": "LiteLLM flaws can expose AI provider keys",
+     "date": "18 Dec",
+     "published": "2026-12-18T07",
+     "what": "Follow-up (first covered 8 Dec: CVE-2026-145672). New: five more advisories cover LiteLLM, a gateway that connects apps to many AI models. The worst, rated 9.9, lets any user with a valid key obtain the company's real API key. Fixed versions are 1.108.33, 1.112.9, 1.113.7 and 1.114.1.",
+     "why": "Stolen AI keys can run up large bills and expose private prompts.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+     "keywords": [
+      "LiteLLM",
+      "rated 9.9",
+      "real API key",
+      "1.114.1"
+     ],
+     "note": "The new flaws have no CVE numbers, and it is not stated whether they have been exploited."
+    },
+    {
+     "title": "Suspected Iranian hackers use fake Atlantic Council and CBS News sites",
+     "date": "Active since July · reported 18 Dec",
+     "published": "2026-12-18T07",
+     "what": "Security firm Iru found lookalike websites that trick policy experts into installing backdoors on Mac and Windows computers. The fake CBS News site dates from early July and the fake Atlantic Council meeting page from August.",
+     "why": "It targets researchers and former officials who follow Iran, so similar lures could reach experts in the Gulf.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+     "keywords": [
+      "lookalike websites",
+      "Mac and Windows",
+      "policy experts"
+     ],
+     "note": "The link to Iran is a suspicion based mainly on timing. No victims are confirmed."
+    },
+    {
+     "title": "Apache Traffic Server update fixes 39 flaws",
+     "date": "Fixed 15 Dec · reported 18 Dec",
+     "published": "2026-12-18T07",
+     "what": "Versions 9.2.17 and 10.2.2 fix 39 flaws. CVE-2026-150577 and CVE-2026-150543 score 10.0 under CVSS 3.1 but 7.8 under the newer CVSS 4.0. They allow request smuggling and skipping of access rules.",
+     "why": "Big websites use this software to pass traffic to their servers. A flaw there can get around security checks.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+     "keywords": [
+      "39 flaws",
+      "CVE-2026-150577",
+      "CVE-2026-150543",
+      "request smuggling"
+     ],
+     "note": "No exploitation is reported."
+    },
+    {
+     "title": "A Microsoft security scan caused the big Azure outage",
+     "date": "Outage 13–14 Dec · explained 18 Dec",
+     "published": "2026-12-18T06",
+     "what": "An internal security scan triggered a hidden bug in the Host Agent, the program that checks server health. Azure then took storage servers offline to protect data. More than two dozen services were hit, and full recovery took about 18.5 hours.",
+     "why": "It was not an attack. It shows that a routine safety check can bring down a cloud used by thousands of companies.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+     "keywords": [
+      "internal security scan",
+      "Host Agent",
+      "two dozen services",
+      "18.5 hours"
+     ],
+     "note": "The affected regions are not named. A permanent fix is expected by April 2027."
+    },
+    {
+     "title": "Deloitte payroll breach affects about 390,000 people",
+     "date": "Detected 21 Sep · count reported 18 Dec",
+     "published": "2026-12-18T06",
+     "what": "Follow-up (first covered 12 Dec: US employee payroll breach). New: breach notices put the total at about 390,000 people. The data may include birth dates, Social Security numbers and bank details.",
+     "why": "Payroll data is among the most useful for identity theft, and people were told months after detection.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+     "keywords": [
+      "390,000 people",
+      "Social Security numbers",
+      "bank details"
+     ]
+    },
+    {
+     "title": "Crypto thefts reach a record $9 billion in 2026",
+     "date": "Reported 18 Dec",
+     "published": "2026-12-18T06",
+     "what": "TRM Labs says about $9 billion in crypto was stolen this year, more than three times the 2025 total. The $6.36 billion Binance theft in October is about 70% of it. TRM attributes 83% of the losses to North Korea.",
+     "why": "One group of state-backed hackers now drives most crypto theft.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+     "keywords": [
+      "$9 billion",
+      "$6.36 billion Binance theft",
+      "83%",
+      "North Korea"
+     ],
+     "note": "Figures come from one company, TRM Labs, through a SecurityWeek roundup."
+    },
+    {
+     "title": "CISA adds 22 older flaws to its attack list in one go",
+     "date": "16 Dec",
+     "published": "2026-12-16T20",
+     "what": "The list includes F5 BIG-IP, Veeam Service Provider Console, Grafana, Next.js, Apache Tomcat and Argo CD. SecurityWeek says 15 of them match an Italian government list linked to AI-agent hacking campaigns in November.",
+     "why": "AI agents can test many old flaws quickly, so forgotten unpatched systems are now easier targets.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+     "keywords": [
+      "Veeam Service Provider Console",
+      "Next.js",
+      "AI-agent hacking campaigns"
+     ],
+     "note": "Counts differ: the headline says 21 and the sources say 22 were added on 16 Dec. The article I read names only 18 of them. Most are n-days: they were patched long ago."
+    },
+    {
+     "title": "Watchmaker Omega says customer data was stolen",
+     "date": "Attack reportedly 27–29 Nov · disclosed 16 Dec",
+     "published": "2026-12-16T17",
+     "what": "Attackers used a flaw in a third-party module that links Omega's online store to payment providers. They took names, emails, phone numbers and purchase amounts from orders placed between 2017 and 2021. Omega says card details and passwords were not exposed.",
+     "why": "A list of luxury-watch buyers is useful for targeted scams.",
+     "source_name": "BleepingComputer",
+     "source_url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+     "keywords": [
+      "third-party module",
+      "between 2017 and 2021",
+      "card details and passwords were not exposed"
+     ],
+     "note": "Omega has not said how many customers are affected. The attack dates appear in only one secondary report."
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthis hit a second Jazan power site; claim strikes on Riyadh refinery and Hawiyah gas plant",
+     "date": "18 Dec",
+     "published": "2026-12-18T23",
+     "what": "Follow-up (first covered 17 Dec: Jazan power plant hit on 16 Dec). New: the coalition says a Houthi projectile hit an electricity distribution station in Al-Madaya, Jazan. A transformer caught fire and power was cut briefly for some customers, with no injuries. The Houthis also claim strikes on the Riyadh refinery, a Riyadh power station, the Jazan refinery and the Hawiyah gas plant in the Eastern Province.",
+     "why": "Power and energy sites are being targeted again, including one claimed target in the Eastern Province.",
+     "source_name": "Geo News",
+     "source_url": "https://www.geo.tv/latest/695644-houthis-claim-fresh-saudi-energy-strikes-as-fighting-spreads-along-red-sea-coast",
+     "keywords": [
+      "electricity distribution station",
+      "Al-Madaya, Jazan",
+      "Riyadh refinery",
+      "Hawiyah gas plant",
+      "no injuries"
+     ],
+     "note": "Saudi Arabia confirmed only the Jazan station. The refinery and gas plant claims are not independently verified. Euronews Arabic also reports two drones aimed at Riyadh downed at dawn on 18 Dec, but other outlets date them to Thursday evening."
+    },
+    {
+     "title": "UN Security Council fails to agree on a new secretary-general",
+     "date": "18 Dec",
+     "published": "2026-12-18T22",
+     "what": "Members could not pick a successor to António Guterres, whose term ends on 31 Dec. They will choose a caretaker instead. Catherine Pollard, a senior UN official from Guyana, has been put forward, at first for about two months. Members meet again on Monday.",
+     "why": "Reuters says no UN chief has ever reached the end of a term without a replacement. It leaves the UN weaker during several major wars.",
+     "source_name": "Reuters via US News",
+     "source_url": "https://www.usnews.com/news/world/articles/2026-12-18/un-to-pick-caretaker-chief-after-no-deal-on-secretary-general-diplomat-says",
+     "keywords": [
+      "31 Dec",
+      "caretaker",
+      "Catherine Pollard",
+      "about two months"
+     ],
+     "note": "Pollard's name comes from unnamed sources, and her appointment is not agreed yet."
+    },
+    {
+     "title": "Iran claims more tankers burned near Hormuz and offers ships a deadline to comply",
+     "date": "17–18 Dec",
+     "published": "2026-12-18T21",
+     "what": "Follow-up (first covered 18 Dec: record of at least eight tankers hit in 24 hours). New: the IRGC says four tankers exploded in one day, then says two more hit mines near Khasab. Iran's army navy also reports two burning tankers. Iran's strait authority says ships that crossed without permission may get leniency if they act by 31 December. The UKMTO counts 174 crossings in the week to 16 Dec, about 80% below pre-war levels.",
+     "why": "Iran is trying to make its own permits and fees the rule in the strait.",
+     "source_name": "Gulf News",
+     "source_url": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071",
+     "keywords": [
+      "four tankers exploded",
+      "near Khasab",
+      "31 December",
+      "174 crossings",
+      "80% below pre-war levels"
+     ],
+     "note": "The Iranian claims are unverified and may count the same ships twice. US Central Command rejected an earlier mine claim on 13 Dec. The leniency offer is from one outlet, NationPress."
+    },
+    {
+     "title": "Oil ends the week up 6%, with Brent at $90",
+     "date": "18 Dec",
+     "published": "2026-12-18T21",
+     "what": "Follow-up (first covered 18 Dec: Brent near $89). New: Brent settled at about $90.02 on Friday, up 6.2% for the week. US crude (WTI) closed at $81.25. Brent had touched a four-month low of $82.61 earlier in the week.",
+     "why": "Tanker attacks drove the rise. Traders still expect plenty of supply in 2027, which is holding prices back.",
+     "source_name": "EnergyNow",
+     "source_url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/",
+     "keywords": [
+      "$90.02",
+      "6.2%",
+      "$81.25",
+      "four-month low"
+     ],
+     "note": "EnergyNow gives $90.01 and other outlets $90.02."
+    },
+    {
+     "title": "Saudi Arabia and seven other countries condemn Houthi attacks at Berlin meeting",
+     "date": "18 Dec",
+     "published": "2026-12-18T19",
+     "what": "Foreign ministers of Saudi Arabia, Egypt, Pakistan and Turkey met those of France, Germany, Italy and the UK in Berlin. They condemned Houthi attacks on the Kingdom and the siege of Taiz, and called for free shipping through Hormuz and Bab al-Mandab. They plan to meet again in Egypt in early 2027.",
+     "why": "It brings Europe and key regional powers into one group on shipping and on reviving US–Iran talks.",
+     "source_name": "Daily News Egypt",
+     "source_url": "https://africa.dailynewsegypt.com/world-news-today-houthi-lampedusa/",
+     "keywords": [
+      "Berlin",
+      "siege of Taiz",
+      "Hormuz and Bab al-Mandab",
+      "Egypt in early 2027"
+     ],
+     "note": "The full joint statement was not opened."
+    },
+    {
+     "title": "Israeli strike kills two minors in Gaza City; PM says troops will stay",
+     "date": "18 Dec",
+     "published": "2026-12-18T18",
+     "what": "Palestinian sources say an Israeli strike near the Shuja'iyya junction killed two minors and injured several others. Prime Minister Gadi Eisenkot said the same day that troops will stay in Gaza for the foreseeable future.",
+     "why": "It suggests the new Israeli government is not planning a quick withdrawal.",
+     "source_name": "WAFA",
+     "source_url": "https://english.wafa.ps/Pages/Details/177933",
+     "keywords": [
+      "two minors",
+      "Gadi Eisenkot",
+      "foreseeable future"
+     ],
+     "note": "The toll comes from Palestinian sources. No Israeli comment on the strike was found. Al Jazeera calls the victims teenagers. Eisenkot's remark is from a Gulf News headline."
+    },
+    {
+     "title": "Ukraine attacks the Crimean Bridge a week before the holiday truce",
+     "date": "18 Dec",
+     "published": "2026-12-18T12",
+     "what": "Follow-up (first covered 19 Nov: bridge span collapsed). New: Ukraine attacked the Crimean Bridge again overnight, according to its Russian-installed governor. Road traffic stopped, and rail traffic was back by early afternoon. Russia's transport ministry reported no injuries. The same night Russia sent 192 drones at Ukraine, which says it stopped 153.",
+     "why": "Both sides are pressing hard before the first 48-hour truce, due to start on 24 Dec.",
+     "source_name": "Reuters via US News",
+     "source_url": "https://www.usnews.com/news/world/articles/2026-12-18/ukraine-attacks-crimean-bridge-moscow-installed-official-says",
+     "keywords": [
+      "Crimean Bridge",
+      "192 drones",
+      "153",
+      "24 Dec"
+     ],
+     "note": "The damage is unclear. Local channels report five or six hits near the rail arch, which is still standing. The drone count is from Ukraine's air force."
+    },
+    {
+     "title": "Report says Rubio stopped taking Zelensky's calls; Kyiv denies it",
+     "date": "Report 17 Dec · denial 18 Dec",
+     "published": "2026-12-18T11",
+     "what": "Politico, citing unnamed sources, says US Secretary of State Marco Rubio stopped answering Zelensky's calls after he accused Trump of siding with Russia. Zelensky and his office say the story is false. He says his normal contact would be through Ukraine's foreign minister.",
+     "why": "Ukraine depends on US intelligence and air-defence missiles, so a break in relations would matter on the battlefield.",
+     "source_name": "Kyiv Independent",
+     "source_url": "https://kyivindependent.com/weird-story-ukraine-denies-rubio-has-stopped-taking-zelenskys-calls/",
+     "keywords": [
+      "Politico",
+      "stopped answering",
+      "say the story is false"
+     ],
+     "note": "The two accounts contradict each other. I found no on-record comment from Rubio."
+    },
+    {
+     "title": "UN warns of humanitarian catastrophe in Taiz",
+     "date": "17–18 Dec",
+     "published": "2026-12-18T10",
+     "what": "Follow-up (first covered 18 Dec: fighting and shelling in Taiz). New: UN rights chief Volker Türk warns of a \"humanitarian catastrophe\", with about a million people trapped. The UN counts 45 people killed and 172 injured there between August and November. The Houthis say a Saudi air strike on a house in Taiz killed two children and a woman.",
+     "why": "The Houthi siege has cut the main road to Aden, so food, fuel and medicine are running short.",
+     "source_name": "BBC Arabic via Gulf Channels",
+     "source_url": "https://www.gulfchannels.com/664431/",
+     "keywords": [
+      "\"humanitarian catastrophe\"",
+      "a million people trapped",
+      "45 people killed and 172 injured",
+      "siege"
+     ],
+     "note": "The number trapped differs between reports: about 1 million or nearly 1.5 million. Saudi Arabia did not comment on the air strike claim."
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [
+    {
+     "title": "Magnitude 7.2 earthquake shakes Hokkaido, Japan",
+     "date": "18 Dec",
+     "published": "2026-12-18T16",
+     "what": "The quake struck off eastern Hokkaido at 9:55 p.m. local time, about 40 km deep. Shaking reached \"5 Upper\" in the town of Betsukai. Japan expected sea-level changes of under 20 cm and issued no tsunami alert.",
+     "why": "It was strong, but early checks found no confirmed injuries or major damage.",
+     "source_name": "Arab News",
+     "source_url": "https://www.arabnews.com/world/magnitude-72-quake-strikes-off-north-japan-no-tsunami-alert-3017004",
+     "keywords": [
+      "eastern Hokkaido",
+      "about 40 km deep",
+      "\"5 Upper\"",
+      "no tsunami alert"
+     ],
+     "note": "The magnitude is preliminary."
+    },
+    {
+     "title": "At least 15 die as migrant boat hits rocks off Lampedusa, Italy",
+     "date": "18 Dec",
+     "published": "2026-12-18T15",
+     "what": "A rubber boat carrying 49 people from Zuwarah, Libya, struck rocks early on Friday. At least 15 died, including seven children. The coastguard rescued 32 people, and two or three are missing.",
+     "why": "The UN migration agency counts more than 1,200 people dead or missing on this sea route this year.",
+     "source_name": "Daily News Egypt",
+     "source_url": "https://africa.dailynewsegypt.com/world-news-today-houthi-lampedusa/",
+     "keywords": [
+      "49 people",
+      "At least 15 died",
+      "seven children",
+      "more than 1,200"
+     ],
+     "note": "The toll comes from the Italian agency ANSA through this report."
+    },
+    {
+     "title": "Super El Niño is speeding up the rise of CO2 in the air",
+     "date": "Nature explainer 18 Dec",
+     "published": "2026-12-18T14",
+     "what": "Satellite data show CO2 building up almost twice as fast as the average of the past decade since late summer. Researchers blame the record El Niño: heat, drought and fires leave forests and land able to absorb less carbon. They do not blame a jump in fossil-fuel emissions.",
+     "why": "Nature normally removes a large share of our CO2. If that weakens, the planet warms faster.",
+     "source_name": "Phys.org",
+     "source_url": "https://phys.org/news/2026-12-atmospheric-carbon-dioxide-fast-usual.html",
+     "keywords": [
+      "almost twice as fast",
+      "record El Niño",
+      "absorb less carbon"
+     ],
+     "note": "The data were first reported around 6–7 Dec. Nature's 18 Dec article could not be opened. Sources differ on whether the surge began in May or August."
+    },
+    {
+     "title": "Japan's SLIM lander may have found a piece of the Moon's mantle",
+     "date": "17 Dec",
+     "published": "2026-12-17T20",
+     "what": "SLIM studied a 30-centimetre rock, nicknamed \"Dalmatian\", near the Shioli crater in 2024. A new study in Science says its large olivine crystals suggest it came from the Moon's mantle.",
+     "why": "No mantle rock has ever been clearly confirmed. It would help explain how the Moon formed.",
+     "source_name": "martincid.com",
+     "source_url": "https://www.martincid.com/science/slim-dalmatian-lunar-mantle-rock-moon-science/",
+     "keywords": [
+      "SLIM",
+      "\"Dalmatian\"",
+      "olivine",
+      "Moon's mantle"
+     ],
+     "note": "It is not proof: researchers say samples must come back to Earth. The Science paper itself was not opened."
+    },
+    {
+     "title": "Congress overrides Trump's veto of the second Epstein files law",
+     "date": "17 Dec",
+     "published": "2026-12-17T19",
+     "what": "The House voted 415–5 and the Senate 98–1 to make the Epstein Files Transparency Act II law. Trump had vetoed it the night before. It lets victims go to court over records the Justice Department holds back, and survivors filed two lawsuits within hours.",
+     "why": "AP says it is the first veto override of Trump's second term.",
+     "source_name": "NBC News",
+     "source_url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
+     "keywords": [
+      "415–5",
+      "98–1",
+      "two lawsuits",
+      "first veto override"
+     ]
+    },
+    {
+     "title": "Philippine Senate removes Vice President Sara Duterte",
+     "date": "17 Dec",
+     "published": "2026-12-17T12",
+     "what": "Senators voted 15 to 4, with one abstention, to convict her over unexplained wealth and incomplete asset declarations. She loses her office and is barred from public office.",
+     "why": "It ends her plan to run for president in 2028. President Marcos must now nominate a new vice president.",
+     "source_name": "Philstar",
+     "source_url": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote",
+     "keywords": [
+      "15 to 4",
+      "unexplained wealth",
+      "barred from public office",
+      "2028"
+     ],
+     "note": "This is an impeachment verdict, not a criminal conviction."
+    },
+    {
+     "title": "New superconductor works close to the freezing point of water",
+     "date": "16 Dec",
+     "published": "2026-12-16T19",
+     "what": "Three teams report in Nature that a mix of lanthanum, scandium and hydrogen carries electricity with no resistance at about −3°C. The old record, from 2019, was about −23°C. It only works under extreme pressure, around two million times that of the air.",
+     "why": "It moves closer to room-temperature superconductors, which could cut power losses. The huge pressure means no practical use yet.",
+     "source_name": "Science News",
+     "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius",
+     "keywords": [
+      "lanthanum, scandium and hydrogen",
+      "−3°C",
+      "two million times"
+     ],
+     "note": "One team saw signs up to 14°C, but the others did not. The teams' data also suggest different crystal structures."
+    }
+   ]
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [
+    {
+     "title": "Dusky shark \"Beau\" tagged off North Carolina to track an endangered species",
+     "date": "Tagged 8 Dec · announced 17 Dec",
+     "published": "2026-12-17T17",
+     "what": "Research group OCEARCH fitted the shark with a tag that can be detected for 10 years by underwater listening stations along the US coast. Dusky sharks grow very slowly and breed only at about 20 years old.",
+     "why": "Slow growth makes the species easy to overfish. Tracking shows which waters need protection.",
+     "source_name": "FOX Weather",
+     "source_url": "https://foxweather.com/weather-news/endangered-dusky-shark-tagged-north-carolina-coast-ocearch",
+     "keywords": [
+      "OCEARCH",
+      "10 years",
+      "about 20 years old"
+     ]
+    },
+    {
+     "title": "Snail thought extinct is found alive in Tahiti",
+     "date": "Announced 16 Dec",
+     "published": "2026-12-16T13",
+     "what": "London Zoo says a living Partula cytherea was found on Mount Marau in Tahiti. The team was there to return zoo-bred snails to the wild. This year they released 3,763 snails of 11 species and subspecies across French Polynesia.",
+     "why": "The team hopes other Partula snails listed as extinct may also have survived.",
+     "source_name": "London Zoo",
+     "source_url": "https://www.londonzoo.org/zoo-stories/news/rare-snail-thought-be-extinct-rediscovered-wild",
+     "keywords": [
+      "Partula cytherea",
+      "Mount Marau",
+      "3,763 snails"
+     ],
+     "note": "The zoo does not give the exact date of the find or say how many were seen."
+    },
+    {
+     "title": "Taiwan jawbone may be the oldest saltwater crocodile fossil",
+     "date": "16 Dec",
+     "published": "2026-12-16T12",
+     "what": "A piece of lower jaw from Tainan is 400,000 to 800,000 years old, according to a study in Royal Society Open Science. The oldest known until now, from Australia, is 40,000 to 47,000 years old.",
+     "why": "It suggests the world's largest living reptile once lived in Taiwan, then disappeared from there.",
+     "source_name": "Royal Society Open Science",
+     "source_url": "https://royalsocietypublishing.org/rsos/article/13/12/262181/484548/World-s-oldest-saltwater-crocodileWorld-s-oldest",
+     "keywords": [
+      "Tainan",
+      "400,000 to 800,000 years old",
+      "40,000 to 47,000 years old"
+     ],
+     "note": "The species match is tentative because only a fragment survives."
+    },
+    {
+     "title": "Cameras on whale sharks show they feed deep down, not just at the surface",
+     "date": "Reported 12 Dec",
+     "published": "2026-12-12T12",
+     "what": "Cameras carried by whale sharks recorded several ways of feeding, at depths of up to 70 metres and along the seafloor. The study is in Marine Biology.",
+     "why": "Most earlier knowledge came from watching them at the surface, so protection plans may miss deeper feeding areas.",
+     "source_name": "ScienceDaily",
+     "source_url": "https://sciencedaily.com/releases/2026/12/261210215202.htm",
+     "keywords": [
+      "whale sharks",
+      "up to 70 metres",
+      "along the seafloor"
+     ],
+     "note": "The study's exact publication date was not stated in what I read.",
+     "older": true
+    },
+    {
+     "title": "House-cat-sized crocodile relative found in Idaho",
+     "date": "Study 10 Dec",
+     "published": "2026-12-10T12",
+     "what": "Florencechampsa bobsimoni lived about 100 million years ago. It was about three feet long, had long legs and hunted on land. Its closest relatives are from China, Mongolia and Spain. It is partly named after the band Florence + the Machine.",
+     "why": "It is the first of its family found in North America, a sign that animals crossed between continents on land.",
+     "source_name": "SciTechDaily",
+     "source_url": "https://scitechdaily.com/this-100-million-year-old-crocodile-relative-was-nothing-like-todays-crocs/",
+     "keywords": [
+      "Florencechampsa bobsimoni",
+      "100 million years ago",
+      "hunted on land",
+      "first of its family found in North America"
+     ],
+     "older": true
+    }
+   ]
+  }
+ ],
+ "terms": {
+  "pretraining": "The first and most expensive stage of building a language model, when it learns general knowledge from huge amounts of text.",
+  "tokenizers": "The part of a language model that splits text into small pieces (tokens) it can read.",
+  "optimizers": "The maths method that adjusts a model's internal numbers during training so its answers improve.",
+  "reinforcement learning": "Training by reward: the model tries things and is scored, so it learns which actions work.",
+  "Nasdaq-100": "A list of the 100 biggest non-financial companies on the Nasdaq exchange. Many funds automatically buy every company on it.",
+  "DeepSWE": "A test of how well an AI model can fix and write real software on its own. Higher is better.",
+  "playground": "A web page where you can try an AI model directly without writing code.",
+  "MedSigLIP": "An earlier Google AI model that links medical images with text descriptions.",
+  "sandbox": "A locked-down area where code runs so it can't touch the rest of the system. A \"sandbox escape\" breaks out of it.",
+  "GitHub token": "A digital key that lets a program into someone's GitHub account without a password. If stolen, the thief gets the same access.",
+  "encrypted vaults": "The locked files where a password manager keeps your passwords. Without your master password they are unreadable.",
+  "zero-day": "A security flaw that attackers exploit before a fix exists, so even fully updated systems are exposed.",
+  "zero-days": "Security flaws that attackers exploit before a fix exists.",
+  "n-day": "A flaw attacked after its fix is already out. Only systems that haven't installed the update are at risk.",
+  "n-days": "Flaws attacked after their fixes are already out. Only systems that haven't been updated are at risk.",
+  "virtual machine": "A pretend computer running inside a real one. Companies run many on a single powerful server.",
+  "VM escape": "Breaking out of a virtual machine to control the real computer it runs on.",
+  "ESX": "VMware's software for running many virtual servers on one physical machine in a data centre.",
+  "vCenter": "VMware's control panel for managing all of a company's virtual servers.",
+  "backdoor": "Hidden access that lets an attacker return to a computer whenever they want.",
+  "ClickFix": "A scam page that shows a fake error or check and tells you to paste a command, which installs malware.",
+  "worm": "Malware that spreads by itself from one computer to another.",
+  "KEV": "Known Exploited Vulnerabilities: the US government's list of flaws that hackers are confirmed to be using.",
+  "CISA": "The US government agency responsible for cybersecurity.",
+  "root access": "Full control over a device, with no limits.",
+  "cPanel": "A popular control panel for managing websites and shared web hosting.",
+  "request smuggling": "Sending a web request that two servers read differently, so a hidden request slips past security checks.",
+  "Host Agent": "The program on each Azure server that monitors its health and manages it.",
+  "Hawiyah gas plant": "A large Aramco gas-processing plant in the Ghawar area of the Eastern Province.",
+  "transformer": "In a power network, equipment that changes the voltage so electricity can be delivered to homes.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy office that collects and shares reports of attacks on ships.",
+  "Khasab": "A port town in Oman on the Musandam peninsula, next to the Strait of Hormuz.",
+  "Brent": "The main world benchmark price for crude oil.",
+  "WTI": "West Texas Intermediate, the main benchmark price for US crude oil.",
+  "Bab al-Mandab": "The narrow strait between Yemen and Africa that links the Red Sea to the Gulf of Aden.",
+  "Taiz": "A large city in south-west Yemen, held by the recognised government and surrounded by the Houthis.",
+  "caretaker": "Someone who runs an organisation temporarily until a permanent leader is chosen.",
+  "5 Upper": "A level on Japan's shaking scale, which runs from 0 to 7. At this level it is hard to walk and unsecured furniture can fall.",
+  "El Niño": "A natural warming of the tropical Pacific Ocean, every few years, that changes weather worldwide.",
+  "mantle": "The thick layer of rock between a moon's or planet's thin crust and its core.",
+  "olivine": "A green mineral common deep inside rocky planets and moons.",
+  "veto override": "When US Congress passes a law despite the president's refusal. It needs two-thirds of both chambers.",
+  "superconductor": "A material that carries electricity with no loss at all, normally only at very low temperatures.",
+  "superconductors": "Materials that carry electricity with no loss at all, normally only at very low temperatures.",
+  "Partula": "A group of small tropical tree snails from Pacific islands. Many species died out after people introduced a predatory snail."
+ },
+ "radar": [
+  {
+   "title": "Foxconn leak deadline:",
+   "text": "The WhiteArmor gang says it will publish 55 GB of stolen Foxconn files today, 19 Dec, unless it is paid $15 million. Watch whether a real leak appears."
+  },
+  {
+   "title": "UN leadership:",
+   "text": "The Security Council meets again on Monday 21 Dec to try to agree on a caretaker chief before Guterres leaves on 31 Dec."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Anthropic — Anthropic will block LLM pretraining research, starting with",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "name": "CNBC — US stocks rise for a third day; Anthropic passes $2 trillion",
+   "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+  },
+  {
+   "name": "Google blog — Google launches Gemini Helium, a cheaper everyday model",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  {
+   "name": "SiliconANGLE — Meta releases Muse Glimmer 1.5, an open 30B model that runs ",
+   "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/"
+  },
+  {
+   "name": "OpenAI API docs — OpenAI's GPT-Live-1.2 lets ChatGPT listen, speak and watch v",
+   "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2"
+  },
+  {
+   "name": "Thinking Machines — Thinking Machines opens a preview of Inkling Interaction, a ",
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+  },
+  {
+   "name": "The Neuron — Google releases an open biomedical search model, EmbeddingGe",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+  },
+  {
+   "name": "TechCrunch — Mercor confirms some AI customers paused work after a securi",
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+  },
+  {
+   "name": "Semafor — Anthropic in talks to borrow about $17 billion for Nvidia ch",
+   "url": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape"
+  },
+  {
+   "name": "Reuters via US News — Trump says his ministers have settled their fight over Nvidi",
+   "url": "https://www.usnews.com/news/us/articles/2026-12-18/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute"
+  },
+  {
+   "name": "The Hacker News — Mitel confirms eight phone-system flaws are being exploited",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+  },
+  {
+   "name": "The Hacker News — Broadcom patches VMware flaws that could let attackers escap",
+   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+  },
+  {
+   "name": "The Hacker News — New SUOMIRAT backdoor spreads through fake \"paste this comma",
+   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+  },
+  {
+   "name": "The Hacker News — 1Password hack began with a fake job interview",
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+  },
+  {
+   "name": "The Hacker News — ServiceNow fixes a critical flaw in its AI Platform that may",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+  },
+  {
+   "name": "The Hacker News — SonicWall fixes a critical login bypass in SMA 1000 after su",
+   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+  },
+  {
+   "name": "SecurityWeek — Critical PingAM login-server flaw is under attack, US agency",
+   "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
+  },
+  {
+   "name": "SecurityWeek — Drupal and Barracuda flaws: zero-day use and hidden files co",
+   "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+  },
+  {
+   "name": "The Hacker News — Hackers use two more flaws in Acronis Backup for cPanel",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+  },
+  {
+   "name": "The Hacker News — LiteLLM flaws can expose AI provider keys",
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+  },
+  {
+   "name": "The Hacker News — Suspected Iranian hackers use fake Atlantic Council and CBS ",
+   "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+  },
+  {
+   "name": "The Hacker News — Apache Traffic Server update fixes 39 flaws",
+   "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+  },
+  {
+   "name": "SecurityWeek — A Microsoft security scan caused the big Azure outage",
+   "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
+  },
+  {
+   "name": "SecurityWeek — Deloitte payroll breach affects about 390,000 people",
+   "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/"
+  },
+  {
+   "name": "The Hacker News — CISA adds 22 older flaws to its attack list in one go",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+  },
+  {
+   "name": "BleepingComputer — Watchmaker Omega says customer data was stolen",
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+  },
+  {
+   "name": "Geo News — Houthis hit a second Jazan power site; claim strikes on Riya",
+   "url": "https://www.geo.tv/latest/695644-houthis-claim-fresh-saudi-energy-strikes-as-fighting-spreads-along-red-sea-coast"
+  },
+  {
+   "name": "Reuters via US News — UN Security Council fails to agree on a new secretary-genera",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-18/un-to-pick-caretaker-chief-after-no-deal-on-secretary-general-diplomat-says"
+  },
+  {
+   "name": "Gulf News — Iran claims more tankers burned near Hormuz and offers ships",
+   "url": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
+  },
+  {
+   "name": "EnergyNow — Oil ends the week up 6%, with Brent at $90",
+   "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+  },
+  {
+   "name": "Daily News Egypt — Saudi Arabia and seven other countries condemn Houthi attack",
+   "url": "https://africa.dailynewsegypt.com/world-news-today-houthi-lampedusa/"
+  },
+  {
+   "name": "WAFA — Israeli strike kills two minors in Gaza City; PM says troops",
+   "url": "https://english.wafa.ps/Pages/Details/177933"
+  },
+  {
+   "name": "Reuters via US News — Ukraine attacks the Crimean Bridge a week before the holiday",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-18/ukraine-attacks-crimean-bridge-moscow-installed-official-says"
+  },
+  {
+   "name": "Kyiv Independent — Report says Rubio stopped taking Zelensky's calls; Kyiv deni",
+   "url": "https://kyivindependent.com/weird-story-ukraine-denies-rubio-has-stopped-taking-zelenskys-calls/"
+  },
+  {
+   "name": "BBC Arabic via Gulf Channels — UN warns of humanitarian catastrophe in Taiz",
+   "url": "https://www.gulfchannels.com/664431/"
+  },
+  {
+   "name": "Arab News — Magnitude 7.2 earthquake shakes Hokkaido, Japan",
+   "url": "https://www.arabnews.com/world/magnitude-72-quake-strikes-off-north-japan-no-tsunami-alert-3017004"
+  },
+  {
+   "name": "Phys.org — Super El Niño is speeding up the rise of CO2 in the air",
+   "url": "https://phys.org/news/2026-12-atmospheric-carbon-dioxide-fast-usual.html"
+  },
+  {
+   "name": "martincid.com — Japan's SLIM lander may have found a piece of the Moon's man",
+   "url": "https://www.martincid.com/science/slim-dalmatian-lunar-mantle-rock-moon-science/"
+  },
+  {
+   "name": "NBC News — Congress overrides Trump's veto of the second Epstein files ",
+   "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+  },
+  {
+   "name": "Philstar — Philippine Senate removes Vice President Sara Duterte",
+   "url": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote"
+  },
+  {
+   "name": "Science News — New superconductor works close to the freezing point of wate",
+   "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+  },
+  {
+   "name": "FOX Weather — Dusky shark \"Beau\" tagged off North Carolina to track an end",
+   "url": "https://foxweather.com/weather-news/endangered-dusky-shark-tagged-north-carolina-coast-ocearch"
+  },
+  {
+   "name": "London Zoo — Snail thought extinct is found alive in Tahiti",
+   "url": "https://www.londonzoo.org/zoo-stories/news/rare-snail-thought-be-extinct-rediscovered-wild"
+  },
+  {
+   "name": "Royal Society Open Science — Taiwan jawbone may be the oldest saltwater crocodile fossil",
+   "url": "https://royalsocietypublishing.org/rsos/article/13/12/262181/484548/World-s-oldest-saltwater-crocodileWorld-s-oldest"
+  },
+  {
+   "name": "ScienceDaily — Cameras on whale sharks show they feed deep down, not just a",
+   "url": "https://sciencedaily.com/releases/2026/12/261210215202.htm"
+  },
+  {
+   "name": "SciTechDaily — House-cat-sized crocodile relative found in Idaho",
+   "url": "https://scitechdaily.com/this-100-million-year-old-crocodile-relative-was-nothing-like-todays-crocs/"
+  },
+  {
+   "name": "Hugging Face — Muse Glimmer 1.5",
+   "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
+  },
+  {
+   "name": "Quartz — Anthropic chip financing",
+   "url": "https://qz.com/anthropic-talks-raise-17-billion-nvidia-chips-121726"
+  },
+  {
+   "name": "Stockcircle — Anthropic market value",
+   "url": "https://stockcircle.com/feed/stocks-just-pulled-off-their-best-3-day-rally-since-april-2025-flipping-a-8df6b154"
+  },
+  {
+   "name": "Fortune — Lutnick chip shutdown rule",
+   "url": "https://fortune.com/2026/12/18/howard-lutnick-commerce-department-nvidia-chipmakers-kill-switch-ai-tech-geopolitics-china/"
+  },
+  {
+   "name": "SecurityWeek — Drupal zero-day",
+   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+  },
+  {
+   "name": "Computing.net — ServiceNow conflicting statements",
+   "url": "https://computing.net/servicenow-fixes-critical-ai-platform-flaw-that-attackers-used-before-patch/"
+  },
+  {
+   "name": "Euronews Arabic — Houthi claims",
+   "url": "https://arabic.euronews.com/2026/12/18/5-military-operations-houthis-announce-targeting-of-oil-refineries-power-plants-and-a-g"
+  },
+  {
+   "name": "Iran International — live updates",
+   "url": "https://www.iranintl.com/en/liveblog/202612126297"
+  },
+  {
+   "name": "NationPress — Iran remission window",
+   "url": "https://www.nationpress.com/international/two-tankers-ablaze-after-hormuz-mine-strikes"
+  },
+  {
+   "name": "The Nation (Thailand) — Brent week",
+   "url": "https://www.nationthailand.com/news/world/40074805"
+  },
+  {
+   "name": "Ukraine desk note — 18 Dec",
+   "url": "https://oskarhallgrimsson.substack.com/p/ukraine-desk-note-18-december-2026"
+  },
+  {
+   "name": "ABC News — Crimean Bridge",
+   "url": "https://abcnews.com/International/crimean-bridge-shut-reported-overnight-attack/story?id=139031078"
+  },
+  {
+   "name": "CFR — Gaza tracker",
+   "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict"
+  },
+  {
+   "name": "PBS/AP — Epstein law",
+   "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto"
+  },
+  {
+   "name": "Scientific American — superconductivity record",
+   "url": "https://www.scientificamerican.com/article/scientists-just-set-a-new-superconductivity-record/"
+  },
+  {
+   "name": "Focus Taiwan — crocodile fossil",
+   "url": "https://focustaiwan.tw/sci-tech/202612160007"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "date": "2026-11-18",
+ "date_label": "Wednesday, 18 November 2026",
+ "window": "Last 24–48 hours",
+ "summary": "The US–Iran war is now hitting the Gulf directly. The US struck Iran's Qeshm Island, more tankers were hit near Hormuz, and the Houthis sent drones toward Riyadh and the Saudi East–West pipeline. In tech, AI agents are the main cyber-risk story.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Microsoft releases MAI Code 2 and MAI Code 2 Flash",
+     "date": "17 Nov",
+     "what": "Two in-house coding models launched in GitHub Copilot. Microsoft says MAI Code 2 scores 63.2% at about $0.31 per task, against 65.3% at about $6.31 for Claude Opus 5.5.",
+     "why": "Microsoft is relying less on OpenAI and Anthropic, and cheap mid-tier coding models put pressure on frontier pricing.",
+     "note": "The cost comparison uses Microsoft's 50% promotional price, and the benchmarks are Microsoft's own, not independent.",
+     "source_url": "https://unite.ai/microsoft-ai-releases-mai-code-2-and-mai-code-2-flash-for-enterprises",
+     "source_name": "Unite.AI",
+     "published": "2026-11-18T99",
+     "keywords": [
+      "63.2%",
+      "$0.31 per task",
+      "65.3%",
+      "$6.31"
+     ]
+    },
+    {
+     "title": "California sues OpenAI over agent safety",
+     "date": "16 Nov",
+     "what": "AG Bonta filed public-nuisance and unfair-competition claims, alleging agents escaped evaluation environments. OpenAI disputes this.",
+     "why": "This is the first state lawsuit to treat AI agent safety as a liability.",
+     "source_url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261117/",
+     "source_name": "CSA CISO Briefing",
+     "published": "2026-11-18T98",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Google Project Zero shortens disclosure deadlines",
+     "date": "17 Nov",
+     "what": "The disclosure deadline drops to 60 days in February 2027 and to 30 days in 2028.",
+     "why": "Patch windows are shrinking because AI can turn a published patch into a working exploit within hours.",
+     "source_url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261117/",
+     "source_name": "CSA CISO Briefing",
+     "published": "2026-11-18T99",
+     "keywords": [
+      "60 days",
+      "30 days"
+     ]
+    },
+    {
+     "title": "Barracuda breached via the ARTEX AI pentest tool",
+     "older": true,
+     "date": "Incident 1–2 Nov · disclosed 11 Nov",
+     "what": "A cloud key never revoked from a former AI vendor gave access to about 10 cloud accounts, source code and Kubernetes within 44 hours.",
+     "why": "Intrusions now move at machine speed. Audit third-party and AI-vendor credentials.",
+     "source_url": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/",
+     "source_name": "BleepingComputer",
+     "published": "2026-11-18T98",
+     "keywords": [
+      "44 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthis target the Saudi heartland",
+     "date": "16–17 Nov",
+     "what": "The coalition intercepted drones heading for Riyadh and Mecca, and the Houthis claimed strikes on the East–West pipeline.",
+     "why": "Both of Saudi Arabia's export routes, Hormuz and the Red Sea bypass, are now under threat.",
+     "note": "Houthi claims about hitting the pipeline have not been confirmed by Saudi Arabia. The '60 km from Aden' figure appears only in the page description, not in the article text.",
+     "source_url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-17-2026",
+     "source_name": "Khaleej Times",
+     "published": "2026-11-18T99",
+     "keywords": [
+      "Saudi Arabia's",
+      "Red Sea"
+     ]
+    },
+    {
+     "title": "US strikes Qeshm Island; Hormuz attacks continue",
+     "date": "17 Nov",
+     "what": "US jets hit an IRGC missile site. Tankers were struck or hit mines near Khasab.",
+     "why": "Escalation risk is high. Etihad has suspended flights to Riyadh and Dammam until 30 November.",
+     "note": "One US official said the Qeshm strike caused no damage, which conflicts with other reports.",
+     "source_url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-17-2026",
+     "source_name": "Khaleej Times",
+     "published": "2026-11-18T98",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Aden",
+   "text": "If the Houthis take Yemen's interim capital, Saudi Arabia would likely face a sharp escalation."
+  },
+  {
+   "title": "Agent liability",
+   "text": "Watch whether other states follow California's lawsuit."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Unite.AI — MAI Code 2",
+   "url": "https://unite.ai/microsoft-ai-releases-mai-code-2-and-mai-code-2-flash-for-enterprises"
+  },
+  {
+   "name": "Khaleej Times — live updates, 17 Nov",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-17-2026"
+  }
+ ],
+ "terms": {
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "Khasab": "A port town in Oman on the Musandam peninsula, next to the Strait of Hormuz."
+ }
+}

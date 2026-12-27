@@ -1,0 +1,254 @@
+{
+ "date": "2026-11-24",
+ "date_label": "Tuesday, 24 November 2026",
+ "window": "Last 24–48 hours",
+ "summary": "Nvidia reinstated Jensen Huang as CEO, and the stock jumped about 31%, setting off the best US market day since April 2025. In the Gulf, Iran vowed to use \"all available means\" against the US blockade, Saudi strikes hit Hodeidah again, and Zelensky says Ukraine sank a Russian warship in Libya.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Nvidia reinstates Jensen Huang; AI stocks surge",
+     "date": "23 Nov",
+     "what": "Nvidia's board reinstated Huang as president, CEO and director, effective immediately. NVDA rose about 31.7% to about $165, the Nasdaq gained about 6.9% and the S&P 500 about 5%. Anthropic (ANT) fell about 1.7%, to just under $88.",
+     "why": "This reverses much of last Friday's AI sell-off and removes the leadership uncertainty at the main AI-chip supplier.",
+     "note": "The index figures are intraday snapshots from about 1:21 PM EST, not closing prices. The Dow is given as +2.5% in the article text but +3.3% in the quote box. The reasons for Huang's earlier exit are not confirmed in the text that was read.",
+     "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-surge-after-nvidia-reinstates-jensen-huang-182039397.html",
+     "source_name": "Yahoo Finance",
+     "published": "2026-11-24T99",
+     "keywords": [
+      "31.7%",
+      "$165",
+      "6.9%",
+      "5%",
+      "$88"
+     ]
+    },
+    {
+     "title": "Anthropic opens Enterprise Frontier Safeguards beta with zero data retention",
+     "date": "23 Nov",
+     "what": "EFS adds automated monitoring for misuse across multiple requests while staying compatible with zero data retention. Detected risks create \"Safety Cases\" that customers read from their own storage or an API, and these cases include no prompts or outputs. It is available on Claude Platform, AWS/Bedrock and Google Cloud, with Microsoft Foundry \"coming soon.\"",
+     "why": "Regulated customers can now get safety monitoring without Anthropic keeping their data. More than 100 firms were in the private beta.",
+     "source_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+     "source_name": "Claude product update",
+     "published": "2026-11-24T98",
+     "keywords": [
+      "\"Safety Cases\"",
+      "\"coming soon.\""
+     ]
+    },
+    {
+     "title": "Thinking Machines confirms open-weight Inkling 2 Mini",
+     "date": "Announced 20 Nov",
+     "what": "New since the tracker listing: Thinking Machines confirmed the release under Apache 2.0. The model is a 26.4B-total, 3.4B-active MoE that takes text and images, has a 1M-token context and needs about 20 GB of memory. It costs $0.15/$0.50 per million tokens and scores 20 on the Artificial Analysis Intelligence Index.",
+     "why": "It is a small, permissively licensed multimodal model that runs on a single high-end GPU.",
+     "note": "Benchmarks and cost comparisons are vendor-reported. A free-model tracker also shows that free hosted access to Inkling 2 Small ended this week.",
+     "source_url": "https://www.online-tech-tips.com/thinking-machines-releases-open-weight-inkling-2-mini/",
+     "source_name": "Online Tech Tips",
+     "published": "2026-11-24T97",
+     "keywords": [
+      "26.4B",
+      "3.4B",
+      "1M",
+      "20 GB",
+      "$0.15/$0.50 per million tokens"
+     ]
+    },
+    {
+     "title": "Sage S2.1 Flash open weights (320B MoE, MIT)",
+     "older": true,
+     "date": "15 Nov",
+     "what": "BF16 weights were posted to Hugging Face, after the FP8 weights on 13 Nov. The model is a 320B-total, 18B-active MoE with a 1M-token context, released under the MIT license.",
+     "why": "The vendor claims the top MLE-bench Lite score (90.3), ahead of Claude Opus 5 (88.0), though Opus 5 leads on Terminal-Bench and SWE-bench Pro.",
+     "note": "The headline says 321B parameters, but the config shows 320B. All benchmarks are vendor-reported and unaudited. The source is a dev.to cross-post, not the vendor's own page.",
+     "source_url": "https://dev.to/shamuddin/sage-s21-flash-open-weights-321b-model-tops-mle-bench-55m7",
+     "source_name": "DEV Community",
+     "published": "2026-11-24T96",
+     "keywords": [
+      "320B",
+      "18B",
+      "1M"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "ScreenConnect CVE-2026-84869 used to hijack MSP technician PCs",
+     "date": "20 Oct–16 Nov · reported 23 Nov",
+     "what": "A malicious guest pushes a file that the technician's own client runs without asking (CVSS 9.9). Huntress counted 688,000+ \"run file\" requests from 29 IPs against 42 servers. The payload installs a rogue ScreenConnect client in about 9 seconds. A separate campaign created 2,408 fake sessions on 118 servers.",
+     "why": "One compromised technician gives attackers a path to every client the MSP manages. Update technician clients to 26.6.5+, or remove the TransferFiles permission.",
+     "note": "No threat actor has been named.",
+     "source_url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
+     "source_name": "The Hacker News",
+     "published": "2026-11-24T99",
+     "keywords": [
+      "CVSS 9.9",
+      "\"run file\"",
+      "42 servers",
+      "118 servers"
+     ]
+    },
+    {
+     "title": "Unpatchable ASP.NET Idunno.AntiCsrf flaw exploited (CVE-2026-131914)",
+     "date": "Advisory 18 Nov · reported 23 Nov",
+     "what": "Mandiant reports active exploitation of a deserialization bug (CVSS 9.3) in Idunno.AntiCsrf 0.9.1. One unauthenticated POST gives code execution in w3wp.exe, and no machine key is needed.",
+     "why": "The library was abandoned in 2008 and will never be patched, so the only fix is to find and remove it from legacy IIS apps.",
+     "note": "No actor or victim count has been disclosed. The report is secondary coverage of the Mandiant GitHub advisory, which was not opened directly.",
+     "source_url": "https://gbhackers.com/hackers-actively-exploit-critical-asp-net-vulnerability/",
+     "source_name": "GBHackers",
+     "published": "2026-11-24T98",
+     "keywords": [
+      "CVSS 9.3",
+      "AntiCsrf 0.9"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Ukraine says it sank Russian corvette Merkury in Libya",
+     "date": "22 Nov · announced 23 Nov",
+     "what": "Zelensky said Ukrainian forces sank the corvette at a Benghazi naval base and hit a cargo ship carrying Russian weapons. Eastern Libya's government complained to the UN. The Kremlin's spokesman Peskov warned of \"painful consequences,\" and Medvedev raised the possibility of nuclear use.",
+     "why": "Ukraine's war against Russian shipping now reaches the Mediterranean and North Africa.",
+     "note": "The sinking rests on Zelensky's statement. No independent confirmation was found.",
+     "source_url": "https://www.aljazeera.com/news/2026/11/23/russia-warns-ukraine-of-dangerous-trend-after-libya-and-baltic-attacks",
+     "source_name": "Al Jazeera",
+     "published": "2026-11-24T99",
+     "keywords": [
+      "\"painful consequences,\"",
+      "North Africa"
+     ]
+    },
+    {
+     "title": "Iran vows \"all available means\" against US blockade",
+     "date": "23 Nov",
+     "what": "Iran's foreign ministry spokesman Baqaei called the blockade military aggression under UN Charter Article 51. He said Hormuz could be made safe quickly if sanctions and the blockade are lifted. Trump said Iran launched more drones and missiles last week than at any time in over a year, but did \"no damage.\"",
+     "why": "Neither side is moving on terms, and ABC data show October–November Hormuz attacks at the highest level of the war.",
+     "note": "Trump's \"no damage\" remark is his own claim and conflicts with the Bahrain injuries reported on 21–22 Nov.",
+     "source_url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-blockade-strait-of-hormuz-ship-attacks/",
+     "source_name": "CBS News live",
+     "published": "2026-11-24T98",
+     "keywords": [
+      "UN Charter Article 51",
+      "\"no damage.\"",
+      "November Hormuz"
+     ]
+    },
+    {
+     "title": "Saudi strikes on Hodeidah and Sanaa",
+     "date": "22–23 Nov",
+     "what": "Houthi media say a Saudi strike hit a Public Telecommunications building in Hodeidah, and a separate strike on Sanaa wounded six fuel-station workers. Riyadh did not comment.",
+     "why": "The coalition is still targeting Houthi infrastructure in the port that supplies most of the north.",
+     "note": "Casualty figures conflict: Almasirah/AP say 4 dead and 18 wounded, while an AFP headline says 10 dead. All figures come from Houthi media and are unconfirmed. The AFP article body could not be opened.",
+     "source_url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-blockade-strait-of-hormuz-ship-attacks/",
+     "source_name": "CBS News live",
+     "published": "2026-11-24T97",
+     "keywords": [
+      "Public Telecommunications"
+     ]
+    },
+    {
+     "title": "Tanker incidents in the Gulf of Oman",
+     "date": "22 Nov",
+     "what": "UKMTO reported an incident \"involving a tanker and military forces\" in the Gulf of Oman. Separately, the IRGC navy said two tankers exploded after hitting mines north of Ghanem Island.",
+     "why": "The reports point to mine risk on the approaches to Hormuz, which will keep tanker insurance costs high.",
+     "note": "It is not known whether the UKMTO and IRGC reports describe the same event. The IRGC claim is unverified.",
+     "source_url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648",
+     "source_name": "ABC News live",
+     "published": "2026-11-24T96",
+     "keywords": [
+      "\"involving a tanker and military forces\"",
+      "Gulf of Oman",
+      "Ghanem Island"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Moscow's response",
+   "text": "Watch for Russian retaliation after the Libya and Baltic strikes, which the Kremlin has said its Defence Ministry is handling."
+  },
+  {
+   "title": "Fed on 9 Dec",
+   "text": "Markets are pricing odds of a rate hike, and a hawkish surprise could test the renewed AI-stock rally."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Yahoo Finance — markets live, 23 Nov",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-surge-after-nvidia-reinstates-jensen-huang-182039397.html"
+  },
+  {
+   "name": "Claude — Enterprise Frontier Safeguards ZDR beta",
+   "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
+  },
+  {
+   "name": "PYMNTS — Anthropic safety monitoring",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-expands-availability-of-ai-safety-monitoring-with-zero-data-retention/"
+  },
+  {
+   "name": "Online Tech Tips — Inkling 2 Mini",
+   "url": "https://www.online-tech-tips.com/thinking-machines-releases-open-weight-inkling-2-mini/"
+  },
+  {
+   "name": "GitHub free-ai-models — week of 23 Nov",
+   "url": "https://github.com/bhardwajRahul/free-ai-models/releases/tag/week-2026-11-23"
+  },
+  {
+   "name": "DEV Community — Sage S2.1 Flash",
+   "url": "https://dev.to/shamuddin/sage-s21-flash-open-weights-321b-model-tops-mle-bench-55m7"
+  },
+  {
+   "name": "The Hacker News — ScreenConnect",
+   "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html"
+  },
+  {
+   "name": "GBHackers — ASP.NET Idunno.AntiCsrf",
+   "url": "https://gbhackers.com/hackers-actively-exploit-critical-asp-net-vulnerability/"
+  },
+  {
+   "name": "CBS News — Iran war live",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-blockade-strait-of-hormuz-ship-attacks/"
+  },
+  {
+   "name": "ABC News — Iran live",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+  },
+  {
+   "name": "Khaleej Times — live updates, 23 Nov",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-23-2026"
+  },
+  {
+   "name": "Al Jazeera — Russia warns Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/11/23/russia-warns-ukraine-of-dangerous-trend-after-libya-and-baltic-attacks"
+  }
+ ],
+ "terms": {
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy office that collects and shares reports of attacks on ships.",
+  "IIS": "Microsoft's web server software, built into Windows Server."
+ }
+}

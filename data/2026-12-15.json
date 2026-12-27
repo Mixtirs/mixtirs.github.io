@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-15",
+ "date_label": "Tuesday, 15 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "The Houthis tried again to hit a Riyadh landmark and warned Jeddah port to evacuate. Iran fired drones at Kuwait and claims up to 8 more tankers hit mines in Hormuz, which the US denies. In tech, attackers are mass-exploiting the NemesIIS flaw, with 80+ US government servers hacked.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic: Wall Street starts coverage, first lock-up expires today",
+     "date": "14–15 Dec",
+     "what": "Once the post-IPO quiet period ended, at least nine underwriting banks started coverage with buy ratings. They include Goldman Sachs and Morgan Stanley, which set a $175 target. ANT rose about 4.7% on Monday. Up to 303M shares, worth about $37B, can be sold from today.",
+     "why": "Selling after the lock-up could test the stock's 47% gain since the IPO, a week before it joins the Nasdaq-100.",
+     "note": "Bloomberg is paywalled, so the 4.7% gain comes from a Motley Fool syndication. A separate report put overnight trading down 3.2% at $117.75. The closing price is not confirmed.",
+     "source_url": "https://news.apps.myallies.com/article/653821/anthropic-shares-rise-following-wall-street-analyst-coverage-and-pre-lockup",
+     "source_name": "MyAllies / Motley Fool",
+     "published": "2026-12-15T99",
+     "keywords": [
+      "$175",
+      "4.7%",
+      "303M",
+      "$37B",
+      "47%"
+     ]
+    },
+    {
+     "title": "DeepSeek V4.1-Flash-1214: open weights, better agents and computer use",
+     "date": "14 Dec",
+     "what": "This new checkpoint now runs DeepSeek's web, app and API under the same deepseek-flash name, at unchanged prices. The weights are open under MIT on Hugging Face. DeepSeek reports scores of 61.1 on Terminal-Bench 4.1 and 83.3 on OSWorld V2.1, up from 74.9. Opus 5.5 still leads at 66.4 and 87.2. DeepSeek says it trained the model on both Nvidia and Huawei Ascend 950DT chips.",
+     "why": "A near-frontier agent model is now open-weight with a permissive licence. It also shows Chinese labs moving training onto domestic chips.",
+     "note": "All benchmarks are DeepSeek's own, including internal ones. Secondary outlets report off-peak and peak prices differently.",
+     "source_url": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/",
+     "source_name": "TestingCatalog",
+     "published": "2026-12-15T98",
+     "keywords": [
+      "Hugging Face",
+      "Terminal-Bench 4.1",
+      "OSWorld V2.1"
+     ]
+    },
+    {
+     "title": "OpenAI posts 12 papers claiming the abc conjecture and the extended Riemann hypothesis",
+     "date": "12 Dec",
+     "what": "OpenAI added 12 manuscripts written by an unnamed internal model to its openai/math GitHub repo, along with Lean files. They claim proofs of abc, Schanuel's conjecture and the extended Riemann hypothesis (145 pages). The release came five days after Anthropic's Levent Alpöge announced results he got with Claude's help.",
+     "why": "The two labs are now racing each other on major mathematical claims. Whether any of it holds up depends on human verification.",
+     "note": "None of the papers is peer reviewed. OpenAI's README says the results are at different stages of verification.",
+     "source_url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/",
+     "source_name": "Unite.AI",
+     "published": "2026-12-15T97",
+     "keywords": [
+      "Anthropic's Levent Alpöge"
+     ]
+    },
+    {
+     "title": "UK AISI publishes its first frontier-AI technical best practices",
+     "older": true,
+     "date": "10 Dec",
+     "what": "Version 1.0 has three voluntary practices: monitoring high-risk internal AI use (fail-closed, tamper-evident logs), being transparent about automated AI R&D, and documenting risks. Anthropic, DeepMind, Meta and OpenAI commented on drafts but did not endorse them.",
+     "why": "These are the first government benchmarks for how labs should oversee their own agents, and companies can reuse them when vetting vendors.",
+     "source_url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+     "source_name": "UK AISI",
+     "published": "2026-12-15T96",
+     "keywords": [
+      "AI R&D"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "NemesIIS: 80+ US government servers hacked, ransomware gangs join in",
+     "date": "9–14 Dec",
+     "what": "Infrawatch found web shells on 81 servers belonging to 65 entities: 7 federal agencies, 3 courts, 10 state agencies and 45 municipal bodies. It says a likely Chinese-speaking actor used the ARTEX AI agent framework to run 928 tasks in parallel. The Sorry and Weaxor ransomware gangs now use the flaw (CVE-2026-142748, CVSS 9.8).",
+     "why": "Patching is not enough. Stolen ASP.NET machine keys still let attackers forge access afterwards. Install the 8 Dec and 10 Dec updates, rotate machine keys and look for web shells.",
+     "note": "Counts differ between firms: Huntress says 3,395 servers are compromised and Censys says 554k services are unpatched.",
+     "source_url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+     "source_name": "SecurityWeek",
+     "published": "2026-12-15T99",
+     "keywords": [
+      "81 servers",
+      "CVE-2026-142748",
+      "CVSS 9.8"
+     ]
+    },
+    {
+     "title": "Etherscan servers breached via IIS flaws",
+     "date": "14 Dec",
+     "what": "The Ethereum block explorer found attackers on some of its servers during a review prompted by NemesIIS and IIS2Bleed (CVE-2026-145705). It is patching and rotating keys and credentials.",
+     "why": "It is a popular service for crypto users, so expect phishing. Etherscan says it will never ask for seed phrases.",
+     "note": "Etherscan hasn't said which services or how many servers were affected, which flaw was used, or whether user data was taken.",
+     "source_url": "https://cybersecuritynews.com/etherscan-servers-breached-via-iis-flaw/",
+     "source_name": "Cyber Security News",
+     "published": "2026-12-15T98",
+     "keywords": [
+      "CVE-2026-145705"
+     ]
+    },
+    {
+     "title": "Athene (Apollo) discloses data breach",
+     "date": "Detected 9 Dec · disclosed 14 Dec",
+     "what": "In an 8-K filing, the annuity provider said hackers stole personal data on a 'substantial' number of people. It says no customer funds were lost.",
+     "why": "It is the latest of several attacks on financial firms (Principal, NRG) that are linked to AI-assisted intrusions.",
+     "note": "The number of people affected, the data types and the attack vector are not disclosed.",
+     "source_url": "https://www.businessinsurance.com/apollos-athene-reveals-data-breach-as-ai-fueled-hacks-surge/",
+     "source_name": "Business Insurance (Reuters)",
+     "published": "2026-12-15T97",
+     "keywords": []
+    },
+    {
+     "title": "AJ Bell customer data accessed",
+     "date": "14 Dec",
+     "what": "An unauthorised party accessed some customers' information at the UK investment platform. AJ Bell says funds are safe, and its shares fell about 3%.",
+     "why": "Retail investment platforms have become a target in the wave of breaches at financial firms.",
+     "note": "This comes from secondary reporting that cites Reuters. The primary statement was not opened, and the number of customers and data types are not disclosed.",
+     "source_url": "https://the420.in/hackers-target-british-investors-in-another-major-data-breach/",
+     "source_name": "The420",
+     "published": "2026-12-15T96",
+     "keywords": [
+      "3%"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Ukraine: Trump announces a third truce for 24–26 Dec",
+     "date": "14 Dec",
+     "what": "At the G20, Trump said Russia and Ukraine had agreed a 'complete ceasefire' over Christmas, on top of the New Year and Orthodox Christmas truces. Zelensky backed it. The Kremlin tentatively dates the 3,404-prisoner swap in Belarus to 15–16 Dec.",
+     "why": "Together the three truces cover about nine days, the longest pause in fighting proposed so far.",
+     "note": "Kyiv Post gives both 24–25 and 24–26 Dec, and Moscow had not publicly confirmed the third truce.",
+     "source_url": "https://www.kyivpost.com/post/92950",
+     "source_name": "Kyiv Post",
+     "published": "2026-12-15T99",
+     "keywords": [
+      "New Year",
+      "Orthodox Christmas"
+     ]
+    },
+    {
+     "title": "Houthi drone at a Riyadh landmark thwarted; new Jeddah port warning",
+     "date": "14 Dec",
+     "what": "Coalition spokesman al-Maliki said a drone aimed at a 'civilian landmark' in Riyadh was stopped. AFP heard a blast and saw smoke near Al Faisaliah Tower. The Houthis told people to evacuate Jeddah port in retaliation for strikes on Ras Issa, and they claim a Saudi strike on a Hodeidah hospital killed 7.",
+     "why": "Central Riyadh towers keep being targeted, and the threats to Red Sea ports put Saudi Arabia's export route that avoids Hormuz at risk.",
+     "note": "No damage or casualties were reported in Riyadh, and the target was not named. Saudi Arabia has not confirmed the Hodeidah hospital death toll, which is a Houthi claim.",
+     "source_url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/14/saudiled-coalition-thwarts-attack-on-riyadh-civilian-landmark-",
+     "source_name": "Al Arabiya",
+     "published": "2026-12-15T98",
+     "keywords": [
+      "Al Faisaliah Tower",
+      "Ras Issa",
+      "Red Sea"
+     ]
+    },
+    {
+     "title": "Hormuz: Iran claims 6–8 tankers mined; ship off Oman hit",
+     "date": "14 Dec",
+     "what": "Iran's navy said 5–6 tankers caught fire after hitting mines. The IRGC claimed 2 more near Ghannam Island. UKMTO said a projectile set an outbound tanker on fire off Oman. On an Emirati vessel, 3 Indian crew were injured and 2 are missing.",
+     "why": "Whether or not the mine claims are true, they keep insurers and ship owners away from Gulf oil exports.",
+     "note": "The US military says no ship has ever hit a mine in the recognised traffic lanes, and the Iranian claims are unverified. Iran's two counts may overlap, and it is unclear whether the Emirati ship and the UKMTO tanker are the same vessel.",
+     "source_url": "https://www.iranintl.com/en/202612144952",
+     "source_name": "Iran International",
+     "published": "2026-12-15T97",
+     "keywords": [
+      "6 tankers",
+      "Ghannam Island"
+     ]
+    },
+    {
+     "title": "Trump meets Khalid bin Salman at G20 and urges the Houthis to stop",
+     "date": "13–14 Dec",
+     "what": "Trump met the Saudi defence minister in Miami and called on the Houthis to stop attacking the Kingdom. He said he 'believes' Saudi Arabia will join the Abraham Accords 'hopefully soon', but did not make the civil nuclear deal publicly conditional on it.",
+     "why": "This is a softer US position on normalisation than in July, when Trump made the nuclear deal conditional on Saudi Arabia joining the Abraham Accords.",
+     "source_url": "https://www.timesofisrael.com/liveblog-december-14-2026/",
+     "source_name": "Times of Israel",
+     "published": "2026-12-15T96",
+     "keywords": [
+      "Saudi Arabia",
+      "Abraham Accords"
+     ]
+    },
+    {
+     "title": "Iran launches new drone attack on Kuwait",
+     "date": "14 Dec",
+     "what": "Kuwait's army engaged hostile drones, the first such attack in more than two weeks. Kuwait called Iran's attack a 'dangerous escalation', and Saudi Arabia and the UAE condemned it.",
+     "why": "Iran is widening attacks on Gulf states that host US forces.",
+     "note": "No details on casualties or damage were available. The account comes only from live-blog headlines.",
+     "source_url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-14-2026",
+     "source_name": "Khaleej Times",
+     "published": "2026-12-15T95",
+     "keywords": [
+      "Saudi Arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "POW swap",
+   "text": "Watch whether the 3,404-prisoner exchange in Belarus takes place today or tomorrow. It is the first test of the truce package."
+  },
+  {
+   "title": "ANT lock-up",
+   "text": "Today's lock-up expiry shows how much insiders sell before the stock joins the Nasdaq-100 on 21 Dec."
+  }
+ ],
+ "sources": [
+  {
+   "name": "TestingCatalog — DeepSeek V4.1-Flash-1214",
+   "url": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/"
+  },
+  {
+   "name": "VentureBeat — DeepSeek V4.1-Flash-1214",
+   "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
+  },
+  {
+   "name": "MyAllies / Motley Fool — Anthropic analyst coverage",
+   "url": "https://news.apps.myallies.com/article/653821/anthropic-shares-rise-following-wall-street-analyst-coverage-and-pre-lockup"
+  },
+  {
+   "name": "Unite.AI — OpenAI math manuscripts",
+   "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/"
+  },
+  {
+   "name": "UK AISI — technical best practices",
+   "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+  },
+  {
+   "name": "SecurityWeek — NemesIIS government servers",
+   "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+  },
+  {
+   "name": "CSA CISO Daily Briefing, 14 Dec",
+   "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261214/"
+  },
+  {
+   "name": "Cyber Security News — Etherscan",
+   "url": "https://cybersecuritynews.com/etherscan-servers-breached-via-iis-flaw/"
+  },
+  {
+   "name": "Business Insurance — Athene",
+   "url": "https://www.businessinsurance.com/apollos-athene-reveals-data-breach-as-ai-fueled-hacks-surge/"
+  },
+  {
+   "name": "The420 — AJ Bell",
+   "url": "https://the420.in/hackers-target-british-investors-in-another-major-data-breach/"
+  },
+  {
+   "name": "Al Arabiya — Riyadh landmark",
+   "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/14/saudiled-coalition-thwarts-attack-on-riyadh-civilian-landmark-"
+  },
+  {
+   "name": "The New Arab — Riyadh / Jeddah warning",
+   "url": "https://www.newarab.com/news/houthis-target-riyadh-landmark-issue-warnings-jeddah-port"
+  },
+  {
+   "name": "Khaleej Times — live updates, 14 Dec",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-14-2026"
+  },
+  {
+   "name": "Iran International — IRGC mine claims",
+   "url": "https://www.iranintl.com/en/202612144952"
+  },
+  {
+   "name": "Times of Israel — live blog, 14 Dec",
+   "url": "https://www.timesofisrael.com/liveblog-december-14-2026/"
+  },
+  {
+   "name": "Kyiv Post — Trump G20 ceasefire",
+   "url": "https://www.kyivpost.com/post/92950"
+  },
+  {
+   "name": "Nacionale — POW swap timing",
+   "url": "https://www.nacionale.com/en/articles/russia-ukraine-prisoner-swap-3400-when-who-christmas-ceasefire"
+  }
+ ],
+ "terms": {
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "holds": "A senator can place a \"hold\" to delay a decision, such as an arms sale, while asking questions.",
+  "NemesIIS": "The nickname for CVE-2026-142748, a critical Microsoft IIS web-server flaw mass-exploited since 9 Dec.",
+  "ARTEX": "An AI-powered hacking framework, built for penetration testing, that attackers now use to automate break-ins.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy office that collects and shares reports of attacks on ships.",
+  "Nasdaq-100": "A list of the 100 biggest non-financial companies on the Nasdaq exchange. Many funds automatically buy every company on it.",
+  "IIS2Bleed": "The nickname for CVE-2026-145705, a Windows web-server flaw that leaks pieces of server memory.",
+  "machine keys": "Secret keys that ASP.NET sites use to trust their own data. An attacker who has them can forge it and take over."
+ }
+}

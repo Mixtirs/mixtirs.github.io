@@ -1,0 +1,303 @@
+{
+ "date": "2026-11-25",
+ "date_label": "Wednesday, 25 November 2026",
+ "window": "Last 24–48 hours",
+ "summary": "A Houthi attack hit Riyadh's financial-district tower again, injuring 11, while Iran ruled out US talks until seven conditions are met and more tankers hit mines in Hormuz. Anthropic stock closed below its $83 IPO price for the first time.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic (ANT) closes below its IPO price",
+     "date": "24 Nov",
+     "what": "ANT fell 6.5% to $81.91, under the $83 offer price for the first time. The day's range was $75.61–$83.49, for a market cap of about $1.08T.",
+     "why": "Investors are cooling on the richest AI listing so far. The stock is down about 30% from its $111.50 debut open.",
+     "note": "The Nasdaq move that day differs: 1.4% in the article text, 1.5% in the page ticker.",
+     "source_url": "https://fool.com/investing/2026/11/24/why-anthropic-stock-fell-again",
+     "source_name": "The Motley Fool",
+     "published": "2026-11-25T99",
+     "keywords": [
+      "6.5%",
+      "$81.91",
+      "$83",
+      "$75.61",
+      "$1.08T"
+     ]
+    },
+    {
+     "title": "Anthropic paper claims VP ≠ VNP proof by an internal Claude model",
+     "date": "24 Nov",
+     "what": "A 70-page paper claims to prove Valiant's VP ≠ VNP conjecture in algebraic complexity. A Lean 4 formalization reportedly passed automated checks.",
+     "why": "If it holds, it would be a landmark AI-generated result in theoretical computer science.",
+     "note": "This comes from secondary reporting (AI Weekly) only. I could not open an Anthropic primary source, and no human mathematician has reviewed the proof.",
+     "source_url": "https://aiweekly.co/ai-news-today",
+     "source_name": "AI Weekly",
+     "published": "2026-11-25T98",
+     "keywords": [
+      "Valiant's VP",
+      "Lean 4"
+     ]
+    },
+    {
+     "title": "Baidu ERNIE 5.5 Flash Preview, open weights",
+     "date": "~24–25 Nov",
+     "what": "A 280B MoE model with 14B active parameters and about 1M context, under Apache 2.0. Baidu calls it an intermediate post-training checkpoint.",
+     "why": "A major Chinese lab is releasing large open weights under a permissive licence.",
+     "note": "The exact release date is not stated in the source.",
+     "source_url": "https://aiweekly.co/ai-news-today",
+     "source_name": "AI Weekly",
+     "published": "2026-11-25T97",
+     "keywords": [
+      "280B",
+      "14B",
+      "1M"
+     ]
+    },
+    {
+     "title": "inclusionAI posts Ling-3.2-Air open weights",
+     "date": "23 Nov",
+     "what": "A 124B MoE model with 5.5B active parameters and 1M context, released under MIT. FP8 weights are on Hugging Face. The model card claims 58.28 on SWE-bench Pro.",
+     "why": "It is a strong, permissively licensed open coding model with a small active footprint.",
+     "note": "There was no formal announcement, and the benchmarks are self-reported on the model card.",
+     "source_url": "https://aiweekly.co/ai-news-today",
+     "source_name": "AI Weekly",
+     "published": "2026-11-25T96",
+     "keywords": [
+      "124B",
+      "5.5B",
+      "1M"
+     ]
+    },
+    {
+     "title": "AWS releases Strands Decider v2 open models",
+     "date": "23 Nov",
+     "what": "Five open-weight decision models up to 31B, built on Gemma 4 and trained on 17.5M examples. Apache 2.0, with weights on Hugging Face.",
+     "why": "Small routing and decision models for agent pipelines are becoming a standard open component.",
+     "note": "Taken from AI Weekly, which cites SiliconANGLE. I did not open the AWS primary post.",
+     "source_url": "https://aiweekly.co/ai-news-today",
+     "source_name": "AI Weekly",
+     "published": "2026-11-25T95",
+     "keywords": [
+      "31B",
+      "17.5M"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Unclassified CIA intelligence system breached",
+     "date": "Disclosed 24 Nov",
+     "what": "A shared system used to analyze open-source intelligence was breached. Officials say no classified data was affected and the issue is resolved.",
+     "why": "It is a high-profile intrusion into US intelligence infrastructure.",
+     "note": "The scope differs between sources. AP names only the CIA. Cyber Security News, citing the NYT, adds ODNI and NGA. The incident date and the attacker are not stated.",
+     "source_url": "https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/",
+     "source_name": "SecurityWeek (AP)",
+     "published": "2026-11-25T99",
+     "keywords": []
+    },
+    {
+     "title": "AI-assisted campaign hacks Check Point management servers",
+     "date": "Activity 2 Oct–2 Nov · reported 24 Nov",
+     "what": "GreyNoise says actor 'GT13' combined agentic tooling with hands-on work. It compromised 24 servers at 22 or more organizations in energy, government, finance and other sectors, chaining over a dozen CVEs.",
+     "why": "This is another case of AI agents being used in real intrusion campaigns. GreyNoise believes the activity is ongoing.",
+     "note": "The article does not say which of the listed CVEs actually succeeded.",
+     "source_url": "https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/",
+     "source_name": "SecurityWeek",
+     "published": "2026-11-25T98",
+     "keywords": [
+      "24 servers"
+     ]
+    },
+    {
+     "title": "Up to 50 ships hit by cyberattacks; Iran the prime suspect",
+     "date": "Reported 24 Nov",
+     "what": "US investigators are probing cyberattacks on up to 50 vessels. Iran is the primary suspect, with Russia also possible.",
+     "why": "Maritime cyber operations add a new risk on top of the physical attacks in Hormuz.",
+     "note": "This comes from WSJ reporting relayed by Gulf News and CBS. Investigators have not established who is responsible.",
+     "source_url": "https://gulfnews.com/world/mena/middle-east-conflict-us-investigates-iran-over-cyberattacks-on-50-ships-as-fresh-sanctions-target-irans-shadow-banking-network-1.500758688",
+     "source_name": "Gulf News",
+     "published": "2026-11-25T97",
+     "keywords": [
+      "50 vessels"
+     ]
+    },
+    {
+     "title": "Backdoored WP Connect WordPress plugins",
+     "date": "22 Nov",
+     "what": "Malicious updates were pushed on 22 Nov to about 3,600 installs (CVE-2026-135202, CVSS 9.8). WordPress.org has blocked them.",
+     "why": "This is a supply-chain hit through a trusted update channel. Affected sites should check their plugin versions now.",
+     "source_url": "https://whatgotpwned.com/",
+     "source_name": "WhatGotPwned",
+     "published": "2026-11-25T96",
+     "keywords": [
+      "CVE-2026-135202",
+      "CVSS 9.8"
+     ]
+    },
+    {
+     "title": "JAXA data-system breach",
+     "date": "Incident 18 Nov · listed 24 Nov",
+     "what": "Account names and encrypted passwords of about 2,000 users were accessed.",
+     "why": "Japan's space agency has been a repeated target.",
+     "note": "Only an aggregator source was used, and the attacker is not named.",
+     "source_url": "https://whatgotpwned.com/",
+     "source_name": "WhatGotPwned",
+     "published": "2026-11-25T95",
+     "keywords": [
+      "2,000 users"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthis hit Riyadh financial-district tower again; 11 injured",
+     "date": "24 Nov",
+     "what": "Coalition spokesman Turki al-Malki confirmed an attack on the tallest tower in Riyadh's financial district, the second hit in under a week. Saudi civil defence reported 11 injured. The UAE condemned the attack, and the UK sanctioned the Houthis and four officials.",
+     "why": "The capital's economic core is being hit repeatedly despite air defences.",
+     "note": "Houthi claims that a Saudi reconnaissance aircraft was shot down, and that Houthi forces are 60 km from Aden, are unverified.",
+     "source_url": "https://gulfnews.com/world/mena/middle-east-conflict-us-investigates-iran-over-cyberattacks-on-50-ships-as-fresh-sanctions-target-irans-shadow-banking-network-1.500758688",
+     "source_name": "Gulf News",
+     "published": "2026-11-25T99",
+     "keywords": [
+      "11 injured"
+     ]
+    },
+    {
+     "title": "Iran rules out US talks until seven conditions are met; more tankers hit mines",
+     "date": "23–24 Nov",
+     "what": "Speaker Ghalibaf set conditions that reportedly include lifting the blockade, releasing frozen funds and ending the war. Tankers hit mines in Hormuz. OFAC sanctioned Iran's shadow-banking network, and the rial is at about 2.82M per dollar.",
+     "why": "A negotiated reopening of Hormuz looks further away, even as Qatar's PM met Rubio on 23 Nov.",
+     "note": "The tanker count differs: CBS says three on Monday, while Khaleej Times and Gulf News say two on Tuesday. The OFAC figures also differ: 22 entities and 8 people, versus about two dozen names.",
+     "source_url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-24-2026",
+     "source_name": "Khaleej Times",
+     "published": "2026-11-25T98",
+     "keywords": [
+      "2.82M",
+      "Qatar's PM"
+     ]
+    },
+    {
+     "title": "Brent falls to a three-month low near $88",
+     "date": "24 Nov",
+     "what": "Brent is about $88 and WTI $79. Gulf flows rose and Libya's pipeline restarted, despite the Hormuz attacks.",
+     "why": "The market is pricing in less supply disruption than the headlines suggest, which affects Saudi revenue.",
+     "source_url": "https://gulfnews.com/world/mena/middle-east-conflict-us-investigates-iran-over-cyberattacks-on-50-ships-as-fresh-sanctions-target-irans-shadow-banking-network-1.500758688",
+     "source_name": "Gulf News",
+     "published": "2026-11-25T97",
+     "keywords": [
+      "$88",
+      "$79"
+     ]
+    },
+    {
+     "title": "Zelensky warns that Russia is preparing new strikes",
+     "date": "23 Nov",
+     "what": "Ukrainian intelligence sees preparations for new mass strikes. Zelensky urged the US to supply ballistic-missile defences. An attack on central Kyiv injured 5, and the toll from the 22 Nov strike in the Kyiv region is now 11.",
+     "why": "Another wave of strikes is likely while the three-way US–Ukraine–Russia talks continue.",
+     "note": "Reuters says 11 were killed in a Kyiv-region town on 22 Nov. This is likely the Dymer strike covered earlier (then 2 dead, 11 missing), but the article does not name the town.",
+     "source_url": "https://www.fultonsun.com/news/2026/nov/24/zelenskyy-says-intelligence-shows-russia-planning/",
+     "source_name": "Reuters via Fulton Sun",
+     "published": "2026-11-25T96",
+     "keywords": []
+    },
+    {
+     "title": "Saudi strike in Lahj; Hodeidah death toll revised",
+     "date": "23 Nov",
+     "what": "The Houthis say Saudi aircraft hit buses and trucks in Lahj. Houthi officials raised the toll from the Hodeidah telecom strike to 17 dead.",
+     "why": "Rising civilian tolls increase pressure on the coalition campaign.",
+     "note": "The figures differ: Khaleej Times reports 26 killed in Lahj, while Saba reports 25 dead or missing. The Hodeidah toll was first given as 4 dead. The coalition's claim of 647 strikes is unverified.",
+     "source_url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-blockade-strait-of-hormuz-ship-attacks/",
+     "source_name": "CBS News",
+     "published": "2026-11-25T95",
+     "keywords": [
+      "17 dead"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Aden",
+   "text": "Yemeni forces say the Houthis are about 60 km away and 'ready to attack'. Watch for a ground push."
+  },
+  {
+   "title": "ANT below IPO",
+   "text": "Watch whether lock-up talk or analyst initiations put a floor under the stock."
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Motley Fool — Why Anthropic stock fell again",
+   "url": "https://fool.com/investing/2026/11/24/why-anthropic-stock-fell-again"
+  },
+  {
+   "name": "AI Weekly — AI news today",
+   "url": "https://aiweekly.co/ai-news-today"
+  },
+  {
+   "name": "Opper — model release tracker",
+   "url": "https://opper.ai/model-releases"
+  },
+  {
+   "name": "SecurityWeek — CIA system breached (AP)",
+   "url": "https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/"
+  },
+  {
+   "name": "Cyber Security News — CIA/ODNI",
+   "url": "https://cybersecuritynews.com/cia-and-odni-suffer-cyberattack/"
+  },
+  {
+   "name": "SecurityWeek — Check Point AI-assisted campaign",
+   "url": "https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/"
+  },
+  {
+   "name": "WhatGotPwned",
+   "url": "https://whatgotpwned.com/"
+  },
+  {
+   "name": "Gulf News — Middle East conflict, 24 Nov",
+   "url": "https://gulfnews.com/world/mena/middle-east-conflict-us-investigates-iran-over-cyberattacks-on-50-ships-as-fresh-sanctions-target-irans-shadow-banking-network-1.500758688"
+  },
+  {
+   "name": "Khaleej Times — live updates, 24 Nov",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-24-2026"
+  },
+  {
+   "name": "CBS News — Iran war updates",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-blockade-strait-of-hormuz-ship-attacks/"
+  },
+  {
+   "name": "Fulton Sun (Reuters) — Zelenskyy warning",
+   "url": "https://www.fultonsun.com/news/2026/nov/24/zelenskyy-says-intelligence-shows-russia-planning/"
+  }
+ ],
+ "terms": {
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "holds": "A senator can place a \"hold\" to delay a decision, such as an arms sale, while asking questions.",
+  "Brent": "The main world price for crude oil.",
+  "WTI": "West Texas Intermediate, the main benchmark price for US crude oil.",
+  "Civil Defence": "The Saudi emergency service that warns the public of danger, including by phone alerts."
+ }
+}

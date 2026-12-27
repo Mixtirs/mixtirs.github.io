@@ -1,0 +1,288 @@
+{
+ "date": "2026-11-28",
+ "date_label": "Saturday, 28 November 2026",
+ "window": "Last 24–48 hours (26–28 Nov)",
+ "summary": "Reuters reports hackers breached the US Air Force's Cloud One platform, and SAP confirmed a GitHub intrusion that may have altered source code. In the Gulf, Saudi Arabia, Turkey and Pakistan pledged more support against Houthi attacks, and Iran vowed to break the US blockade.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic stock jumps 11%, back above IPO price",
+     "date": "27 Nov",
+     "what": "ANT closed at $91.88 (+10.98%), with a day range of $84.51–$93.39. The Nasdaq rose 2.31%.",
+     "why": "The stock is back above the $83 IPO price after closing below it on 24 Nov.",
+     "source_url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/",
+     "source_name": "Motley Fool",
+     "published": "2026-11-28T99",
+     "keywords": [
+      "$91.88",
+      "10.98%",
+      "$84.51",
+      "$93.39",
+      "2.31%"
+     ]
+    },
+    {
+     "title": "Restricted Nvidia Blackwell chips found at a Shanghai site",
+     "date": "27 Nov",
+     "what": "Bloomberg traced a GB300 NVL72 rack and a GB200 server to a Shanghai site linked to Megaspeed and Alice Huang. Nvidia has not said how the hardware got there.",
+     "why": "Export-control pressure is rising ahead of Jensen Huang's House interview on 1 Dec and the Senate Banking hearing on 3 Dec.",
+     "note": "The Bloomberg original is paywalled, so details come from an aggregator's summary.",
+     "source_url": "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-27",
+     "source_name": "AI Frontier Daily (citing Bloomberg)",
+     "published": "2026-11-28T98",
+     "keywords": [
+      "GB300 NVL72",
+      "Alice Huang",
+      "Jensen Huang's House"
+     ]
+    },
+    {
+     "title": "OpenAI 'Jalapeño' inference chip benchmarked",
+     "date": "26 Nov",
+     "what": "SemiAnalysis, testing with OpenAI engineers, found about 1.5–1.9x better performance per watt than Nvidia Blackwell. Against Vera Rubin it is roughly even on tokens per dollar.",
+     "why": "OpenAI's own silicon could reduce its dependence on Nvidia.",
+     "note": "I could not open the SemiAnalysis primary source. Figures come from secondary write-ups.",
+     "source_url": "https://www.smartbrainsai.com/openais-jalapeno-chip-claims-up-to-1-9x-nvidias-efficiency-but-the-comparison-has-fine-print/",
+     "source_name": "SmartBrains AI",
+     "published": "2026-11-28T97",
+     "keywords": [
+      "Nvidia Blackwell",
+      "Vera Rubin"
+     ]
+    },
+    {
+     "title": "Claude Duet agent app expands to India, Indonesia, Brazil and Japan",
+     "date": "US launch 23 Nov · expansion ~25 Nov",
+     "what": "Duet is a proactive work agent. It sends a morning briefing, runs tasks in a background VM, and asks for approval before sending messages, signing or spending. It is included in the Pro, Max, Team and Ultra plans.",
+     "why": "This is Anthropic's first consumer-style 'works while you're away' agent going global.",
+     "note": "I found no Anthropic primary source. The exact expansion date is not stated, and the '6,000+ tools' figure comes from secondary reporting.",
+     "source_url": "https://www.indiatoday.in/technology/news/story/anthropic-launches-claude-duet-in-india-it-works-for-you-even-when-you-are-not-in-office-3046799-2026-11-25",
+     "source_name": "India Today",
+     "published": "2026-11-28T96",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "US Air Force Cloud One platform breached",
+     "date": "Disclosed 27 Nov",
+     "what": "Per Reuters sources, attackers exploited a software vulnerability to reach the control plane of the Air Force's central cloud, which supports payroll, logistics and maintenance. The intrusion was found during an upgrade within the past month.",
+     "why": "This is a core military system. It is not yet known whether data was stolen or who the attacker is.",
+     "note": "The control-plane detail rests on one anonymous source. Mallory says Cyber Command was called in and migrations were frozen, but Interesting Engineering does not mention either. I did not open the Reuters original.",
+     "source_url": "https://interestingengineering.com/military/us-air-force-cloud-one-cyberattack",
+     "source_name": "Interesting Engineering",
+     "published": "2026-11-28T99",
+     "keywords": [
+      "Air Force's"
+     ]
+    },
+    {
+     "title": "Cacti zero-day: unauthenticated RCE in four requests",
+     "date": "27 Nov",
+     "what": "The flaw affects Cacti 1.2.31, the latest version, when guest access is enabled. A second-order SQL injection leads to command execution via popen(). There is no CVE and no patch.",
+     "why": "Disable the guest account, restrict web access and check poller entries now.",
+     "note": "No in-the-wild exploitation has been reported. It is unclear whether guest access is enabled by default.",
+     "source_url": "https://watchtowr.com/intelligence/4http2root-cacti-zero-day-faq/",
+     "source_name": "watchTowr",
+     "published": "2026-11-28T98",
+     "keywords": [
+      "Cacti 1.2"
+     ]
+    },
+    {
+     "title": "SAP confirms GitHub intrusion; source code reportedly altered",
+     "date": "26–27 Nov",
+     "what": "Spiegel reports that attackers stole employee tokens and could copy and modify code. SAP says there is no evidence of access to customer data. It has rotated signing keys and paused automated builds.",
+     "why": "This is a possible software supply-chain risk for SAP customers.",
+     "note": "The code-tampering and AI-assistance claims come from Spiegel's insider and are not confirmed by SAP.",
+     "source_url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+     "source_name": "SecurityWeek",
+     "published": "2026-11-28T97",
+     "keywords": []
+    },
+    {
+     "title": "Switzerland confirms its first AI-agent attacks",
+     "date": "Advisory 24 Nov · figures 26 Nov",
+     "what": "There were five confirmed cases and four succeeded, two of them against critical-infrastructure operators. No major disruption was reported. The number of exposed AI attack frameworks has nearly doubled since October.",
+     "why": "This is the first official national count of autonomous-agent intrusions.",
+     "note": "CSA's briefing says every case succeeded, which conflicts with the later count of 4 of 5.",
+     "source_url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+     "source_name": "The Hacker News",
+     "published": "2026-11-28T96",
+     "keywords": []
+    },
+    {
+     "title": "Xen Orchestra auth bypass added to CISA KEV",
+     "date": "25 Nov",
+     "what": "CVE-2026-133469 (CVSS 9.8) lets attackers bypass authentication with an empty JSON token and is being exploited. Three Danfoss refrigeration-controller flaws were also added.",
+     "why": "The federal deadline is 28 Nov, which is today.",
+     "note": "THN links the Danfoss flaws to IRGC-linked attacks, but Danfoss has not confirmed they were exploited.",
+     "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+     "source_name": "CISA",
+     "published": "2026-11-28T95",
+     "keywords": [
+      "CVE-2026-133469",
+      "CVSS 9.8"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Saudi–Turkey–Pakistan 'Makkah pact' meets in Islamabad",
+     "date": "27 Nov",
+     "what": "The three foreign ministers condemned Houthi attacks on Saudi Arabia and pledged to step up support, along with cooperation on defence industry and training.",
+     "why": "It turns the new joint-defence framework into political backing for Riyadh.",
+     "note": "Khaleej Times says they agreed 'principles for new members', but I saw only the headline. MEE says Syria and Indonesia are interested, with no decision yet.",
+     "source_url": "https://www.middleeasteye.net/live/live-israelis-head-polls-netanyahu-fights-political-life",
+     "source_name": "Middle East Eye",
+     "published": "2026-11-28T99",
+     "keywords": [
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "title": "Coalition hits 50 Houthi targets; drones toward Riyadh downed",
+     "date": "26–27 Nov",
+     "what": "Saudi Arabia says it destroyed 50 targets, including missile launchers and weapons plants, in Sanaa, Hodeidah and Saada. Drones heading for Riyadh and the south were intercepted.",
+     "why": "Retaliation for the deadly refinery strike is intensifying.",
+     "note": "The 50-target figure is a Saudi claim. Houthi media, via AFP, say a Saudi strike killed 11, but I saw only the headline and it gives no location.",
+     "source_url": "https://www.criticalthreats.org/analysis/iran-update-november-27-2026",
+     "source_name": "Critical Threats",
+     "published": "2026-11-28T98",
+     "keywords": [
+      "50 targets"
+     ]
+    },
+    {
+     "title": "Kuwait summons Iran's ambassador",
+     "date": "27 Nov",
+     "what": "This follows the drone deaths of two Italians on 26 Nov. Kuwait's foreign ministry handed over a protest note over 'continuing Iranian attacks'.",
+     "why": "Gulf diplomatic pressure on Tehran is escalating.",
+     "note": "Iran denies responsibility and calls it a 'false flag'.",
+     "source_url": "https://www.middleeasteye.net/live/live-israelis-head-polls-netanyahu-fights-political-life",
+     "source_name": "Middle East Eye",
+     "published": "2026-11-28T97",
+     "keywords": []
+    },
+    {
+     "title": "US disables ship running the blockade; Iran vows to break it",
+     "date": "26–27 Nov",
+     "what": "CENTCOM struck the stern of the bulk carrier Pacific Archer after it left Bandar Abbas. The IRGC claims it fired warning shots that drove off a US F-16 near Hengam Island, and commanders vowed action 'in the air and at sea'.",
+     "why": "This is the first announced ship disabling since 7 Nov and raises the risk of direct clashes in Hormuz.",
+     "note": "Only CENTCOM says the crew was unharmed. The F-16 claim is IRGC-only, with no US confirmation.",
+     "source_url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648",
+     "source_name": "ABC News",
+     "published": "2026-11-28T96",
+     "keywords": [
+      "Pacific Archer",
+      "Bandar Abbas",
+      "US F-16"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Nvidia on the Hill",
+   "text": "Huang's House interview on 1 Dec and the Senate hearing on 3 Dec over the Shanghai chips."
+  },
+  {
+   "title": "Blockade runners",
+   "text": "Iran is discussing sending several tankers together to test the US blockade (Critical Threats)."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Motley Fool — 27 Nov market",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/"
+  },
+  {
+   "name": "AI Frontier Daily, 27 Nov",
+   "url": "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-27"
+  },
+  {
+   "name": "SmartBrains AI — Jalapeño",
+   "url": "https://www.smartbrainsai.com/openais-jalapeno-chip-claims-up-to-1-9x-nvidias-efficiency-but-the-comparison-has-fine-print/"
+  },
+  {
+   "name": "India Today — Claude Duet",
+   "url": "https://www.indiatoday.in/technology/news/story/anthropic-launches-claude-duet-in-india-it-works-for-you-even-when-you-are-not-in-office-3046799-2026-11-25"
+  },
+  {
+   "name": "Interesting Engineering — Cloud One",
+   "url": "https://interestingengineering.com/military/us-air-force-cloud-one-cyberattack"
+  },
+  {
+   "name": "Mallory — Cloud One",
+   "url": "https://mallory.ai/stories/01a21d55-2330-712c-b693-e76da48d8a51"
+  },
+  {
+   "name": "watchTowr — Cacti",
+   "url": "https://watchtowr.com/intelligence/4http2root-cacti-zero-day-faq/"
+  },
+  {
+   "name": "SecurityWeek — SAP",
+   "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/"
+  },
+  {
+   "name": "The Hacker News — Switzerland",
+   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"
+  },
+  {
+   "name": "CISA KEV, 25 Nov",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "name": "CSA CISO Daily Briefing, 27 Nov",
+   "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261127/"
+  },
+  {
+   "name": "Khaleej Times — live, 27 Nov",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-27-2026"
+  },
+  {
+   "name": "Critical Threats — Iran Update, 27 Nov",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-27-2026"
+  },
+  {
+   "name": "Middle East Eye — live",
+   "url": "https://www.middleeasteye.net/live/live-israelis-head-polls-netanyahu-fights-political-life"
+  },
+  {
+   "name": "ABC News — Iran live",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+  }
+ ],
+ "terms": {
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "Megaspeed": "A Singapore company accused of helping Nvidia's restricted AI chips reach China.",
+  "signing key": "A secret key that proves a software package really comes from its maker.",
+  "SQL injection": "An attack that slips database commands into a website's input to read or change its data.",
+  "JSON": "A simple text format that apps use to exchange data."
+ }
+}

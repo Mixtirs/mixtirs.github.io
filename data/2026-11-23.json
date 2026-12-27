@@ -1,0 +1,279 @@
+{
+ "date": "2026-11-23",
+ "date_label": "Monday, 23 November 2026",
+ "window": "Last 24–48 hours",
+ "summary": "The Houthis widened their targets to Saudi Arabia's western oil coast, claiming an attack on the Rabigh refinery while the coalition intercepted a missile aimed at the region. In tech, Friday's Nasdaq rout hit Nvidia hardest, and new leaks of AI prompt data at Together AI and three OpenRouter providers lead the security news.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "UN talks on autonomous weapons end without a ban",
+     "date": "21 Nov",
+     "what": "128 states in Geneva agreed to work out possible rules on lethal autonomous weapons by 2028, without a binding ban. About 100 nations wanted binding rules.",
+     "why": "AI weapons stay unregulated for at least two more years, and campaigners blame the US and Russia.",
+     "source_url": "https://www.cnbc.com/2026/11/21/countries-agree-to-un-talks-aiming-to-regulate-killer-robots-by-2028.html",
+     "source_name": "CNBC",
+     "published": "2026-11-23T99",
+     "keywords": [
+      "128 states"
+     ]
+    },
+    {
+     "title": "AI stocks crash: Nasdaq falls 5.3%, Nvidia down 14%",
+     "date": "20 Nov",
+     "what": "The Nasdaq lost about 5.3% on Friday and about 10% for the week, its worst week since March 2020. Nvidia closed near $125.53, and Alphabet briefly passed it in market value.",
+     "why": "The sell-off tests how much investors will keep paying for AI spending, and it weighs on newly listed Anthropic shares.",
+     "note": "Anthropic's Friday close does not match across sources: about $84.70 (digest), $88.91 (FourWeekMBA), or about 8.5–9% lower (Fox). FourWeekMBA's Nvidia market value of $3.35T conflicts with its own share-price figures.",
+     "source_url": "https://fourweekmba.com/ai-weekly-roundup-22-nov-2026-anthropic-listed-at-83-nvidia/",
+     "source_name": "FourWeekMBA weekly roundup",
+     "published": "2026-11-23T98",
+     "keywords": [
+      "5.3%",
+      "10%",
+      "$125.53"
+     ]
+    },
+    {
+     "title": "Anthropic closes IPO, including the full extra-share option",
+     "date": "20 Nov",
+     "what": "Anthropic sold 1.127B shares at $83, including all 147M optional extra shares, for about $93.5B gross. Reuters reports strict non-compete rules for the 22 underwriting banks.",
+     "why": "This is the largest IPO raise on record. About 11% of shares can trade now, rising to about 21% by 2 February.",
+     "note": "Anthropic's newsroom lists the close post (20 Nov), but the post itself was not opened. The share-count and lock-up figures come from FourWeekMBA.",
+     "source_url": "https://www.anthropic.com/news",
+     "source_name": "Anthropic newsroom",
+     "published": "2026-11-23T97",
+     "keywords": [
+      "1.127B",
+      "$83",
+      "147M",
+      "$93.5B",
+      "11%"
+     ]
+    },
+    {
+     "title": "Cognition in talks to raise $2B+ at a $75B valuation",
+     "date": "20 Nov",
+     "what": "Bloomberg reports that Cognition, the AI coding company, is raising its third round this year. It was valued at $48B in September.",
+     "why": "Investors are still paying up for AI coding agents despite the market slump.",
+     "note": "These are talks only. The report comes via a digest that links Bloomberg/Yahoo, and the original was not opened.",
+     "source_url": "https://github.com/diclogic/ai-daily-digest/issues/221",
+     "source_name": "AI Daily Digest #221",
+     "published": "2026-11-23T96",
+     "keywords": [
+      "$48B"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Microsoft Entra Connect Health flaw exposed tenant and admin data",
+     "date": "Fixed 19 Nov · disclosed 22 Nov",
+     "what": "A flaw in the cloud monitoring API, present since 23 July, let attackers read tenant metadata and admin contact emails. Microsoft says no passwords or tokens were exposed. Customers do not need to patch.",
+     "why": "Expect targeted phishing of Entra admins. Check admin contacts for suspicious mail.",
+     "note": "No CVE ID, threat actor or victim count has been disclosed.",
+     "source_url": "https://cybersecuritynews.com/microsoft-entra-connect-health-flaw/",
+     "source_name": "Cyber Security News",
+     "published": "2026-11-23T99",
+     "keywords": []
+    },
+    {
+     "title": "Ghostscript RCE reachable through ordinary image uploads",
+     "date": "22 Nov",
+     "what": "pwn.ai showed that CVE-2026-125396 can be reached in about 10 common apps, because libraries like ImageMagick and Pillow pass files disguised as .png or .pdf to Ghostscript.",
+     "why": "The fix has been out since 8 September. Check any upload or preview pipeline that uses these libraries.",
+     "source_url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
+     "source_name": "The Hacker News",
+     "published": "2026-11-23T98",
+     "keywords": [
+      "CVE-2026-125396"
+     ]
+    },
+    {
+     "title": "OpenRouter removes 3 inference providers after months of prompt theft",
+     "date": "Reported 22 Nov · since mid-July",
+     "what": "Canary-token research found attackers inside three AI inference providers, stealing prompts. Some of the prompts were flagged zero-retention. OpenRouter dropped the providers and removed 125 endpoints from its zero-retention tier.",
+     "why": "Third-party inference providers are a weak point for sensitive prompts.",
+     "note": "The providers are not named in the summary read. OpenRouter says it was not breached itself.",
+     "source_url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
+     "source_name": "The Hacker News",
+     "published": "2026-11-23T97",
+     "keywords": []
+    },
+    {
+     "title": "Together AI: an AI coding agent leaked a credential",
+     "date": "21 Nov",
+     "what": "An agent committed a credential to a public GitHub repo. The credential opened a private Hugging Face repo of prompt samples for MiniMax M3, GLM-5.2 and Kimi K2.6, collected June–July. The commit was reverted.",
+     "why": "This is another case of an AI agent leaking secrets without a person noticing.",
+     "note": "This comes only from Fox's summary of the CEO's notice. The primary notice was not opened.",
+     "source_url": "https://www.foxnews.com/live-news/ai-news-markets-correction-11-22-26",
+     "source_name": "Fox News live",
+     "published": "2026-11-23T96",
+     "keywords": [
+      "Hugging Face",
+      "MiniMax M3",
+      "Kimi K2.6"
+     ]
+    },
+    {
+     "title": "Signal blocks AI agents from reading chats through screenshots",
+     "date": "21 Nov",
+     "what": "Signal will restrict screenshots by default on iOS 27, and on Android when it detects an AI assistant reading the screen.",
+     "why": "Messaging apps are now pushing back against agents built into the operating system. Signal calls the protection 'incomplete'.",
+     "source_url": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html",
+     "source_name": "The Hacker News",
+     "published": "2026-11-23T95",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthis target Saudi Arabia's western oil coast",
+     "date": "22 Nov",
+     "what": "The coalition intercepted a ballistic missile aimed at the western region, where Yanbu and the Jazan refinery are. The Houthis later claimed an attack on the Rabigh refinery, and drones toward Riyadh and the south were downed.",
+     "why": "The Red Sea export route, Saudi Arabia's way around Hormuz, is now being targeted directly.",
+     "note": "There is no Saudi confirmation or damage report for Rabigh. Khaleej Times calls the Riyadh-bound projectile a drone, and the number of missiles is unclear.",
+     "source_url": "https://www.newarab.com/news/houthi-missiles-target-saudi-arabia-iran-restates-hormuz-terms",
+     "source_name": "The New Arab",
+     "published": "2026-11-23T99",
+     "keywords": [
+      "Red Sea",
+      "Saudi Arabia's"
+     ]
+    },
+    {
+     "title": "Russian strike on Dymer apartment block; Zelensky presses for Patriots",
+     "date": "22 Nov",
+     "what": "A building north of Kyiv partly collapsed: 2 dead and 11 missing, including 2 children. One person was killed in Zaporizhzhia. Zelensky says Russia fired about 165 missiles and 2,700 drones last week.",
+     "why": "Patriot interceptors already paid for are still waiting on US approval.",
+     "source_url": "https://www.aljazeera.com/news/2026/11/22/zelenskyy-urges-us-to-release-patriot-missiles",
+     "source_name": "Al Jazeera",
+     "published": "2026-11-23T98",
+     "keywords": [
+      "2 dead",
+      "11 missing",
+      "2 children",
+      "165 missiles",
+      "2,700 drones"
+     ]
+    },
+    {
+     "title": "New Iranian attack in Bahrain injures 2",
+     "date": "22 Nov",
+     "what": "Bahrain says 2 people, including a Pakistani resident in critical condition, were hurt in the latest attack on a civilian industrial facility. Saudi Arabia, the UAE, Qatar, Egypt and the Arab League condemned it.",
+     "why": "Gulf civilian sites are now regular targets.",
+     "note": "Reports of Saturday's attack said there were no casualties. It is unclear whether Sunday's injuries came from a separate attack.",
+     "source_url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-22-2026",
+     "source_name": "Khaleej Times live",
+     "published": "2026-11-23T97",
+     "keywords": [
+      "2 people",
+      "Arab League"
+     ]
+    },
+    {
+     "title": "Iran: reopening Hormuz 'not difficult' if the US accepts its terms; power rationing starts",
+     "date": "22 Nov",
+     "what": "FM Araghchi (via Tasnim) restated Tehran's conditions. Rationing of about 2 hours of power cuts a day began Sunday. The US says its blockade is at 130 days.",
+     "why": "There is still no diplomatic opening, and the economic strain inside Iran is growing.",
+     "note": "The CNBC article on Araghchi could not be opened.",
+     "source_url": "https://www.newarab.com/news/houthi-missiles-target-saudi-arabia-iran-restates-hormuz-terms",
+     "source_name": "The New Arab",
+     "published": "2026-11-23T96",
+     "keywords": [
+      "2 hours",
+      "130 days"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Gulf of Oman",
+   "text": "UKMTO is investigating a 22 Nov incident involving a tanker and military forces. No details yet."
+  },
+  {
+   "title": "Nvidia on 1 Dec",
+   "text": "Nvidia leaders face closed-door House questioning over chips reaching China."
+  }
+ ],
+ "sources": [
+  {
+   "name": "FourWeekMBA — AI weekly roundup, 22 Nov",
+   "url": "https://fourweekmba.com/ai-weekly-roundup-22-nov-2026-anthropic-listed-at-83-nvidia/"
+  },
+  {
+   "name": "Anthropic newsroom",
+   "url": "https://www.anthropic.com/news"
+  },
+  {
+   "name": "Fox News — AI markets live, 22 Nov",
+   "url": "https://www.foxnews.com/live-news/ai-news-markets-correction-11-22-26"
+  },
+  {
+   "name": "AI Daily Digest #221",
+   "url": "https://github.com/diclogic/ai-daily-digest/issues/221"
+  },
+  {
+   "name": "CNBC — UN autonomous weapons talks",
+   "url": "https://www.cnbc.com/2026/11/21/countries-agree-to-un-talks-aiming-to-regulate-killer-robots-by-2028.html"
+  },
+  {
+   "name": "Cyber Security News — Entra Connect Health",
+   "url": "https://cybersecuritynews.com/microsoft-entra-connect-health-flaw/"
+  },
+  {
+   "name": "The Hacker News — OpenRouter",
+   "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html"
+  },
+  {
+   "name": "The Hacker News — Ghostscript",
+   "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html"
+  },
+  {
+   "name": "The Hacker News — Signal",
+   "url": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html"
+  },
+  {
+   "name": "The New Arab — Houthi missiles / Hormuz terms",
+   "url": "https://www.newarab.com/news/houthi-missiles-target-saudi-arabia-iran-restates-hormuz-terms"
+  },
+  {
+   "name": "Khaleej Times — live updates, 22 Nov",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-22-2026"
+  },
+  {
+   "name": "Gulf News — live blog",
+   "url": "https://gulfnews.com/uae/middle-east-war-trump-says-iran-wants-deal-but-terms-are-unacceptable-1.500755788"
+  },
+  {
+   "name": "Al Jazeera — Zelensky / Patriots",
+   "url": "https://www.aljazeera.com/news/2026/11/22/zelenskyy-urges-us-to-release-patriot-missiles"
+  }
+ ],
+ "terms": {
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it."
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "date": "2026-12-04",
+ "date_label": "Friday, 4 December 2026",
+ "window": "Last 24–48 hours (2–4 Dec)",
+ "summary": "US agencies and eight tech firms, Anthropic among them, urged a fast move to post-quantum encryption after AI-driven cryptography research. Anthropic stock hit a record high on the news. In the Gulf, four Syrian military personnel died at a Saudi naval base, with reports and official statements disagreeing on the cause, and the Houthis fired a second cruise missile at Riyadh in two days.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic (ANT) closes at a record ~$122",
+     "date": "3 Dec",
+     "what": "Shares rose about 9% to close at $122.18, with an intraday high of $123.20. That caps a six-session rally from about $74 and puts the stock well above the $111.50 debut open.",
+     "why": "Investors are reading the post-quantum warnings as evidence that Anthropic can sell security capabilities.",
+     "note": "Sources differ on the gain: CNBC's headline says 8%, while Crypto Briefing says 9.3% and $122.18 at the close. The CNBC article itself could not be opened.",
+     "source_url": "https://cryptobriefing.com/anthropic-shares-record-high-after-ipo-slump/",
+     "source_name": "Crypto Briefing",
+     "published": "2026-12-04T99",
+     "keywords": [
+      "9%",
+      "$122.18",
+      "$123.20",
+      "$74",
+      "$111.50"
+     ]
+    },
+    {
+     "title": "Huang grilled for 3+ hours at Senate Banking hearing",
+     "date": "3 Dec",
+     "what": "Huang said his 2025 \"no diversion\" statements were truthful but often said he \"did not recall\" key facts, including when he learned Megaspeed was on Nvidia's no-sell list. He was asked to preserve records from his personal devices, and senators pushed for a subpoena of Commerce Secretary Lutnick.",
+     "why": "Export-control enforcement against Nvidia is widening. Possible next steps include board testimony and a Lutnick hearing.",
+     "source_url": "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/",
+     "source_name": "Engadget",
+     "published": "2026-12-04T98",
+     "keywords": [
+      "\"no diversion\"",
+      "\"did not recall\""
+     ]
+    },
+    {
+     "title": "Hugging Face Transformers adds Qwen4 support, pointing to a Qwen4-27B model",
+     "date": "3 Dec",
+     "what": "Code merged into Transformers (PR 51678) adds dense and MoE Qwen4 architectures, with an example that references a \"Qwen/Qwen4-27B\" checkpoint.",
+     "why": "A Qwen4 open-weights model looks close, following the closed-weights Qwen4-Max.",
+     "note": "No weights have been published and Alibaba has not confirmed the 27B model. The size comes only from example code, and the configuration values are defaults, not specifications.",
+     "source_url": "https://pasqualepillitteri.it/en/news/38774/qwen4-lands-in-transformers-qwen4-27b",
+     "source_name": "Pasquale Pillitteri",
+     "published": "2026-12-04T97",
+     "keywords": [
+      "PR 51678",
+      "MoE Qwen4",
+      "27B"
+     ]
+    },
+    {
+     "title": "Google launches Gemini 4 Live and Gemini 4 Live Translate",
+     "date": "2 Dec",
+     "what": "Google says the new voice model is 3× faster than 3.8 Live, with 0.39 s to first reply. Live Translate covers 70+ languages and cuts time to the first translated sentence from 3.2 s to 1.83 s. Both are available in the Gemini app, AI Studio and the API, and Translate also works in Meet.",
+     "why": "Real-time voice agents and translation become practical in production. Google's smartglasses launch with these models on 10 Dec.",
+     "note": "Pricing has not been stated. The benchmarks are Google's own.",
+     "source_url": "https://siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter/",
+     "source_name": "SiliconANGLE",
+     "published": "2026-12-04T96",
+     "keywords": [
+      "AI Studio"
+     ]
+    },
+    {
+     "title": "OpenAI brings its \"Dots\" always-on agents to ChatGPT Plus",
+     "date": "2 Dec",
+     "what": "Dots are persistent agents, each running on its own cloud computer. They were mostly limited to the $100 Pro plan and are now rolling out to Plus users worldwide. They can book, order or monitor tasks, and pay through ChatGPT Wallet with user approval and the card number hidden (US only).",
+     "why": "Agents that act on a user's behalf are reaching a mass-market subscription tier.",
+     "note": "The rollout is gradual, so not every Plus account has it yet.",
+     "source_url": "https://www.digitaltrends.com/computing/chatgpt-plus-just-got-the-ai-agent-that-used-to-need-a-100-pro-plan/",
+     "source_name": "Digital Trends",
+     "published": "2026-12-04T95",
+     "keywords": [
+      "$100",
+      "ChatGPT Wallet"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "DoorDash breach: attackers used \"automated AI tools\"",
+     "date": "Probing 22 Oct–25 Nov · disclosed 3 Dec",
+     "what": "Attackers used AI tooling to exploit a vulnerability and reach user data. Exposed data includes names, emails, phone numbers and delivery addresses, plus some Dasher earnings details. No passwords, card data or full bank details were exposed.",
+     "why": "This is another major consumer brand breached by an AI-driven intrusion. Expect phishing aimed at DoorDash users.",
+     "note": "The number of affected users and the vulnerability were not disclosed. One secondary report says four countries were affected, but DoorDash's own notice names none.",
+     "source_url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+     "source_name": "BleepingComputer",
+     "published": "2026-12-04T99",
+     "keywords": []
+    },
+    {
+     "title": "Perplexity details a failed autonomous-agent credential heist",
+     "date": "Late Oct–early Nov · reported 3 Dec",
+     "what": "An agent built on the CAIRN harness sent about 48k requests in 13 minutes across 40+ accounts and about 290 proxies, using SSRF to try to steal AWS/Bedrock credentials. It failed at Perplexity but got credentials at two unnamed firms.",
+     "why": "Attackers are now going after AI compute access itself. Basic controls such as URL validation and cleaning git history decided the outcome.",
+     "source_url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+     "source_name": "The Hacker News",
+     "published": "2026-12-04T98",
+     "keywords": [
+      "13 minutes",
+      "40+ accounts"
+     ]
+    },
+    {
+     "title": "\"ReLeak\": three zero-click data-leak paths in Microsoft 365 Copilot",
+     "date": "Patched Sep–15 Nov · disclosed 3 Dec",
+     "what": "Cato AI Labs showed that instructions hidden in an email could make Copilot leak internal email content through image URLs, links saved to OneDrive/SharePoint, or a sandbox bypass, without the victim opening the email.",
+     "why": "Prompt injection in enterprise assistants remains a live data-loss risk. All three paths are now fixed.",
+     "note": "No CVE identifiers were reported, and there is no known exploitation in the wild.",
+     "source_url": "https://www.scworld.com/brief/researchers-identify-releak-zero-click-vulnerabilities-in-microsoft-365-copilot",
+     "source_name": "SC Media",
+     "published": "2026-12-04T97",
+     "keywords": [
+      "AI Labs"
+     ]
+    },
+    {
+     "title": "NSA, CISA and ONCD plus 8 tech firms call for urgent post-quantum migration",
+     "date": "2 Dec",
+     "what": "The NSA told operators of national security systems to accelerate their move to post-quantum cryptography immediately, citing frontier-AI cryptography disclosures. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the guidance. The agencies say there is no immediate, widespread threat. Bitcoin fell more than 10%.",
+     "why": "Expect pressure to inventory quantum-vulnerable systems, prioritise CNSA 2.0 and move to TLS 1.3 now, ahead of the 2030–2035 deadlines.",
+     "note": "Neither the companies nor the agencies said what was discovered. A link to Anthropic's 30 Nov lattice papers has not been confirmed.",
+     "source_url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+     "source_name": "The Hacker News",
+     "published": "2026-12-04T96",
+     "keywords": [
+      "10%",
+      "2035 dead"
+     ]
+    },
+    {
+     "title": "Django patches \"Django4Shell\" (CVE-2026-124827)",
+     "date": "2 Dec",
+     "what": "A GeoDjango RasterField flaw (CVSS 8.8) lets an authenticated user write arbitrary files, which can lead to RCE. It is fixed in 6.1.4, 6.0.11 and 5.2.20, and is the third attempt to fix the same bug chain.",
+     "why": "PostGIS apps that expose RasterField through the admin, forms or serializers should patch now. Public PoC details exist.",
+     "note": "No confirmed in-the-wild exploitation. The discoverer is not named.",
+     "source_url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+     "source_name": "SecurityWeek",
+     "published": "2026-12-04T95",
+     "keywords": [
+      "GeoDjango RasterField",
+      "CVSS 8.8"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Second Houthi cruise missile at Riyadh in two days",
+     "date": "4 Dec",
+     "what": "The coalition destroyed a cruise missile over the Riyadh region early on 4 Dec, with no casualties reported, and warned of a \"firm response.\" On 3 Dec, Houthi spokesman Saree claimed strikes on KKIA airport, East–West pipeline Pumping Station 10, the Shuqaiq power station and camps in Jazan and Asir.",
+     "why": "The capital and energy infrastructure are under repeated fire.",
+     "note": "Saudi Arabia has not confirmed damage at any target Saree named.",
+     "source_url": "https://kuwaittimes.com/article/54937/world/coalition-intercepts-another-houthi-cruise-missile-over-riyadh/",
+     "source_name": "Kuwait Times (KUNA)",
+     "published": "2026-12-04T99",
+     "keywords": [
+      "\"firm response.\"",
+      "On 3 Dec",
+      "Pumping Station 10"
+     ]
+    },
+    {
+     "title": "Iran claims another Hormuz tanker blast; UN counts 150 ships attacked",
+     "date": "3–4 Dec",
+     "what": "The IRGC said a tanker exploded after hitting a mine on a \"fake\" southern route while under US air cover. The UN chief said at least 150 commercial vessels in the Middle East have been attacked this year. On 2 Dec, US Treasury moved to cut UBL's UAE branches off from dollar access for helping Iran evade sanctions.",
+     "why": "The information war over shipping safety is shaping insurance and transit decisions.",
+     "note": "The ship, flag and casualties are unnamed. No insurer, flag state or UKMTO alert has confirmed it, and a US official called earlier IRGC mine claims false.",
+     "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz",
+     "source_name": "Al Jazeera live",
+     "published": "2026-12-04T98",
+     "keywords": [
+      "\"fake\"",
+      "Middle East",
+      "US Treasury"
+     ]
+    },
+    {
+     "title": "Kyiv hit in daylight for a third day; Germany summons Russian envoy",
+     "date": "3–4 Dec",
+     "what": "A strike on the Oazis mall in Obolon on 3 Dec killed 5, bringing the three-day toll in Kyiv to at least 20. Germany summoned Russia's ambassador over damage to its embassy and promised a \"proportionate response.\" Kyiv declared 4 Dec a day of mourning.",
+     "why": "Strikes near diplomats raise NATO escalation risk while the West pushes for air-defence deliveries.",
+     "note": "Death tolls vary by source: Just Security/BBC say at least 4 at the mall, Meduza says 5.",
+     "source_url": "https://meduza.io/en/feature/2026/12/04/russia-strikes-kyiv-in-daylight-for-a-third-straight-day-hitting-a-mall-the-national-opera-a-library-and-the-german-embassy",
+     "source_name": "Meduza",
+     "published": "2026-12-04T97",
+     "keywords": [
+      "\"proportionate response.\""
+     ]
+    },
+    {
+     "title": "4 Syrian military personnel killed at Saudi naval base",
+     "date": "3 Dec",
+     "what": "At least four Syrian personnel, reportedly including a navy commander, were killed. AP's officials blame a Houthi strike, but a joint Saudi–Syrian statement cites \"an error in a joint military exercise.\" A joint inquiry has been set up.",
+     "why": "This is the first official confirmation that Syrian troops are deployed in Saudi Arabia.",
+     "note": "The cause of death conflicts between AP's anonymous officials and the official statement. The base is not named.",
+     "source_url": "https://www.news4jax.com/news/world/2026/12/03/at-least-4-syrian-military-personnel-killed-in-houthi-attack-in-saudi-arabia-officials-say/",
+     "source_name": "AP via News4JAX",
+     "published": "2026-12-04T96",
+     "keywords": [
+      "\"an error in a joint military exercise.\"",
+      "Saudi Arabia"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Saudi–Syria",
+   "text": "Results of the joint inquiry into the naval-base deaths. A Houthi cause would draw Syria into the war."
+  },
+  {
+   "title": "Lutnick subpoena",
+   "text": "Watch whether Senate Banking votes to subpoena the Commerce Secretary over Nvidia smuggling probes."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Crypto Briefing — ANT record close",
+   "url": "https://cryptobriefing.com/anthropic-shares-record-high-after-ipo-slump/"
+  },
+  {
+   "name": "Engadget — Huang Senate takeaways",
+   "url": "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/"
+  },
+  {
+   "name": "Pasquale Pillitteri — Qwen4 in Transformers",
+   "url": "https://pasqualepillitteri.it/en/news/38774/qwen4-lands-in-transformers-qwen4-27b"
+  },
+  {
+   "name": "SiliconANGLE — Gemini 4 Live",
+   "url": "https://siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter/"
+  },
+  {
+   "name": "Digital Trends — ChatGPT Dots",
+   "url": "https://www.digitaltrends.com/computing/chatgpt-plus-just-got-the-ai-agent-that-used-to-need-a-100-pro-plan/"
+  },
+  {
+   "name": "The Hacker News — NSA post-quantum",
+   "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+  },
+  {
+   "name": "Unite.AI — eight-company statement",
+   "url": "https://www.unite.ai/anthropic-publishes-eight-company-call-for-post-quantum-migration/"
+  },
+  {
+   "name": "BleepingComputer — DoorDash",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+  },
+  {
+   "name": "DoorDash Help — security incident",
+   "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+  },
+  {
+   "name": "The Hacker News — Perplexity",
+   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+  },
+  {
+   "name": "SC Media — ReLeak",
+   "url": "https://www.scworld.com/brief/researchers-identify-releak-zero-click-vulnerabilities-in-microsoft-365-copilot"
+  },
+  {
+   "name": "SecurityWeek — Django4Shell",
+   "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/"
+  },
+  {
+   "name": "Kuwait Times — Riyadh intercept",
+   "url": "https://kuwaittimes.com/article/54937/world/coalition-intercepts-another-houthi-cruise-missile-over-riyadh/"
+  },
+  {
+   "name": "House of Saud — 4 Dec intercept",
+   "url": "https://houseofsaud.com/saudi-air-defences-intercept-houthi-cruise-missile-riyadh-dec4/"
+  },
+  {
+   "name": "AP via News4JAX — Syrian deaths",
+   "url": "https://www.news4jax.com/news/world/2026/12/03/at-least-4-syrian-military-personnel-killed-in-houthi-attack-in-saudi-arabia-officials-say/"
+  },
+  {
+   "name": "Al Jazeera — live 4 Dec",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+  },
+  {
+   "name": "House of Saud — IRGC mine claims",
+   "url": "https://houseofsaud.com/irgc-mine-claims-hormuz-dec3/"
+  },
+  {
+   "name": "Just Security — Early Edition 3 Dec",
+   "url": "https://www.justsecurity.org/166729/early-edition-december-3-2026/"
+  },
+  {
+   "name": "Meduza — Kyiv strikes",
+   "url": "https://meduza.io/en/feature/2026/12/04/russia-strikes-kyiv-in-daylight-for-a-third-straight-day-hitting-a-mall-the-national-opera-a-library-and-the-german-embassy"
+  }
+ ],
+ "terms": {
+  "post-quantum cryptography": "New encryption designed to stay safe even against future quantum computers.",
+  "cruise missile": "A guided missile that flies low like a small jet plane, so radar sees it late.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "NATO": "A defence alliance of 32 countries, mostly in Europe and North America. An attack on one is treated as an attack on all.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy office that collects and shares reports of attacks on ships.",
+  "sandbox": "A locked-down area where code runs so it can't touch the rest of the system. A \"sandbox escape\" breaks out of it.",
+  "transformer": "In a power network, equipment that changes the voltage so electricity can be delivered to homes.",
+  "Megaspeed": "A Singapore company accused of helping Nvidia's restricted AI chips reach China."
+ }
+}

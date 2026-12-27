@@ -1,0 +1,871 @@
+{
+ "date": "2026-12-20",
+ "date_label": "Sunday, 20 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "The Houthis threatened Jeddah and every Saudi Red Sea port on Saturday after the coalition struck Ras Isa, and a cruise missile and drone fired toward Riyadh were shot down. In tech, attackers are posting fake fixes that install malware on GitHub pages for Claude Code and Codex.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Developers answer Anthropic's research block with a \"NO CLAUDE\" licence",
+     "date": "19 Dec",
+     "published": "2026-12-19T21",
+     "what": "Follow-up (first covered 19 Dec: Anthropic's next Opus model will block LLM pretraining research). New: a web agency called The Shop published MITNC-1.0 on GitHub. It gives everyone the usual MIT licence freedoms except Anthropic and its systems, including Claude. Some users are also posting that they are cancelling Claude under the tag #DeClaude.",
+     "why": "It shows real anger among open-source developers, who say Anthropic keeps a benefit for itself that it denies to others.",
+     "note": "The licence has not been tested in court and is not a recognised open-source licence. The number of cancelled subscriptions is unknown. No Anthropic reply to the licence was found. One report credits a single developer rather than The Shop.",
+     "source_name": "Sulat AI & Tech News",
+     "source_url": "https://news.sulat.com/2026/12/20/mitnc-license/",
+     "keywords": [
+      "MITNC-1.0",
+      "except Anthropic and its systems",
+      "#DeClaude",
+      "The Shop"
+     ]
+    },
+    {
+     "title": "ChatGPT's Skydive computer control arrives on Windows",
+     "date": "18 Dec",
+     "published": "2026-12-18T23",
+     "what": "Follow-up (first covered 16 Dec: Skydive launched for Mac on 14 Dec). New: OpenAI brought Skydive to the ChatGPT desktop app for Windows. It controls the computer from spoken or typed instructions. OpenAI is also opening it for a limited time to cheaper ChatGPT plans.",
+     "why": "Most office computers run Windows, so many more people can now try an AI that operates their PC.",
+     "note": "Secondary sources only. The exact plans, end date and regions were not confirmed.",
+     "source_name": "AI Toolly digest",
+     "source_url": "https://aitoolly.com/ai-news/2026-12-19",
+     "keywords": [
+      "Windows",
+      "spoken or typed instructions",
+      "cheaper ChatGPT plans"
+     ]
+    },
+    {
+     "title": "Meta will let its Muse assistant feed Facebook and Instagram ads",
+     "date": "Announced 18 Dec",
+     "published": "2026-12-18T22",
+     "what": "Meta is adding a setting called Interests to its Muse AI agent. It shares a summary of your interests and shopping tastes with Facebook and Instagram. It is on by default for new Muse users with linked profiles. Existing users must opt in. Ads will not use it before 31 March 2027.",
+     "why": "What you tell an AI assistant is becoming advertising data. You can view, edit or switch off the summary in Muse's settings.",
+     "note": "Meta says it shares the summary, not the chats themselves. After you switch it off, Meta may keep using what it already has. The rollout covers \"most regions\"; Saudi Arabia is not mentioned.",
+     "source_name": "MacRumors",
+     "source_url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
+     "keywords": [
+      "Interests",
+      "on by default for new Muse users",
+      "Existing users must opt in",
+      "31 March 2027"
+     ]
+    },
+    {
+     "title": "Google DeepMind's interpretability chief quits and calls for AI to slow down",
+     "date": "18 Dec",
+     "published": "2026-12-18T19",
+     "what": "Neel Nanda led Google DeepMind's interpretability team for three years. He resigned and is joining METR, a non-profit that tests AI models for risk. He says developers may soon lose the ability to check a model's reasoning by reading its chain-of-thought. He told governments this could be the last chance for serious regulation.",
+     "why": "He is one of the best-known safety researchers to leave a big lab over the speed of AI progress. He says he is not a whistleblower and is not accusing Google of secret harm.",
+     "note": "Sources disagree on his estimate: The Decoder and Dawn say 3–12 months, others say 6–12 months. The Guardian article itself was not opened.",
+     "source_name": "The Decoder",
+     "source_url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+     "keywords": [
+      "Neel Nanda",
+      "METR",
+      "chain-of-thought",
+      "last chance for serious regulation"
+     ]
+    },
+    {
+     "title": "Study: some Chinese AI models write strikingly like Claude and GPT",
+     "date": "18 Dec",
+     "published": "2026-12-18T18",
+     "what": "Epoch AI compared the writing of 131 models on legal essays, science essays, fiction and Python code. Kimi K3 and GLM-5.3 write most like Claude Fable 5. MiniMax M3.1 Flash is closest to GPT-5.6 models. ByteDance models mostly resemble each other.",
+     "why": "US labs accuse Chinese rivals of distillation. This is a public test that others can inspect and repeat.",
+     "note": "Epoch says similar writing is a sign of possible distillation, not proof. It guesses the direction of copying from release dates.",
+     "source_name": "Epoch AI",
+     "source_url": "https://epoch.ai/publications/evidence-of-distillation",
+     "keywords": [
+      "131 models",
+      "Kimi K3 and GLM-5.3",
+      "Claude Fable 5",
+      "distillation"
+     ]
+    },
+    {
+     "title": "OpenAI staff often can't say what their AI agents decided",
+     "date": "18 Dec",
+     "published": "2026-12-18T17",
+     "what": "OpenAI quizzed 94 of its researchers on what Codex had done in their own recent sessions. On the decisions they rated most important, they were right 51% of the time. Guessing would give 33%. Codex made 16 times more research design decisions in November than in April.",
+     "why": "Agents are taking over research choices faster than people can keep track of them, even at the company that builds them.",
+     "note": "The 51% covers only questions people chose to answer; 43% of replies were \"not sure\". This is OpenAI's own study. Its original page was not opened directly.",
+     "source_name": "OpenAI (via Media Release)",
+     "source_url": "https://mediarelease.co/us/mr03994-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-res-18122026.html",
+     "keywords": [
+      "94 of its researchers",
+      "51% of the time",
+      "16 times more research design decisions"
+     ]
+    },
+    {
+     "title": "OpenAI models write fast software for a chip they had never seen",
+     "date": "18 Dec",
+     "published": "2026-12-18T16",
+     "what": "OpenAI gave its models only the manuals for the AI chip made by Etched. In 28 hours they wrote a working kernel for part of the Kimi K3 model. It reached 97% of the chip's estimated top speed. They also sped up one DeepSeek-V3.1 task by as much as 116%.",
+     "why": "Nvidia's software is a big reason rivals struggle. If AI can write chip software this quickly, switching to other chips gets easier.",
+     "note": "All results come from OpenAI and Etched. No independent test was found.",
+     "source_name": "Interesting Engineering",
+     "source_url": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours",
+     "keywords": [
+      "28 hours",
+      "97% of the chip's estimated top speed",
+      "116%",
+      "Etched"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Fake \"fixes\" on GitHub target Claude Code and Codex users",
+     "date": "Reported 19 Dec",
+     "published": "2026-12-19T15",
+     "what": "Attackers reply to bug reports on GitHub with made-up fixes written for each bug. The reply asks you to paste a PowerShell command, which installs malware. A researcher found 50 malicious comments from 36 accounts across 45 repositories, including OpenAI's Codex and Anthropic's Claude Code. At least one person appears to have run the command.",
+     "why": "If you use coding tools, never run a command from a stranger's comment. Anyone who did should treat the PC as hacked and change passwords and tokens from a clean machine.",
+     "note": "The final malware is not yet identified. When the campaign began is not stated.",
+     "source_name": "BleepingComputer",
+     "source_url": "https://bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
+     "keywords": [
+      "50 malicious comments",
+      "36 accounts across 45 repositories",
+      "PowerShell command",
+      "Claude Code"
+     ]
+    },
+    {
+     "title": "Konami store breach may expose 23 years of customer records",
+     "date": "Breach 16 Dec · widely reported 19 Dec",
+     "published": "2026-12-19T15",
+     "what": "An unknown attacker got into Konami Style, the game company's online store in Japan. Up to 2.24 million customer records and 6 million shipping records may have leaked. They go back to July 2003. Some PC game codes were also exposed. The store is offline.",
+     "why": "It shows the risk of keeping old customer data for decades.",
+     "note": "These are maximum figures; the investigation continues. Konami says passwords and card numbers were not included.",
+     "source_name": "Automaton",
+     "source_url": "https://automaton-media.com/en/news/konami-reports-security-breach-at-japan-online-store-with-2-24-million-accounts-potentially-affected-alongside-digital-game-codes/",
+     "keywords": [
+      "2.24 million customer records",
+      "6 million shipping records",
+      "July 2003"
+     ]
+    },
+    {
+     "title": "Pick n Pay's grocery app returns after a six-day shutdown",
+     "date": "Attack 11 Dec · back online by 19 Dec",
+     "published": "2026-12-19T10",
+     "what": "The South African supermarket chain closed its asap! delivery app and website on 12 December after a \"sophisticated, automated\" attack. They are now working again. Personal data of 34 customers was accessed, but no full card details.",
+     "why": "The company closed its online shop in the busy pre-Christmas period to limit the damage.",
+     "note": "The attackers are not named, and the exact reopening day was not confirmed.",
+     "source_name": "IOL",
+     "source_url": "https://iol.co.za/technology/2026-12-19-pick-n-pay-asap-back-online-after-six-day-cyberattack-shutdown/",
+     "keywords": [
+      "asap! delivery app",
+      "34 customers",
+      "12 December"
+     ]
+    },
+    {
+     "title": "Quest Diagnostics breach affects 2.45 million people",
+     "date": "Breach found 21 Oct · number given 18 Dec",
+     "published": "2026-12-18T21",
+     "what": "The US lab company says an intruder got into Quanum Lab Services Manager, the system doctors use to order tests and see results. It is now writing to about 2.45 million people. Exposed data may include Social Security numbers, test results, diagnosis codes and insurance IDs.",
+     "why": "Medical data can't be changed like a password, so it stays useful to criminals for years.",
+     "note": "Quest first disclosed the breach in October without a number. It says it has no evidence of misuse. The attacker is not named.",
+     "source_name": "Yahoo Finance / Reuters",
+     "source_url": "https://finance.yahoo.com/healthcare/articles/quest-diagnostics-says-over-2-215600417.html",
+     "keywords": [
+      "2.45 million people",
+      "Quanum Lab Services Manager",
+      "test results"
+     ]
+    },
+    {
+     "title": "Critical Linux network flaw is easier to reach than thought",
+     "date": "Test published 18 Dec · fix since October",
+     "published": "2026-12-18T20",
+     "what": "Google Project Zero's Jann Horn triggered CVE-2026-98432 with one ordinary TCP connection. Many administrators thought only servers using Multipath TCP were exposed. The flaw is rated 9.8 and has been in Linux since version 4.4. A fix has existed since October.",
+     "why": "Turning off Multipath TCP is not enough. Linux servers, including home servers, need the updated kernel.",
+     "note": "This was a lab test on a modified kernel. No attacks are reported, so it is neither a zero-day nor a known n-day attack. Google's own post was not opened directly.",
+     "source_name": "The Circuitry",
+     "source_url": "https://thecircuitry.to/brief/16756f8b-6547-4ed5-b876-875c3875574a",
+     "keywords": [
+      "CVE-2026-98432",
+      "one ordinary TCP connection",
+      "rated 9.8",
+      "fix has existed since October"
+     ]
+    },
+    {
+     "title": "US health insurance sites leak data of about 104,000 customers",
+     "date": "Breach 10 Dec · confirmed 18 Dec",
+     "published": "2026-12-18T20",
+     "what": "Vimo runs health insurance marketplaces for several US states. It confirmed that customer data was exposed in Illinois and Nevada. Illinois counts 63,126 people and Nevada about 41,000. Seven other states that use Vimo were not affected.",
+     "why": "It is part of a wave of attacks on US government systems this month. Some are believed to have used AI tools.",
+     "note": "The states have not said what kind of data was taken. Illinois said on 11 Dec that no data was affected, then corrected this. It is not known whether the attacks are linked.",
+     "source_name": "ABC News / AP",
+     "source_url": "https://abcnews.com/US/wireStory/customer-data-2-state-health-exchanges-exposed-after-139046846",
+     "keywords": [
+      "63,126 people",
+      "about 41,000",
+      "Vimo"
+     ]
+    },
+    {
+     "title": "CISA adds ten Mitel and Acronis flaws to its attack list",
+     "date": "18 Dec",
+     "published": "2026-12-18T19",
+     "what": "Follow-up (first covered 19 Dec: Mitel phone-system flaws and Acronis Backup flaws under attack). New: CISA added eight Mitel flaws and two Acronis flaws to its KEV list. US agencies must fix the Mitel flaws by 21 December.",
+     "why": "A three-day deadline means the attacks are serious. Companies using Mitel MiCollab should update this weekend.",
+     "note": "Whether the flaws were attacked before their fixes (zero-day) or after (n-day) is not stated. The Acronis due date was not checked.",
+     "source_name": "CISA",
+     "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+     "keywords": [
+      "eight Mitel flaws and two Acronis flaws",
+      "21 December",
+      "three-day deadline"
+     ]
+    },
+    {
+     "title": "1Password browser add-on could reveal your details to websites",
+     "date": "Reported 18 Dec · fixes 1 and 15 Dec",
+     "published": "2026-12-18T18",
+     "what": "Researcher Oren Yomtov of Terra found a side-channel in the 1Password browser extension. While the vault was unlocked, a website could guess your name, email addresses and some card digits. Updates on 1 and 15 December fixed names and card digits. Emails can still be exposed with default settings.",
+     "why": "Update the extension. Then turn off \"Show emails and usernames in autofill suggestions\" in its settings. Passwords were not exposed.",
+     "note": "BleepingComputer tried the demo on Chrome and Edge and saw no leak, according to another report. This is separate from the 1Password breach first covered 27 Nov.",
+     "source_name": "CyberInsider",
+     "source_url": "https://cyberinsider.com/1password-browser-extension-autofill-data-leak/",
+     "keywords": [
+      "side-channel",
+      "name, email addresses and some card digits",
+      "Emails can still be exposed"
+     ]
+    },
+    {
+     "title": "Microsoft moves its quantum-safe deadline up to the end of 2027",
+     "date": "18 Dec",
+     "published": "2026-12-18T17",
+     "what": "Follow-up (first covered 4 Dec: US agencies and eight tech firms urged a faster move to post-quantum cryptography). New: Microsoft wants its critical products on hybrid encryption by the end of 2027, not 2029. It also joined the Linux Foundation's Post-Quantum Cryptography Alliance.",
+     "why": "Microsoft says AI can now help find attacks on today's encryption. Companies that use Microsoft software will need to plan their own upgrades sooner.",
+     "note": "Microsoft has not said which products count as critical. A detailed plan is due in late January.",
+     "source_name": "CyberScoop",
+     "source_url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+     "keywords": [
+      "end of 2027, not 2029",
+      "hybrid encryption",
+      "Post-Quantum Cryptography Alliance"
+     ]
+    },
+    {
+     "title": "Nvidia's board explains why it brought Jensen Huang back",
+     "date": "Letter 16 Dec · reported 18 Dec",
+     "published": "2026-12-18T17",
+     "what": "Follow-up (first covered 24 Nov: Huang reinstated as CEO). New: in a letter to Senator Cory Booker, the board says it talked with Treasury Secretary Bessent and intelligence chief Jay Clayton after Huang quit. It says they did not discuss his return. An adviser to the vice president later said his return was not a security risk.",
+     "why": "Lawmakers want to know if the White House pushed for his return. The letter does not mention Trump, who says he convinced the company.",
+     "note": "Booker says the letter does not fully answer his questions. Sources differ by a day on when Huang quit (11 or 12 Nov).",
+     "source_name": "CBS News",
+     "source_url": "https://www.yahoo.com/news/politics/articles/nvidia-board-offers-congress-details-014228015.html",
+     "keywords": [
+      "Cory Booker",
+      "Bessent",
+      "did not discuss his return",
+      "does not mention Trump"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Israeli strikes kill 11 in Gaza as anti-government rally turns violent in Tel Aviv",
+     "date": "19 Dec",
+     "published": "2026-12-19T22",
+     "what": "Palestinian authorities say Israeli forces killed 11 people in Gaza on Saturday. In the Maghazi camp, a couple and their 14-year-old daughter died. That night, thousands of Netanyahu supporters protested against the new prime minister, Gadi Eisenkot. Police say 29 officers were hurt and more than 20 people were arrested.",
+     "why": "The new government faces pressure on two sides: a fragile Gaza ceasefire and angry street protests. Eisenkot is due to meet Trump next week.",
+     "note": "Gulf News gives both 8 and 11 for the Gaza toll on the same page. An earlier report gave the girl's age as 15. The Gaza details come from Gulf News, not RTÉ.",
+     "source_name": "RTÉ",
+     "source_url": "https://www.rte.ie/news/world/2026/1220/1603525-israel-protests/",
+     "keywords": [
+      "killed 11 people in Gaza",
+      "29 officers were hurt",
+      "Eisenkot is due to meet Trump"
+     ]
+    },
+    {
+     "title": "Houthis threaten Jeddah and all Saudi Red Sea ports; missile aimed at Riyadh shot down",
+     "date": "19 Dec",
+     "published": "2026-12-19T20",
+     "what": "Follow-up (first covered 26 Nov: Saudi Red Sea ports declared targets). New: the Houthis repeated the threat to all Saudi Red Sea ports and told workers and ships to leave at once. They claim strikes on three power stations in Jazan: Sabya, Al-Madaya and Al-Ausaila. The coalition says it destroyed a cruise missile and a drone fired toward the Riyadh region.",
+     "why": "Jeddah is the kingdom's main Red Sea port, and Jazan's power network has now been targeted repeatedly in four days.",
+     "note": "Saudi Arabia has not confirmed Saturday's Jazan claims. It confirmed only the Al-Madaya hit on 18 Dec, covered yesterday. Gulf News says in one place that the missile was ballistic.",
+     "source_name": "The Defense Post",
+     "source_url": "https://thedefensepost.com/2026/12/19/houthis-declare-jeddah-saudi-red-sea-ports-targets-urge-evacuation/",
+     "keywords": [
+      "all Saudi Red Sea ports",
+      "three power stations in Jazan",
+      "cruise missile and a drone",
+      "Riyadh region"
+     ]
+    },
+    {
+     "title": "Coalition hits Ras Isa port; Houthis say strikes near Sanaa killed 10",
+     "date": "19 Dec",
+     "published": "2026-12-19T19",
+     "what": "The Saudi-led coalition struck storage tanks and floating facilities at Ras Isa, a Houthi-held oil port. It also acted against three ships it accuses of smuggling. Separately, the Houthi health ministry says Saudi strikes on a road and gas station north of Sanaa killed 10 and wounded 33.",
+     "why": "The coalition is trying to cut off Houthi fuel and money. It warned it will act against any ship that skips UN inspection.",
+     "note": "The coalition did not report strikes in Sanaa, so the toll comes only from the Houthis; it rose from 7 earlier. What happened to the three ships is not stated. On 20 Dec the coalition denied ordering school evacuations.",
+     "source_name": "The New Arab",
+     "source_url": "https://www.newarab.com/news/coalition-strikes-sanaa-houthis-target-saudi-power-stations",
+     "keywords": [
+      "Ras Isa",
+      "three ships",
+      "killed 10 and wounded 33"
+     ]
+    },
+    {
+     "title": "Iran claims four more tankers burned; AFP finds no evidence of mines",
+     "date": "19 Dec",
+     "published": "2026-12-19T18",
+     "what": "Follow-up (first covered 18 Dec: at least eight tankers hit in 24 hours). New: the IRGC says four tankers caught fire in Hormuz on Saturday, two of them while moving oil between ships. AFP checked reports on about 200 attacks and none mentions a mine. Shipping groups say drones and missiles did the damage.",
+     "why": "Experts think Iran blames mines to scare ships away from routes it does not control. Attacks now average one a day, up from one every three days before October.",
+     "note": "The four tankers are not named and nobody independent has confirmed the fires. The UKMTO had issued no new warning by 18:25 UTC on 19 Dec, according to BSCN.",
+     "source_name": "The New Arab / AFP",
+     "source_url": "https://www.newarab.com/news/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis",
+     "keywords": [
+      "four tankers",
+      "about 200 attacks and none mentions a mine",
+      "drones and missiles",
+      "one a day"
+     ]
+    },
+    {
+     "title": "Drone strikes hit a market and a camp in Nyala, Sudan",
+     "date": "19 Dec",
+     "published": "2026-12-19T17",
+     "what": "Local sources say dozens of civilians were killed or wounded in Nyala, South Darfur. Drones hit three places, including a busy night market and the Dereig displacement camp. Witnesses say at least 10 people died in the camp, four of them children.",
+     "why": "Nyala is the base of the Rapid Support Forces, so Sudan's army strikes it often. Civilians are paying the price.",
+     "note": "No confirmed total toll. The report relies on unnamed witnesses and does not quote the army. The third place hit is not named.",
+     "source_name": "Sudan Tribune",
+     "source_url": "https://sudantribune.com/article/322526",
+     "keywords": [
+      "dozens of civilians",
+      "night market",
+      "Dereig displacement camp",
+      "Rapid Support Forces"
+     ]
+    },
+    {
+     "title": "Ukraine squeezes Russia's supply routes to Crimea",
+     "date": "17–19 Dec",
+     "published": "2026-12-19T12",
+     "what": "Follow-up (first covered 19 Nov: Crimean Bridge span collapsed). New: the ISW think tank says the attack on the night of 17–18 December collapsed road sections of the bridge. Trains still cross with light loads. Ukraine's drone commander claims traffic on the land route to Crimea is down 89%. Overnight drones also hit the Ilsky refinery and an aircraft plant in Rostov.",
+     "why": "Sevastopol is now limiting drivers to 40 litres of fuel, a sign that supplies are tight.",
+     "note": "The 89% figure is Ukraine's own claim. Yesterday's reports called the bridge damage unclear. The Rostov plant hit comes from local channels.",
+     "source_name": "ISW (via Mezha)",
+     "source_url": "https://mezha.net/eng/news/mezha-98322bf6f170e37bbf5a6806_russian_offensive_campaign",
+     "keywords": [
+      "collapsed road sections",
+      "down 89%",
+      "Ilsky refinery",
+      "40 litres of fuel"
+     ]
+    },
+    {
+     "title": "Russian attacks kill eight across Ukraine in a day",
+     "date": "18–19 Dec",
+     "published": "2026-12-19T10",
+     "what": "Local authorities report eight killed and at least 42 injured. Four of the dead were in Donetsk region. Russia fired three ballistic missiles and 155 drones overnight, and Ukraine says it stopped 126 drones. An energy site in Volyn, in the far west, was hit. Planned power cuts continue in most regions.",
+     "why": "Attacks on power stay heavy days before the first holiday truce, due around 24 December.",
+     "note": "Figures come from Ukrainian officials. One Bulgarian outlet reports four dead in Kyiv, which other sources do not support. Outlets disagree on the exact truce dates.",
+     "source_name": "HeyDay News (citing Kyiv Independent)",
+     "source_url": "https://heyday.news/articles/russian-attacks-kill-eight-ukraine-ballistic-missiles-volyn-energy-strike-4a0dd8fb",
+     "keywords": [
+      "eight killed and at least 42 injured",
+      "155 drones",
+      "Volyn",
+      "holiday truce"
+     ]
+    },
+    {
+     "title": "US approves $6 billion in weapons for Israel without Congress",
+     "date": "18 Dec",
+     "published": "2026-12-18T23",
+     "what": "Senator Jeanne Shaheen says the White House approved $6 billion in arms for Israel, going around the holds she had placed on the sales. The State Department confirmed 13 arms sales to four countries worth $7.75 billion in total.",
+     "why": "It skips the usual review by Congress, days before Israel's new prime minister visits Washington.",
+     "note": "The $6 billion figure comes from the senator. The State Department did not say which countries get what.",
+     "source_name": "Gulf News / AFP",
+     "source_url": "https://gulfnews.com/world/americas/us-approves-6b-arms-sale-to-israel-bypasses-congress-1.500789356",
+     "keywords": [
+      "$6 billion",
+      "Jeanne Shaheen",
+      "$7.75 billion"
+     ]
+    },
+    {
+     "title": "Trump threatens to pull US troops from South Korea, plans to meet Kim in 2027",
+     "date": "18 Dec",
+     "published": "2026-12-18T22",
+     "what": "Trump hosted South Korea's president, Lee Jae Myung, in Florida. He said US troops could leave if Seoul does not agree on trade and defence costs. The US has about 28,500 soldiers there. He also expects to meet North Korea's leader, Kim Jong Un, next year.",
+     "why": "The troops have helped deter North Korea since the 1950s. A withdrawal would change security across Asia.",
+     "note": "No date is set for the Kim meeting. One outlet says 45,000 troops; most say 28,500. Laws passed by Congress could limit a withdrawal.",
+     "source_name": "UPI",
+     "source_url": "https://www.upi.com/Top_News/US/2026/12/19/trump-north-korea-kim-jong-un/7751797697644",
+     "keywords": [
+      "Lee Jae Myung",
+      "about 28,500 soldiers",
+      "Kim Jong Un"
+     ]
+    },
+    {
+     "title": "Drones hit three cargo ships off Romania; captain missing",
+     "date": "18 Dec",
+     "published": "2026-12-18T21",
+     "what": "Drones struck three merchant ships near Sulina in the Black Sea. The tanker Oris Sofi caught fire and its captain is missing; the other 13 crew were rescued. The other ships are GMA Sultan and Queen B II. Romania's president says there is \"no doubt\" the drones were Russian and came from Crimea.",
+     "why": "This happened next to a NATO country's coast. Romanian and Turkish F-16 jets took off in response.",
+     "note": "Moscow had accused Kyiv of raising tension in the Black Sea the same day; no Russian reply to this attack was found. The distance from Sulina differs: 13 km or 13 nautical miles.",
+     "source_name": "Euronews",
+     "source_url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
+     "keywords": [
+      "three merchant ships",
+      "Oris Sofi",
+      "captain is missing",
+      "NATO country's coast"
+     ]
+    },
+    {
+     "title": "US puts new sanctions on Iran's oil and petrochemical trade",
+     "date": "18 Dec",
+     "published": "2026-12-18T18",
+     "what": "The US State Department named 12 companies, four people and one vessel. They include a customs broker, a shipping agent and two ship managers. Some are based in India, Pakistan and Turkey.",
+     "why": "Washington is going after the middlemen who help Iran sell oil despite the naval blockade.",
+     "note": "Reuters gives the parts of the list; the total of 12, four and one comes from other outlets quoting the State Department.",
+     "source_name": "Yahoo News / Reuters",
+     "source_url": "https://www.yahoo.com/news/politics/articles/us-issues-iran-related-sanctions-181134286.html",
+     "keywords": [
+      "12 companies, four people and one vessel",
+      "India, Pakistan and Turkey",
+      "naval blockade"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [
+    {
+     "title": "Magnitude 5.7 earthquake hits Van in eastern Türkiye",
+     "date": "20 Dec, 12:36 am local",
+     "published": "2026-12-19T21:36",
+     "what": "The quake struck the Muradiye district at a shallow depth of about 10 km. Five people were injured and two houses were partly damaged. At least 74 aftershocks followed. No deaths have been reported.",
+     "why": "Shallow quakes shake the ground harder. People felt this one in the nearby provinces of Ağrı, Iğdır, Hakkâri and Bitlis.",
+     "note": "The US Geological Survey measured 5.8. Checks of the area are still going on.",
+     "source_name": "Anadolu Agency",
+     "source_url": "https://www.aa.com.tr/en/turkiye/interior-minister-says-no-fatalities-reported-74-aftershocks-recorded-in-van-province/4164858",
+     "keywords": [
+      "Muradiye",
+      "Five people were injured",
+      "74 aftershocks",
+      "No deaths"
+     ]
+    },
+    {
+     "title": "El Niño rain kills 11 more in Ecuador; toll reaches 74",
+     "date": "Deaths on Friday, likely 18 Dec",
+     "published": "2026-12-19T21",
+     "what": "Heavy rain hit Manabí province on the coast. Nine people died in San Vicente and two in Manta. Ecuador now counts 74 rain-related deaths since 29 August. About 265,000 people are affected and 307 homes are destroyed.",
+     "why": "The UN says this is the strongest El Niño on record, and it is expected to peak in December and January.",
+     "note": "The report says only \"Friday\" for the 11 deaths, so the date is an inference. Another news site lists 12 people missing.",
+     "source_name": "APA / Xinhua",
+     "source_url": "https://en.apa.az/africa/death-toll-from-rain-related-disasters-in-ecuador-rises-to-74-543288",
+     "keywords": [
+      "74 rain-related deaths",
+      "San Vicente",
+      "265,000 people",
+      "strongest El Niño on record"
+     ]
+    },
+    {
+     "title": "Lampedusa shipwreck toll rises to 19, including nine children",
+     "date": "Shipwreck 18 Dec · toll 19 Dec",
+     "published": "2026-12-19T13",
+     "what": "Follow-up (first covered 19 Dec: at least 15 dead). New: rescuers found four more bodies, a woman, a man and two children. The boat left Zuwara in Libya on Wednesday and hit rocks early on Friday. Nine of the 19 dead are children. Thirty-two people survived.",
+     "why": "The sea crossing from Libya to Italy is among the deadliest migration routes in the world.",
+     "note": "Euronews says three people are still missing. The first count of 49 on board no longer adds up with 19 dead and 32 saved.",
+     "source_name": "Euronews",
+     "source_url": "https://www.euronews.com/2026/12/19/death-toll-rises-to-19-after-migrant-boat-hits-rocks-off-italys-lampedusa-island",
+     "keywords": [
+      "four more bodies",
+      "Nine of the 19 dead are children",
+      "Thirty-two people survived"
+     ]
+    },
+    {
+     "title": "China earthquake: 62 dead, survivors move into temporary homes",
+     "date": "Quake 14 Dec · housing update 18 Dec",
+     "published": "2026-12-18T12",
+     "what": "A magnitude 5.4 earthquake struck Huining County in Gansu province before dawn on 14 December, in snow and freezing cold. The official toll is 62 dead: 60 in Gansu and two in Ningxia. By 18 December, 1,720 of 2,112 planned temporary homes were up.",
+     "why": "A medium-sized quake was this deadly because it was shallow and hit weak rural houses while people slept.",
+     "note": "This was missed in earlier briefings. Wikipedia lists 64 dead. Chinese media give magnitude 5.8, the US Geological Survey 5.4. No number of missing people has been released.",
+     "older": true,
+     "source_name": "HeyDay News (citing Xinhua)",
+     "source_url": "https://heyday.news/articles/gansu-huining-earthquake-prefab-target-missed-1720-of-2112-5696e872",
+     "keywords": [
+      "Huining County",
+      "62 dead",
+      "1,720 of 2,112 planned temporary homes"
+     ]
+    },
+    {
+     "title": "Webb telescope spots what may be three moons around a distant planet",
+     "date": "9 Dec",
+     "published": "2026-12-09T15",
+     "what": "Astronomers saw dips in the light of STORM 58, a suspected young planet in the Orion Nebula. The dips fit three moons passing in front of it. The planet is about eight times heavier than Jupiter. The study is in The Astrophysical Journal Letters.",
+     "why": "Of nearly 6,500 known planets around other stars, none has a confirmed moon. These would be the first exomoons.",
+     "note": "Not confirmed. Dust around the planet could cause the same dips, so astronomers need to see them repeat.",
+     "older": true,
+     "source_name": "Harvard & Smithsonian CfA",
+     "source_url": "https://www.cfa.harvard.edu/news/star-nursery-close-earth-signs-three-newborn-moons",
+     "keywords": [
+      "STORM 58",
+      "three moons",
+      "Orion Nebula",
+      "none has a confirmed moon"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [
+    {
+     "title": "Nigeria rescues nine live pangolins from traffickers",
+     "date": "Rescues from 6 Dec · announced 19 Dec",
+     "published": "2026-12-19T09",
+     "what": "Customs officers in Nigeria stopped two smuggling attempts in Oyo State. They saved six pangolins on 6 December and three more later. A wildlife charity is caring for them and plans to return them to the wild.",
+     "why": "Pangolins are among the most trafficked mammals in the world, hunted for their scales and meat.",
+     "note": "The date of the second rescue is not clear; those three were handed over on 16 Dec. Arrests are not mentioned in the text checked.",
+     "source_name": "Vanguard",
+     "source_url": "https://www.vanguardngr.com/2026/12/customs-rescues-nine-live-pangolins-in-two-operations/",
+     "keywords": [
+      "six pangolins",
+      "Oyo State",
+      "most trafficked mammals"
+     ]
+    },
+    {
+     "title": "294-million-year-old skeleton found inside its burrow in Germany",
+     "date": "Study published this week · reported 18 Dec",
+     "published": "2026-12-18T15",
+     "what": "Scientists found a Diadectes skeleton with at least 130 bones inside a fossil burrow at the Bromacker quarry. This plant-eater was about 65 cm long without its tail. The scratch marks on the walls are too wide for its claws, so another animal probably dug the burrow.",
+     "why": "It is the earliest known case of an animal using another's burrow, about 40 million years older than the last record.",
+     "note": "The exact publication day in Communications Biology is not stated.",
+     "source_name": "Sci.News",
+     "source_url": "https://www.sci.news/paleontology/diadectes-absitus-burrow-15276.html",
+     "keywords": [
+      "Diadectes",
+      "at least 130 bones",
+      "Bromacker quarry",
+      "40 million years older"
+     ]
+    },
+    {
+     "title": "Smithsonian shows a rare Ankylosaurus skull",
+     "date": "On display from 18 Dec",
+     "published": "2026-12-18T14",
+     "what": "The US National Museum of Natural History has put a new Ankylosaurus skull on show until 3 January. It is only the fourth known skull of this armoured dinosaur. A fossil hunter found it in Montana in 2024.",
+     "why": "The skull is among the most complete ever found. Scientists are using 3D models to study how the animal lived.",
+     "note": "This is a museum display, not a published study.",
+     "source_name": "Smithsonian Magazine",
+     "source_url": "https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2026/12/17/ankylosaurus-the-smithsonians-newest-dinosaur-fossil-is-a-scientific-present-paleontologists-cant-wait-to-unwrap/",
+     "keywords": [
+      "only the fourth known skull",
+      "Montana in 2024",
+      "until 3 January"
+     ]
+    },
+    {
+     "title": "79 new fly species found in one Costa Rican forest area",
+     "date": "Study 17 Dec",
+     "published": "2026-12-17T14",
+     "what": "Researchers described 79 new species of Lespesia flies from the Guanacaste conservation area. Only 84 were known before in the whole world. The flies are parasitoids: their young grow inside caterpillars. Local experts raised caterpillars for over 40 years, and DNA tests told the flies apart.",
+     "why": "The flies look almost the same, so most were hidden in plain sight. Many live on just one kind of caterpillar, which makes them vulnerable if it disappears.",
+     "source_name": "EurekAlert",
+     "source_url": "https://www.eurekalert.org/news-releases/1156089",
+     "keywords": [
+      "79 new species",
+      "Only 84 were known before",
+      "parasitoids",
+      "over 40 years"
+     ]
+    },
+    {
+     "title": "Near-complete fossils reveal the closest known relative of dinosaurs",
+     "date": "Study 16 Dec",
+     "published": "2026-12-16T16",
+     "what": "Lewisuchus was a small meat-eating reptile that lived in Argentina 236 million years ago. New fossils from Talampaya National Park include its first full skull and hand. A study in Nature Ecology & Evolution places it as the closest known relative of dinosaurs.",
+     "why": "Several body features thought to belong only to dinosaurs were already there before them.",
+     "note": "Earlier studies placed the animal elsewhere on the family tree, so other experts may disagree.",
+     "source_name": "Nature Ecology & Evolution",
+     "source_url": "https://www.nature.com/articles/s41559-026-03242-8",
+     "keywords": [
+      "Lewisuchus",
+      "236 million years ago",
+      "first full skull and hand",
+      "closest known relative of dinosaurs"
+     ]
+    }
+   ]
+  }
+ ],
+ "terms": {
+  "pretraining": "The first and most expensive stage of building a language model, when it learns general knowledge from huge amounts of text.",
+  "MITNC-1.0": "\"MIT + NO CLAUDE\": a new software licence that lets everyone use the code freely except Anthropic.",
+  "interpretability": "Research that looks inside an AI model to understand why it gives the answers it does.",
+  "chain-of-thought": "The step-by-step reasoning an AI model writes before its answer. Researchers read it to spot bad behaviour.",
+  "METR": "A non-profit that tests advanced AI models for dangerous abilities and behaviour.",
+  "distillation": "Training one AI model on the answers of another, so it copies the other model's skills cheaply.",
+  "Codex": "OpenAI's coding agent, which writes and runs software by itself.",
+  "Etched": "A US start-up that makes chips built only for running AI models.",
+  "Muse": "Meta's AI assistant and the family of AI models behind it.",
+  "Skydive": "ChatGPT's feature for controlling your computer by talking or typing to it.",
+  "PowerShell": "A Windows tool for typing commands. It is powerful, so attackers like to trick people into using it.",
+  "malware": "Harmful software, such as programs that steal passwords or lock files.",
+  "repositories": "Online folders on sites like GitHub that hold a project's code and its bug reports.",
+  "TCP connection": "The standard way two computers open a reliable link over the internet, for example to load a web page.",
+  "Multipath TCP": "An optional feature that lets one internet connection use several routes at once, such as Wi-Fi and mobile data.",
+  "updated kernel": "The kernel is the core of an operating system, which controls the hardware. Updating it needs a restart.",
+  "zero-day": "A security flaw that attackers exploit before a fix exists, so even fully updated systems are exposed.",
+  "n-day": "A flaw attacked after its fix is already out. Only systems that haven't installed the update are at risk.",
+  "post-quantum cryptography": "New encryption designed to stay safe even against future quantum computers.",
+  "hybrid encryption": "Using today's encryption and a quantum-safe method together, so data stays safe if one of them is broken.",
+  "side-channel": "A way to learn secrets from indirect clues, here the changing height of a menu, instead of breaking in.",
+  "KEV": "Known Exploited Vulnerabilities: the US government's list of flaws that hackers are confirmed to be using.",
+  "CISA": "The US government agency responsible for cybersecurity.",
+  "cruise missile": "A guided missile that flies low like a small jet plane, so radar sees it late.",
+  "ballistic missiles": "Missiles that fly a high, arcing path and come down very fast. They are hard to intercept.",
+  "Ras Isa": "An oil port on Yemen's Red Sea coast, held by the Houthis.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "naval blockade": "Warships stopping other ships from reaching or leaving a country's ports.",
+  "petrochemical": "Chemicals made from oil and gas, used for plastics, fertiliser and many other goods.",
+  "holds": "A senator can place a \"hold\" to delay a decision, such as an arms sale, while asking questions.",
+  "NATO": "A defence alliance of 32 countries, mostly in Europe and North America. An attack on one is treated as an attack on all.",
+  "ISW": "Institute for the Study of War, a US think tank that publishes daily maps and reports on conflicts.",
+  "Rapid Support Forces": "A paramilitary group that has fought Sudan's army for control of the country since April 2023.",
+  "aftershocks": "Smaller earthquakes that follow a bigger one in the same area.",
+  "El Niño": "A natural warming of the tropical Pacific Ocean, every few years, that changes weather worldwide.",
+  "exomoons": "Moons that orbit planets outside our solar system.",
+  "Orion Nebula": "A huge cloud of gas and dust about 1,500 light-years away where new stars are being born.",
+  "parasitoids": "Insects whose young grow inside or on another insect and finally kill it.",
+  "Lewisuchus": "A small meat-eating reptile from Argentina, closely related to dinosaurs but not one itself.",
+  "Diadectes": "An early four-legged plant-eater that lived before the dinosaurs, related to the ancestors of reptiles and mammals.",
+  "pangolins": "Shy, ant-eating mammals covered in hard scales, found in Africa and Asia.",
+  "Ankylosaurus": "A large plant-eating dinosaur with bony armour on its back and a club on its tail.",
+  "kernel for part": "Here, a kernel is a small, very fast program that runs one piece of an AI model's maths on a chip."
+ },
+ "radar": [
+  {
+   "title": "UN leadership:",
+   "text": "The Security Council meets again tomorrow, 21 Dec, to look for a caretaker chief before Guterres leaves on 31 Dec."
+  },
+  {
+   "title": "Foxconn leak:",
+   "text": "The WhiteArmor gang's 19 Dec deadline has passed. No report of a published leak was found yet. Watch for stolen files appearing online."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Sulat AI & Tech News — Developers answer Anthropic's research block with a \"NO CLAU",
+   "url": "https://news.sulat.com/2026/12/20/mitnc-license/"
+  },
+  {
+   "name": "AI Toolly digest — ChatGPT's Skydive computer control arrives on Windows",
+   "url": "https://aitoolly.com/ai-news/2026-12-19"
+  },
+  {
+   "name": "MacRumors — Meta will let its Muse assistant feed Facebook and Instagram",
+   "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/"
+  },
+  {
+   "name": "The Decoder — Google DeepMind's interpretability chief quits and calls for",
+   "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/"
+  },
+  {
+   "name": "Epoch AI — Study: some Chinese AI models write strikingly like Claude a",
+   "url": "https://epoch.ai/publications/evidence-of-distillation"
+  },
+  {
+   "name": "OpenAI (via Media Release) — OpenAI staff often can't say what their AI agents decided",
+   "url": "https://mediarelease.co/us/mr03994-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-res-18122026.html"
+  },
+  {
+   "name": "Interesting Engineering — OpenAI models write fast software for a chip they had never",
+   "url": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours"
+  },
+  {
+   "name": "BleepingComputer — Fake \"fixes\" on GitHub target Claude Code and Codex users",
+   "url": "https://bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+  },
+  {
+   "name": "Automaton — Konami store breach may expose 23 years of customer records",
+   "url": "https://automaton-media.com/en/news/konami-reports-security-breach-at-japan-online-store-with-2-24-million-accounts-potentially-affected-alongside-digital-game-codes/"
+  },
+  {
+   "name": "IOL — Pick n Pay's grocery app returns after a six-day shutdown",
+   "url": "https://iol.co.za/technology/2026-12-19-pick-n-pay-asap-back-online-after-six-day-cyberattack-shutdown/"
+  },
+  {
+   "name": "Yahoo Finance / Reuters — Quest Diagnostics breach affects 2.45 million people",
+   "url": "https://finance.yahoo.com/healthcare/articles/quest-diagnostics-says-over-2-215600417.html"
+  },
+  {
+   "name": "The Circuitry — Critical Linux network flaw is easier to reach than thought",
+   "url": "https://thecircuitry.to/brief/16756f8b-6547-4ed5-b876-875c3875574a"
+  },
+  {
+   "name": "ABC News / AP — US health insurance sites leak data of about 104,000 custome",
+   "url": "https://abcnews.com/US/wireStory/customer-data-2-state-health-exchanges-exposed-after-139046846"
+  },
+  {
+   "name": "CISA — CISA adds ten Mitel and Acronis flaws to its attack list",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "name": "CyberInsider — 1Password browser add-on could reveal your details to websit",
+   "url": "https://cyberinsider.com/1password-browser-extension-autofill-data-leak/"
+  },
+  {
+   "name": "CyberScoop — Microsoft moves its quantum-safe deadline up to the end of 2",
+   "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
+  },
+  {
+   "name": "CBS News — Nvidia's board explains why it brought Jensen Huang back",
+   "url": "https://www.yahoo.com/news/politics/articles/nvidia-board-offers-congress-details-014228015.html"
+  },
+  {
+   "name": "RTÉ — Israeli strikes kill 11 in Gaza as anti-government rally tur",
+   "url": "https://www.rte.ie/news/world/2026/1220/1603525-israel-protests/"
+  },
+  {
+   "name": "The Defense Post — Houthis threaten Jeddah and all Saudi Red Sea ports; missile",
+   "url": "https://thedefensepost.com/2026/12/19/houthis-declare-jeddah-saudi-red-sea-ports-targets-urge-evacuation/"
+  },
+  {
+   "name": "The New Arab — Coalition hits Ras Isa port; Houthis say strikes near Sanaa",
+   "url": "https://www.newarab.com/news/coalition-strikes-sanaa-houthis-target-saudi-power-stations"
+  },
+  {
+   "name": "The New Arab / AFP — Iran claims four more tankers burned; AFP finds no evidence",
+   "url": "https://www.newarab.com/news/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
+  },
+  {
+   "name": "Sudan Tribune — Drone strikes hit a market and a camp in Nyala, Sudan",
+   "url": "https://sudantribune.com/article/322526"
+  },
+  {
+   "name": "ISW (via Mezha) — Ukraine squeezes Russia's supply routes to Crimea",
+   "url": "https://mezha.net/eng/news/mezha-98322bf6f170e37bbf5a6806_russian_offensive_campaign"
+  },
+  {
+   "name": "HeyDay News (citing Kyiv Independent) — Russian attacks kill eight across Ukraine in a day",
+   "url": "https://heyday.news/articles/russian-attacks-kill-eight-ukraine-ballistic-missiles-volyn-energy-strike-4a0dd8fb"
+  },
+  {
+   "name": "Gulf News / AFP — US approves $6 billion in weapons for Israel without Congres",
+   "url": "https://gulfnews.com/world/americas/us-approves-6b-arms-sale-to-israel-bypasses-congress-1.500789356"
+  },
+  {
+   "name": "UPI — Trump threatens to pull US troops from South Korea, plans to",
+   "url": "https://www.upi.com/Top_News/US/2026/12/19/trump-north-korea-kim-jong-un/7751797697644"
+  },
+  {
+   "name": "Euronews — Drones hit three cargo ships off Romania; captain missing",
+   "url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea"
+  },
+  {
+   "name": "Yahoo News / Reuters — US puts new sanctions on Iran's oil and petrochemical trade",
+   "url": "https://www.yahoo.com/news/politics/articles/us-issues-iran-related-sanctions-181134286.html"
+  },
+  {
+   "name": "Anadolu Agency — Magnitude 5.7 earthquake hits Van in eastern Türkiye",
+   "url": "https://www.aa.com.tr/en/turkiye/interior-minister-says-no-fatalities-reported-74-aftershocks-recorded-in-van-province/4164858"
+  },
+  {
+   "name": "APA / Xinhua — El Niño rain kills 11 more in Ecuador; toll reaches 74",
+   "url": "https://en.apa.az/africa/death-toll-from-rain-related-disasters-in-ecuador-rises-to-74-543288"
+  },
+  {
+   "name": "Euronews — Lampedusa shipwreck toll rises to 19, including nine childre",
+   "url": "https://www.euronews.com/2026/12/19/death-toll-rises-to-19-after-migrant-boat-hits-rocks-off-italys-lampedusa-island"
+  },
+  {
+   "name": "HeyDay News (citing Xinhua) — China earthquake: 62 dead, survivors move into temporary hom",
+   "url": "https://heyday.news/articles/gansu-huining-earthquake-prefab-target-missed-1720-of-2112-5696e872"
+  },
+  {
+   "name": "Harvard & Smithsonian CfA — Webb telescope spots what may be three moons around a distan",
+   "url": "https://www.cfa.harvard.edu/news/star-nursery-close-earth-signs-three-newborn-moons"
+  },
+  {
+   "name": "Vanguard — Nigeria rescues nine live pangolins from traffickers",
+   "url": "https://www.vanguardngr.com/2026/12/customs-rescues-nine-live-pangolins-in-two-operations/"
+  },
+  {
+   "name": "Sci.News — 294-million-year-old skeleton found inside its burrow in Ger",
+   "url": "https://www.sci.news/paleontology/diadectes-absitus-burrow-15276.html"
+  },
+  {
+   "name": "Smithsonian Magazine — Smithsonian shows a rare Ankylosaurus skull",
+   "url": "https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2026/12/17/ankylosaurus-the-smithsonians-newest-dinosaur-fossil-is-a-scientific-present-paleontologists-cant-wait-to-unwrap/"
+  },
+  {
+   "name": "EurekAlert — 79 new fly species found in one Costa Rican forest area",
+   "url": "https://www.eurekalert.org/news-releases/1156089"
+  },
+  {
+   "name": "Nature Ecology & Evolution — Near-complete fossils reveal the closest known relative of d",
+   "url": "https://www.nature.com/articles/s41559-026-03242-8"
+  },
+  {
+   "name": "Gulf News — live updates 19 Dec",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+  },
+  {
+   "name": "Gulf News — live updates 20 Dec",
+   "url": "https://gulfnews.com/uae/middle-east-war-houthis-threaten-saudi-ports-israeli-strikes-kill-8-in-gaza-1.500790113"
+  },
+  {
+   "name": "BSCN — Hormuz tanker claims",
+   "url": "https://bsc.news/news/iran-four-hormuz-tankers-mines-fire"
+  },
+  {
+   "name": "Arab News — coalition denies school evacuation claims",
+   "url": "https://www.arabnews.com/middle-east/claims-coalition-forces-requested-evacuation-of-yemeni-schools-are-baseless-coalition-3017121"
+  },
+  {
+   "name": "Marine Insight — ships hit off Romania",
+   "url": "https://www.marineinsight.com/black-sea-drones-three-ships-romania-sulina/"
+  },
+  {
+   "name": "NBC News — Nvidia board letter",
+   "url": "https://nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421"
+  },
+  {
+   "name": "OfficeChai — MIT + No Claude licence",
+   "url": "https://officechai.com/ai/developers-release-mit-no-claude-license-that-bars-anthropic-from-using-their-code-after-company-restricts-pretraining-research-in-new-models/"
+  },
+  {
+   "name": "Wikipedia — 2026 Huining earthquake",
+   "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
+  }
+ ]
+}

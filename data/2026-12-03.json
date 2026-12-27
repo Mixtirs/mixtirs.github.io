@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-03",
+ "date_label": "Thursday, 3 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "Debris from an intercepted Houthi cruise missile hit a Riyadh office tower this morning and injured 4 people. Saudi Arabia has asked the UN Security Council to label the Houthis a terrorist group. Russia killed at least 17 people in strikes across Ukraine, and an LNG tanker was hit in Hormuz. In AI, AWS now lets customers run Claude on their own premises.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Claude comes to customer data centers through AWS AI Factories",
+     "date": "2 Dec",
+     "what": "At re:Invent, AWS and Anthropic said Claude Opus, Sonnet and Haiku can run inside customers' own data centers, with AWS operating the hardware. Claude Code and Cowork are included. Claude Managed Agents also launched in preview on Bedrock. These agents run inside the customer's own AWS account.",
+     "why": "Banks, governments and energy companies that couldn't use cloud AI can now deploy Claude. Akbank and Petrobras are named as early users.",
+     "note": "No general-availability date was given. Fable runs only in a 'limited number of regions', and those regions aren't named.",
+     "source_url": "https://siliconangle.com/2026/12/02/aws-and-anthropic-bring-frontier-ai-to-customers-on-premises-environments/",
+     "source_name": "SiliconANGLE",
+     "published": "2026-12-03T99",
+     "keywords": [
+      "Claude Opus"
+     ]
+    },
+    {
+     "title": "Nvidia announces Nemotron 4 open models; Vera Rubin output tops 1,000 racks a month",
+     "date": "2 Dec",
+     "what": "At GTC Washington, Nvidia announced the Nemotron 4 open model family, with Nemotron 4 Super planned for early 2027. Nvidia says it is now building more than 1,000 Vera Rubin racks a month, and that AWS and Google Cloud run them in production.",
+     "why": "This adds another US open-weights option just after Amazon's Ergo. The Rubin ramp affects how much compute the AI labs can get.",
+     "note": "No model sizes, licence or weights-release details are given. The 5x throughput claim comes from Nvidia, and no independent benchmarks are available yet.",
+     "source_url": "https://analyticsindiamag.com/ai-news/nvidia-unveils-nemotron-4-vera-rubin-ramps-to-1000-racks-a-month",
+     "source_name": "Analytics India Magazine",
+     "published": "2026-12-03T98",
+     "keywords": [
+      "GTC Washington",
+      "Nemotron 4",
+      "Vera Rubin"
+     ]
+    },
+    {
+     "title": "Claude app launches on Apple Watch",
+     "date": "1 Dec",
+     "what": "A dedicated voice-first Claude app for watchOS 26 is available on all plans, including the free tier. It can access reminders, location and calendar.",
+     "why": "Claude is moving further into consumer devices.",
+     "source_url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+     "source_name": "TechCrunch",
+     "published": "2026-12-03T97",
+     "keywords": []
+    },
+    {
+     "title": "Anthropic CFO sells about $75M of shares after the IPO",
+     "date": "Sale 27 Nov · filed 1 Dec",
+     "what": "Krishna Rao sold about 830,000 shares at an average of $90 to $91.80, from options with an exercise price of about $1.30.",
+     "why": "This is the first large insider sale since the IPO. Investors are watching insider selling ahead of the lock-up expiry.",
+     "note": "The figures come from Inc42's reading of the SEC filing. I did not open the filing itself.",
+     "source_url": "https://inc42.com/buzz/anthropics-cfo-krishna-rao-nets-75-2-mn-in-post-ipo-share-sale/",
+     "source_name": "Inc42",
+     "published": "2026-12-03T96",
+     "keywords": [
+      "$90",
+      "$91.80",
+      "$1.30"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Microsoft: AI-assisted CyberStrikeAI attack compromised an ISP in minutes",
+     "date": "Reported 1 Dec",
+     "what": "The operator queried subscriber records about 7 minutes after the first recovered command, and planted web shells on 3 peer servers within 13 minutes. Microsoft also describes 7 other AI-driven Linux intrusions, including against government, rail and university targets. The operator later switched to an ARTEX fork called 'Hounded'.",
+     "why": "This is more evidence of machine-speed intrusions. Credentials stored in readable config files were the key weakness.",
+     "note": "No intrusion dates or threat actor are named. Microsoft confirms the attack was AI-assisted, not fully autonomous.",
+     "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+     "source_name": "Microsoft Security Blog",
+     "published": "2026-12-03T99",
+     "keywords": [
+      "7 minutes",
+      "13 minutes"
+     ]
+    },
+    {
+     "title": "Docker Sandboxes flaw lets agent kits steal AI and GitHub keys",
+     "date": "Fixed 30 Nov · reported 1 Dec",
+     "what": "In CVE-2026-136998 (CVSS 8.2), an updated third-party agent kit could redirect host-injected OpenAI, Anthropic or GitHub credentials to a new destination. Endor Labs found it, and Docker fixed it in v0.55.0.",
+     "why": "Developers running coding agents in sandboxes should upgrade, review kit approvals and rotate keys.",
+     "note": "The affected range differs between sources. CSA says 0.43.0–0.54.x, while GBHackers confirms only 0.43.0. No exploitation in the wild has been reported.",
+     "source_url": "https://gbhackers.com/docker-sandboxes-vulnerability/",
+     "source_name": "GBHackers",
+     "published": "2026-12-03T98",
+     "keywords": [
+      "CVE-2026-136998",
+      "CVSS 8.2"
+     ]
+    },
+    {
+     "title": "3,501 malicious Hugging Face Spaces posing as game cheats",
+     "date": "29–30 Nov · reported 1 Dec",
+     "what": "JFrog found Spaces tied to 1,559 GitHub repositories that deliver an infostealer. It takes browser credentials, cookies, and Steam and Roblox tokens. Hugging Face has disabled them.",
+     "why": "AI model hubs are being used for mass malware distribution.",
+     "note": "The malware family hasn't been named.",
+     "source_url": "https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/",
+     "source_name": "JFrog Research",
+     "published": "2026-12-03T97",
+     "keywords": []
+    },
+    {
+     "title": "18-year-old flaw in EDK II PXE network-boot code, found by Google and Anthropic AI",
+     "date": "Advisory 22 Oct · reported ~2 Dec",
+     "what": "CVE-2026-97631 (TianoCore severity 9.5) is an IPv6 buffer overflow in the code that boots servers over the network. Google used it to bypass Secure Boot in a lab. HPE and Supermicro have fixed BIOS builds, but Ubuntu is still evaluating and Debian stable is unpatched.",
+     "why": "Patching firmware is slow. Turn off PXE where it isn't needed and isolate provisioning networks.",
+     "note": "The publication date of The Hacker News article isn't stated. The EDK II advisory still lists the bug as unpatched even though a fix has shipped.",
+     "source_url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+     "source_name": "The Hacker News",
+     "published": "2026-12-03T96",
+     "keywords": [
+      "CVE-2026-97631",
+      "Secure Boot"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthi missile debris hits a Riyadh tower, 4 injured",
+     "date": "2–3 Dec",
+     "what": "Debris from an intercepted cruise missile hit an office tower, injuring 2 Saudis and 2 Egyptians. On 2 Dec the coalition says it downed another cruise missile, a ballistic missile at Jazan and 3 drones, and destroyed a launch platform in Hajjah. The Houthis say Saudi jets carried out 124 strikes.",
+     "why": "The capital keeps getting hit despite interceptions, and civilians are increasingly in harm's way.",
+     "note": "The Houthis' figure of 124 strikes is not confirmed by the coalition, and the Houthis have not commented on the Riyadh attack.",
+     "source_url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+     "source_name": "Al Jazeera",
+     "published": "2026-12-03T99",
+     "keywords": [
+      "3 drones",
+      "124 strikes"
+     ]
+    },
+    {
+     "title": "Saudi Arabia asks the UN Security Council to designate the Houthis as terrorists",
+     "date": "2 Dec",
+     "what": "Saudi envoy Faris Al-Otaibi said condemnation alone is 'insufficient', citing hits on KAFD on 19 and 24 Nov and on a Jazan refinery. Yemen's envoy demanded that Iran pay compensation.",
+     "why": "Riyadh is seeking international backing as the conflict widens.",
+     "source_url": "https://www.arabnews.com/middle-east/saudi-arabia-vows-firm-response-to-houthi-attacks-urges-un-security-council-to-label-militia-terrorist-3014972",
+     "source_name": "Arab News",
+     "published": "2026-12-03T98",
+     "keywords": [
+      "Faris Al-Otaibi"
+     ]
+    },
+    {
+     "title": "LNG tanker hit in Hormuz; US issues Gulf advisory",
+     "date": "1–2 Dec",
+     "what": "UKMTO says the Liberian-flagged LNG carrier MT Glasgow was hit by an unknown projectile while sailing out of Hormuz, and its crew is safe. The day before, a drone reportedly hit the crude tanker MT Leader. Iran threatened regional energy sites if its own are hit. The US issued a security advisory for Kuwait, Bahrain and Saudi Arabia.",
+     "why": "Attacks have now spread from crude tankers to LNG carriers. This was the second day in a row a tanker was attacked.",
+     "note": "No one has been blamed for the Glasgow attack, and UKMTO did not name the ship (India did). The Iranian threat and the US advisory come from Khaleej Times live-blog headlines only.",
+     "source_url": "https://gsmglobalnews.com/article/d20261202-hormuzglasgow1.html",
+     "source_name": "GSM Global News (citing UKMTO/Reuters)",
+     "published": "2026-12-03T97",
+     "keywords": [
+      "Liberian-flagged LNG",
+      "MT Glasgow",
+      "MT Leader"
+     ]
+    },
+    {
+     "title": "Russian strikes kill at least 17 across Ukraine; German embassy in Kyiv damaged",
+     "date": "2 Dec",
+     "what": "Strikes hit central Kyiv near the National Opera, a Kharkiv bus station (6 dead) and Zaporizhzhia, and power was cut in 8 regions. Russia claims it shot down 852 Ukrainian drones. NATO discussed intercepting Russian missiles over western Ukraine.",
+     "why": "Strikes on Ukraine's grid are escalating, and the risk of spillover into NATO countries is rising.",
+     "note": "Death tolls differ: Al Jazeera says at least 17, Ukraine's Interior Ministry says 24, and ZMINA says 25. Russia's figure of 852 drones can't be verified.",
+     "source_url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack",
+     "source_name": "Al Jazeera",
+     "published": "2026-12-03T96",
+     "keywords": [
+      "National Opera",
+      "6 dead"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Huang in the Senate",
+   "text": "Jensen Huang is due to appear before the Senate Banking Committee today, following his 12-hour closed-door House session."
+  },
+  {
+   "title": "NATO air shield",
+   "text": "Watch whether allies agree to shoot down Russian missiles over western Ukraine."
+  }
+ ],
+ "sources": [
+  {
+   "name": "SiliconANGLE — AWS & Anthropic on-premises",
+   "url": "https://siliconangle.com/2026/12/02/aws-and-anthropic-bring-frontier-ai-to-customers-on-premises-environments/"
+  },
+  {
+   "name": "Analytics India Magazine — Nemotron 4 / Vera Rubin",
+   "url": "https://analyticsindiamag.com/ai-news/nvidia-unveils-nemotron-4-vera-rubin-ramps-to-1000-racks-a-month"
+  },
+  {
+   "name": "TechCrunch — Claude on Apple Watch",
+   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+  },
+  {
+   "name": "Inc42 — Anthropic CFO share sale",
+   "url": "https://inc42.com/buzz/anthropics-cfo-krishna-rao-nets-75-2-mn-in-post-ipo-share-sale/"
+  },
+  {
+   "name": "Microsoft Security Blog — CyberStrikeAI",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+  },
+  {
+   "name": "GBHackers — Docker Sandboxes CVE-2026-136998",
+   "url": "https://gbhackers.com/docker-sandboxes-vulnerability/"
+  },
+  {
+   "name": "CSA CISO Daily Briefing, 2 Dec",
+   "url": "https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-02/"
+  },
+  {
+   "name": "JFrog — malicious HF Spaces",
+   "url": "https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/"
+  },
+  {
+   "name": "The Hacker News — EDK II PXE flaw",
+   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+  },
+  {
+   "name": "Al Jazeera — Riyadh tower",
+   "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+  },
+  {
+   "name": "Arab News — Saudi at UNSC",
+   "url": "https://www.arabnews.com/middle-east/saudi-arabia-vows-firm-response-to-houthi-attacks-urges-un-security-council-to-label-militia-terrorist-3014972"
+  },
+  {
+   "name": "GSM Global News — MT Glasgow",
+   "url": "https://gsmglobalnews.com/article/d20261202-hormuzglasgow1.html"
+  },
+  {
+   "name": "Khaleej Times — live updates, 2 Dec",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-2-2026"
+  },
+  {
+   "name": "Al Jazeera — Ukraine strikes",
+   "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+  },
+  {
+   "name": "Interior Ministry toll via Glavnoe",
+   "url": "https://glavnoe.in.ua/en/news-en/russian-attacks-on-ukraine-on-2-december-killed-24-people-and-injured-more-than-90-interior-ministry"
+  }
+ ],
+ "terms": {
+  "malware": "Harmful software, such as programs that steal passwords or lock files.",
+  "repositories": "Online folders on sites like GitHub that hold a project's code and its bug reports.",
+  "cruise missile": "A guided missile that flies low like a small jet plane, so radar sees it late.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "NATO": "A defence alliance of 32 countries, mostly in Europe and North America. An attack on one is treated as an attack on all.",
+  "ARTEX": "An AI-powered hacking framework, built for penetration testing, that attackers now use to automate break-ins.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy office that collects and shares reports of attacks on ships.",
+  "sandbox": "A locked-down area where code runs so it can't touch the rest of the system. A \"sandbox escape\" breaks out of it."
+ }
+}

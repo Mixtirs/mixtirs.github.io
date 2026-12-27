@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-02",
+ "date_label": "Wednesday, 2 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "A Houthi missile strike inside Saudi Arabia killed 60 Yemeni government soldiers, the deadliest single attack on Saudi soil so far. Iran says three tankers hit its mines in Hormuz, which sent Brent up almost 5% to $94.79. In tech, governments in Canada and the UK are blaming large breaches on AI-assisted attackers.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Amazon releases Ergo, an open-weights model, plus the Trainium3SR system",
+     "date": "1 Dec",
+     "what": "Amazon announced Ergo at re:Invent. It is an open-weights model for agentic coding, with weights on Hugging Face under Amazon's own commercial-use licence, and Bedrock pricing of $1/$3 per 1M tokens. Trainium3SR pairs Trainium3 with SRAM chips, and Amazon says it runs Ergo about 5x faster.",
+     "why": "This is the first serious US open-weights contender against Chinese labs, and Amazon is moving away from its Nova strategy.",
+     "note": "The benchmark and speed claims are Amazon's own. GeekWire does not give a parameter count. The 1.1 trillion figure comes only from secondary (KuCoin) reporting. The aboutamazon.com primary page could not be opened.",
+     "source_url": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/",
+     "source_name": "GeekWire",
+     "published": "2026-12-02T99",
+     "keywords": [
+      "$1/$3",
+      "1M"
+     ]
+    },
+    {
+     "title": "OpenAI and AWS bring cyber models to Bedrock; GPT-6.2 Cyber 'coming soon'",
+     "date": "1 Dec",
+     "what": "GPT-6 Cyber, GPT-6 Sol and GPT-6 Luna are now available on Bedrock through Daybreak. GPT-6.2 Cyber is 'coming soon'. OpenAI is funding up to $25M in AWS credits ($50k per eligible essential-services customer, until 31 Mar 2027), and Bedrock Managed Agents for OpenAI is in preview.",
+     "why": "OpenAI frontier models are now distributed on AWS, and offensive-capable cyber models are reaching more defenders.",
+     "note": "TokenPost reported GPT-6.2 Cyber as 'launched'. OpenAI's own page says only that it is coming soon to Bedrock.",
+     "source_url": "https://openai.com/index/openai-aws-reinvent-2026/",
+     "source_name": "OpenAI",
+     "published": "2026-12-02T98",
+     "keywords": [
+      "$25M",
+      "$50"
+     ]
+    },
+    {
+     "title": "Huang testifies under oath and denies Nvidia broke export laws",
+     "date": "1 Dec",
+     "what": "In a closed-door interview with the House Foreign Affairs and China committee leaders, Huang said Nvidia complied with export laws. He also said he did not believe ex-Megaspeed executive Alice Huang was a spy, and that, to his knowledge, Megaspeed did not divert chips to China.",
+     "why": "This could lead to tighter chip controls. Huang has his first public hearing, before Senate Banking, on 3 Dec.",
+     "note": "Lawmakers' 'willful blindness' remark (Rep. Mast, per a CNBC/NPR headline) could not be checked: both articles were blocked.",
+     "source_url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+     "source_name": "TechCrunch",
+     "published": "2026-12-02T97",
+     "keywords": [
+      "House Foreign Affairs",
+      "Alice Huang",
+      "Senate Banking"
+     ]
+    },
+    {
+     "title": "Google separates search history from AI training",
+     "date": "30 Nov",
+     "what": "A new setting lets users keep their search history while opting out of its use for training generative AI. It will roll out globally over the coming months.",
+     "why": "This reverses the all-or-nothing policy Google introduced earlier this year, after pressure from consumer advocacy groups.",
+     "source_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+     "source_name": "TechCrunch",
+     "published": "2026-12-02T96",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Canada: 125,000 files stolen from its military export-permit system",
+     "date": "Detected 25 Nov · reported 1–2 Dec",
+     "what": "Hackers stole at least 125,000 files from NEXCOL, Canada's online system for military and strategic export permits. It affected about 4,600 individuals and organisations, and the system was offline until 28 Nov. PM Carney says AI was likely used.",
+     "why": "Exporter and technology data on defence goods has been exposed. Other federal systems, including the military recruitment platform, were also hit.",
+     "note": "The primary source (India Today) was blocked, so these details come from an aggregator summary. No attribution has been made.",
+     "source_url": "https://khanlist.com/story/hackers-steal-125000-files-from-canadas-military-export-a9da419c",
+     "source_name": "KhanList (via India Today)",
+     "published": "2026-12-02T99",
+     "keywords": [
+      "125,000 files"
+     ]
+    },
+    {
+     "title": "React2Keys steals 50,000+ credentials via the React2Shell flaw",
+     "date": "30 Nov",
+     "what": "CloudSEK says an actor exploited CVE-2025-55182 on more than 19,000 Next.js hosts across 400+ organisations. It took AI, cloud, database, payment and crypto credentials.",
+     "why": "A year-old CVSS 10 bug is still being exploited at scale. Patch it and rotate any exposed keys.",
+     "note": "The scale figures are CloudSEK estimates. Reports differ on whether the flaw sits in React Server Components or Next.js Server Actions.",
+     "source_url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+     "source_name": "Dark Reading",
+     "published": "2026-12-02T98",
+     "keywords": [
+      "CVE-2025-55182",
+      "400+ organisations",
+      "CVSS 10"
+     ]
+    },
+    {
+     "title": "UK says the attack on its welfare department was AI-enabled",
+     "date": "Detected 26 Nov · stated 30 Nov",
+     "what": "The DWP took its public-facing systems offline. PM Burnham called it a 'serious incident' and said its speed points to AI tools. Payments continue, but new claims are disrupted, and there is no evidence yet that data was stolen.",
+     "why": "A second G7 government now publicly blames AI-assisted attackers.",
+     "source_url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+     "source_name": "TechCrunch",
+     "published": "2026-12-02T97",
+     "keywords": []
+    },
+    {
+     "title": "CISA adds Rejetto HFS and TYPO3 flaws to KEV",
+     "date": "30 Nov",
+     "what": "CVE-2026-61500, an HFS admin-cookie forgery that leads to RCE, is due for federal agencies to fix by 3 Dec. It was used as a relay against Check Point servers. CVE-2026-125160, a TYPO3 information leak, is due 14 Dec.",
+     "why": "The HFS deadline is tomorrow. Old file servers are being used as AI-attack relays.",
+     "source_url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+     "source_name": "The Hacker News",
+     "published": "2026-12-02T96",
+     "keywords": [
+      "CVE-2026-61500",
+      "CVE-2026-125160"
+     ]
+    },
+    {
+     "title": "Unit 42: CyberAv3ngers rewrote PLC logic at US water and UK energy sites",
+     "date": "30 Nov",
+     "what": "Unit 42 tracked TGR-STA-1128 from Jan 2025 to Aug 2026. The group targeted internet-exposed PLCs, extracted and modified project logic, and altered HMI values.",
+     "why": "This moves from defacement to tampering with physical processes.",
+     "note": "The safety-logic rewrite claim comes from a cited CISA advisory, not Unit 42's own observation. The article cites two different advisory numbers (AA26-097A and AA26-231A).",
+     "source_url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+     "source_name": "Unit 42",
+     "published": "2026-12-02T95",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Iran claims 3 tankers hit its Hormuz mines; Brent +4.8%",
+     "date": "1 Dec",
+     "what": "The IRGC says the tankers were hit off Musandam on a 'southern route' it had not authorised. Brent settled at $94.79 and WTI at $86.41. Ghalibaf says Hormuz stays closed until the blockade is lifted. Trump says 'we don't need an agreement any longer'.",
+     "why": "Oil reversed November's fall. The US–Iran deadlock is deepening while Qatar keeps up its mediation efforts.",
+     "note": "UKMTO had issued no alerts for the three claimed incidents (ABC), and none were independently confirmed.",
+     "source_url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+     "source_name": "CBS News live",
+     "published": "2026-12-02T99",
+     "keywords": [
+      "$94.79",
+      "$86.41"
+     ]
+    },
+    {
+     "title": "Daytime Russian missile strike on Kyiv kills 4",
+     "date": "1 Dec",
+     "what": "Five Tu-160 bombers launched cruise missiles, killing 4 and injuring 20+ in Kyiv. There were also casualties in Zaporizhzhia and Izyum. Zelensky met NATO's SACEUR Grynkewich in Kyiv on 30 Nov to discuss security guarantees.",
+     "why": "Daytime strikes on the capital are a pressure tactic while the guarantee talks continue.",
+     "source_url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv",
+     "source_name": "Al Jazeera",
+     "published": "2026-12-02T98",
+     "keywords": [
+      "NATO's SACEUR Grynkewich"
+     ]
+    },
+    {
+     "title": "Houthi missiles kill 60 Yemeni soldiers inside Saudi Arabia",
+     "date": "Night of 30 Nov–1 Dec",
+     "what": "Three missiles hit a unit at Al-Thuwaylah near the border, with more than 150 wounded, who were taken to hospitals in Asir. The Muslim World League condemned the attacks.",
+     "why": "This is the deadliest Houthi strike on Saudi territory in this war, and it shows Yemeni forces are now staging from Saudi soil.",
+     "note": "The figures come from three unnamed Yemeni military sources speaking to AFP. Saudi Arabia has not confirmed them.",
+     "source_url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-missile-attack-kills-60-yemeni-soldiers-saudi-arabia",
+     "source_name": "Middle East Eye (AFP)",
+     "published": "2026-12-02T97",
+     "keywords": [
+      "150 wounded",
+      "Muslim World League"
+     ]
+    },
+    {
+     "title": "Houthi drone sets fire at a Khamis Mushait gas site; 370,000 displaced in Yemen",
+     "date": "30 Nov",
+     "what": "The coalition reports a limited fire with no casualties, and says operational capacity was not affected. The WFP says more than 370,000 people have been displaced, mostly into Taiz, Lahij and Aden.",
+     "why": "Southern Saudi energy infrastructure is being hit repeatedly, and Yemen's humanitarian crisis is growing fast.",
+     "note": "Sources describe the target differently: a gas station (Al Jazeera), a civilian gas plant (Gulf News), or a gas facility (Khaleej Times).",
+     "source_url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000",
+     "source_name": "Al Jazeera",
+     "published": "2026-12-02T96",
+     "keywords": [
+      "370,000 people"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Huang in public",
+   "text": "On 3 Dec Huang testifies before the Senate Banking Committee, his first open session, after Nvidia's general counsel appears today."
+  },
+  {
+   "title": "Israel–Iran",
+   "text": "Eisenkot aims to have his government sworn in this week, with a 6 Dec mandate deadline. Trump has asked Israel to hold off strikes until then."
+  }
+ ],
+ "sources": [
+  {
+   "name": "GeekWire — Amazon Ergo / Trainium3SR",
+   "url": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/"
+  },
+  {
+   "name": "OpenAI — AWS re:Invent 2026",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+  },
+  {
+   "name": "TechCrunch — Huang testimony",
+   "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+  },
+  {
+   "name": "TechCrunch — Google AI training control",
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+  },
+  {
+   "name": "KhanList — Canada NEXCOL breach",
+   "url": "https://khanlist.com/story/hackers-steal-125000-files-from-canadas-military-export-a9da419c"
+  },
+  {
+   "name": "TechCrunch — UK DWP attack",
+   "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+  },
+  {
+   "name": "Dark Reading — React2Keys",
+   "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
+  },
+  {
+   "name": "The Hacker News — Rejetto HFS / TYPO3 KEV",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+  },
+  {
+   "name": "Unit 42 — CyberAv3ngers",
+   "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/"
+  },
+  {
+   "name": "Middle East Eye — 60 soldiers killed",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-missile-attack-kills-60-yemeni-soldiers-saudi-arabia"
+  },
+  {
+   "name": "CBS News — Iran war live",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/"
+  },
+  {
+   "name": "ABC News — Iran live",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+  },
+  {
+   "name": "Nation Thailand — oil prices 1 Dec",
+   "url": "https://www.nationthailand.com/news/world/40074157"
+  },
+  {
+   "name": "Khaleej Times — live updates 1 Dec",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-1-2026"
+  },
+  {
+   "name": "Al Jazeera — Khamis Mushait / Yemen displacement",
+   "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
+  },
+  {
+   "name": "Gulf News — gas plant attack",
+   "url": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-arabia-reports-houthi-drone-attack-on-gas-plant-as-oil-prices-edge-higher-1.500766886"
+  },
+  {
+   "name": "Al Jazeera — Kyiv strikes",
+   "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
+  }
+ ],
+ "terms": {
+  "CISA": "The US government agency responsible for cybersecurity.",
+  "cruise missile": "A guided missile that flies low like a small jet plane, so radar sees it late.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "NATO": "A defence alliance of 32 countries, mostly in Europe and North America. An attack on one is treated as an attack on all.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy office that collects and shares reports of attacks on ships.",
+  "Brent": "The main world price for crude oil.",
+  "WTI": "West Texas Intermediate, the main benchmark price for US crude oil.",
+  "Taiz": "A large city in south-west Yemen, held by the recognised government and surrounded by the Houthis.",
+  "frontier models": "The most capable AI models available at a given time.",
+  "Megaspeed": "A Singapore company accused of helping Nvidia's restricted AI chips reach China."
+ }
+}

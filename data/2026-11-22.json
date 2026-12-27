@@ -1,0 +1,286 @@
+{
+ "date": "2026-11-22",
+ "date_label": "Sunday, 22 November 2026",
+ "window": "Last 24–48 hours",
+ "summary": "The Houthis fired three more ballistic missiles at Riyadh and told ships to leave Jeddah, and an Iranian strike set fire to a civilian industrial site in Bahrain. In cyber, Amazon reports a China-linked group used AI agents to find and exploit a zero-day.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "NPR: Anthropic worker claims a major math result with AI help",
+     "date": "21 Nov",
+     "what": "NPR reports that an Anthropic employee says they solved a famous unsolved math problem with AI assistance.",
+     "why": "If it holds up, it is another sign that frontier models are contributing to research-level mathematics.",
+     "note": "We could not open the NPR article (blocked to automated access), so the problem, the model and expert reaction are unconfirmed. This may be a different case from the Jacobian-conjecture counterexample by Levent Alpöge using Claude Fable (July 2026).",
+     "source_url": "https://www.npr.org/2026/11/21/g-s1-154922/anthropic-worker-claims-to-have-solved-a-holy-grail-of-math-problems-with-the-help-of-ai",
+     "source_name": "NPR",
+     "published": "2026-11-22T99",
+     "keywords": []
+    },
+    {
+     "title": "Microsoft Ignite: AI agents get their own Entra ID identities",
+     "date": "17–20 Nov",
+     "what": "At Ignite, Microsoft said AI agents can be given Entra ID identities and managed through Microsoft Foundry.",
+     "why": "Agents become directory objects that can be governed, audited and revoked like staff accounts.",
+     "note": "This comes only from a secondary, AI-translated weekly roundup. We did not open a Microsoft primary source.",
+     "source_url": "https://note.com/quirky_loris6436/n/n1e7d7176a703?hl=en",
+     "source_name": "note.com weekly AI roundup",
+     "published": "2026-11-22T98",
+     "keywords": [
+      "Entra ID",
+      "Microsoft Foundry"
+     ]
+    },
+    {
+     "title": "Reson8 releases Rumble-2-Flash open-weights speech model",
+     "date": "18 Nov",
+     "what": "A 0.5B-parameter speech-recognition model released under Apache 2.0, with automatic language detection across more than 40 languages. It runs on Transformers and vLLM.",
+     "why": "A small, permissively licensed ASR model that can run on-device or be self-hosted.",
+     "note": "Details come from a release tracker. We did not open the Hugging Face blog.",
+     "source_url": "https://huggingface.co/blog/rumble-2-flash",
+     "source_name": "Hugging Face blog (via nocode.mba tracker)",
+     "published": "2026-11-22T97",
+     "keywords": [
+      "0.5B",
+      "Apache 2.0"
+     ]
+    },
+    {
+     "title": "US and 9 partners sign 'San Francisco Declaration' on AI supply chains",
+     "older": true,
+     "date": "15 Nov",
+     "what": "Signed under the US-led Pax Silica initiative by the US, Australia, India, Israel, Japan, South Korea, Qatar, Singapore, the UAE and the UK. It sets up working groups on AI adoption, supply chains and security.",
+     "why": "Saudi Arabia is not a signatory, but the UAE and Qatar are. Germany, Sweden, the Netherlands and the EU are expected to join.",
+     "note": "The signing date (Sunday 15 Nov) is inferred from the article's 16 Nov date. One roundup says it was announced on 20 Nov.",
+     "source_url": "https://www.businesstoday.com.my/2026/11/16/us-nine-partners-sign-pact-to-secure-ai-supply-chains/",
+     "source_name": "Business Today (Malaysia)",
+     "published": "2026-11-22T96",
+     "keywords": [
+      "US-led Pax Silica",
+      "South Korea"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "AI agents found a MONAI Label zero-day, used to root a university server",
+     "date": "21 Nov",
+     "what": "Amazon Threat Intelligence says a suspected China-linked group used autonomous agents to find a path-traversal flaw in MONAI Label 0.8.5 and earlier. In the default no-login setup it allows unauthenticated file writes.",
+     "why": "This is a real-world case of AI agents finding and exploiting a zero-day. A fix is merged in source, but there is no patched release yet.",
+     "note": "No CVE ID is given.",
+     "source_url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
+     "source_name": "The Hacker News",
+     "published": "2026-11-22T99",
+     "keywords": [
+      "Threat Intelligence",
+      "MONAI Label 0.8",
+      "zero-day"
+     ]
+    },
+    {
+     "title": "Critical GnuPG GPGME double-free (CVE-2026-129975)",
+     "date": "20 Nov",
+     "what": "A malicious OpenPGP key with an overly long user ID triggers a double free in GPGME before 2.3.0. Remote code execution is not ruled out.",
+     "why": "It affects mail and XMPP clients, Samba and Gpg4win. Update to GPGME 2.3.0.",
+     "source_url": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
+     "source_name": "The Hacker News",
+     "published": "2026-11-22T98",
+     "keywords": [
+      "GPGME 2.3"
+     ]
+    },
+    {
+     "title": "Apache Roller RCE (CVE-2026-129448) added to CISA KEV",
+     "date": "20 Nov",
+     "what": "An unauthenticated deserialization flaw via XML-RPC (CVSS 9.8) is being exploited, according to Apache. SAP NetWeaver CVE-2025-42884 was added to KEV at the same time. Federal agencies must patch by 23 Nov.",
+     "why": "Public blog servers running Roller are exposed to drive-by takeover.",
+     "note": "The attacker and exploitation method have not been disclosed. THN says there are no public reports of SAP exploitation.",
+     "source_url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
+     "source_name": "The Hacker News",
+     "published": "2026-11-22T97",
+     "keywords": [
+      "CVSS 9.8",
+      "CVE-2025-42884"
+     ]
+    },
+    {
+     "title": "Linux KVM flaw leaks host memory on AMD hosts (CVE-2026-99312)",
+     "date": "Fixed ~17 Nov · disclosed 18 Nov",
+     "what": "Terra Security read about 127 GB of host memory from a DigitalOcean VM through nested virtualization. DigitalOcean has live-patched its fleet.",
+     "why": "Cloud operators should update host kernels or disable nested virtualization.",
+     "note": "The fix and disclosure dates are inferred from 'Tuesday' and 'the next day' in the article.",
+     "source_url": "https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html",
+     "source_name": "The Hacker News",
+     "published": "2026-11-22T96",
+     "keywords": [
+      "127 GB",
+      "DigitalOcean VM"
+     ]
+    },
+    {
+     "title": "JPMorgan, Visa and Mastercard blame third parties for N0n data leak",
+     "date": "20 Nov",
+     "what": "The N0n extortion group leaked data it says belongs to customers of these banks and card networks. The firms say the data came from third-party providers.",
+     "why": "It is another major vendor-supply-chain exposure in financial services.",
+     "note": "This is based on the SecurityWeek listing summary only. We did not open the full article, so the vendors and record counts are unknown.",
+     "source_url": "https://www.securityweek.com/jpmorgan-visa-mastercard-cite-third-party-incidents-amid-data-leak/",
+     "source_name": "SecurityWeek",
+     "published": "2026-11-22T95",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Iranian attack sets fire to Bahrain industrial facility",
+     "date": "21 Nov (late)",
+     "what": "Bahrain says a civilian industrial facility was hit and caught fire. The IRGC says it targeted US air-defence radars at al-Rafa and Awali bases. CENTCOM called Iran's claim of an attack on an F-16 false.",
+     "why": "Iran's strikes are now causing civilian damage in GCC states.",
+     "note": "No casualty figures. It is unconfirmed whether the facility is linked to the bases.",
+     "source_url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-21-2026",
+     "source_name": "Khaleej Times live, 21 Nov",
+     "published": "2026-11-22T99",
+     "keywords": []
+    },
+    {
+     "title": "Iran diplomacy: Qatari team in Tehran; Trump rejects terms",
+     "date": "20–21 Nov",
+     "what": "A Qatari team held two hours of talks in Tehran. Trump said Iran's terms are unacceptable but that he will make 'a deal that is permanent'. Iran's deputy FM called the US blockade an 'act of war'. Brent was headed for a weekly loss of about 4%.",
+     "why": "Back-channel talks continue while the fighting goes on. Oil markets are pricing in some de-escalation.",
+     "note": "The source gives no Brent price level. Another tanker was hit near Oman, with conflicting UKMTO (projectile) and Iranian (mine) accounts.",
+     "source_url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-21-2026",
+     "source_name": "Khaleej Times live, 21 Nov",
+     "published": "2026-11-22T98",
+     "keywords": [
+      "4%"
+     ]
+    },
+    {
+     "title": "Ukraine: drones hit Russian MoD cargo ship in Baltic; Kryvyi Rih struck",
+     "date": "20–21 Nov",
+     "what": "Ukrainian drones hit the sanctioned Sparta II in the Gulf of Finland, and it drifted into Finnish waters. Overnight Russia fired 3 missiles and 148 drones; 2 were killed and 58 injured in Kryvyi Rih. Zelensky proposed local ceasefires to evacuate 15 Dnipro-bank villages.",
+     "why": "The war now reaches NATO's Baltic waters. Lavrov calling Kyiv 'Russian land' undercuts US peace efforts.",
+     "note": "Finland and Estonia gave different locations for the strike on the ship.",
+     "source_url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-21-2026",
+     "source_name": "ISW / Critical Threats",
+     "published": "2026-11-22T97",
+     "keywords": [
+      "3 missiles",
+      "148 drones",
+      "58 injured"
+     ]
+    },
+    {
+     "title": "Three Houthi ballistic missiles fired at Riyadh; Jeddah threatened",
+     "date": "21 Nov",
+     "what": "The coalition says it intercepted three missiles early Saturday and later a drone. The Houthis told ships to leave Jeddah, said Saudi airspace was unsafe, and threatened the Al-Shuqaiq power station. Pakistan condemned the attack on Riyadh's financial district.",
+     "why": "The Houthis are now openly threatening Saudi Arabia's Red Sea export route and civilian infrastructure.",
+     "note": "Khaleej Times says one of the three missiles targeted the south, not Riyadh. Sources also disagree on whether the later drone was heading for Riyadh or the south.",
+     "source_url": "https://www.aljazeera.com/news/2026/11/21/saudi-led-coalition-intercepts-three-houthi-missiles-headed-for-riyadh",
+     "source_name": "Al Jazeera",
+     "published": "2026-11-22T96",
+     "keywords": [
+      "Saudi Arabia's Red Sea"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Jeddah",
+   "text": "Watch whether the Houthis strike Red Sea ports or shipping now that they have issued evacuation warnings."
+  },
+  {
+   "title": "Pax Silica",
+   "text": "Germany, Sweden, the Netherlands and the EU are expected to sign the AI supply-chain declaration this week."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Al Jazeera — coalition intercepts Houthi missiles, 21 Nov",
+   "url": "https://www.aljazeera.com/news/2026/11/21/saudi-led-coalition-intercepts-three-houthi-missiles-headed-for-riyadh"
+  },
+  {
+   "name": "Khaleej Times — live updates, 21 Nov",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-21-2026"
+  },
+  {
+   "name": "EA WorldView — Day 267",
+   "url": "https://eaworldview.com/2026/11/us-war-on-iran-houthi-saudi-arabia-missiles/"
+  },
+  {
+   "name": "ISW — Russian Offensive Campaign Assessment, 21 Nov",
+   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-21-2026"
+  },
+  {
+   "name": "The Hacker News — MONAI Label zero-day",
+   "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html"
+  },
+  {
+   "name": "The Hacker News — GPGME flaw",
+   "url": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html"
+  },
+  {
+   "name": "The Hacker News — KEV additions",
+   "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html"
+  },
+  {
+   "name": "The Hacker News — Linux KVM flaw",
+   "url": "https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html"
+  },
+  {
+   "name": "SecurityWeek — JPMorgan/Visa/Mastercard",
+   "url": "https://www.securityweek.com/jpmorgan-visa-mastercard-cite-third-party-incidents-amid-data-leak/"
+  },
+  {
+   "name": "NPR — Anthropic math claim",
+   "url": "https://www.npr.org/2026/11/21/g-s1-154922/anthropic-worker-claims-to-have-solved-a-holy-grail-of-math-problems-with-the-help-of-ai"
+  },
+  {
+   "name": "note.com — weekly AI roundup 15–21 Nov",
+   "url": "https://note.com/quirky_loris6436/n/n1e7d7176a703?hl=en"
+  },
+  {
+   "name": "nocode.mba AI release tracker",
+   "url": "https://www.nocode.mba/ai-release-tracker"
+  },
+  {
+   "name": "Business Today — San Francisco Declaration",
+   "url": "https://www.businesstoday.com.my/2026/11/16/us-nine-partners-sign-pact-to-secure-ai-supply-chains/"
+  }
+ ],
+ "terms": {
+  "zero-day": "A security flaw that attackers exploit before a fix exists, so even fully patched systems are exposed.",
+  "KEV": "CISA's list of flaws confirmed to be used in real attacks. US agencies must fix them by a set deadline.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "holds": "A senator can place a \"hold\" to delay a decision, such as an arms sale, while asking questions.",
+  "NATO": "A defence alliance of 32 countries, mostly in Europe and North America. An attack on one is treated as an attack on all.",
+  "remote code execution": "An attacker can run their own commands on the target over the network: usually the worst kind of flaw.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy office that collects and shares reports of attacks on ships.",
+  "Brent": "The main world price for crude oil.",
+  "transformer": "In a power network, equipment that changes the voltage so electricity can be delivered to homes.",
+  "frontier models": "The most capable AI models available at a given time."
+ }
+}

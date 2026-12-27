@@ -1,0 +1,235 @@
+{
+ "date": "2026-11-17",
+ "date_label": "Tuesday, 17 November 2026",
+ "window": "Last 24–48 hours",
+ "summary": "Anthropic is set to price the largest IPO on record and debut on Nasdaq on Nov 19, valued at up to about $1.4T. Meanwhile, mines and projectiles are damaging tankers in the Strait of Hormuz, and the Houthis are escalating against Saudi Arabia.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic releases Claude Fable 5.2 and Mythos 5.2",
+     "date": "Nov 10–16",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Anthropic says both models are better at coding, reasoning and vision. Pricing drops to $8/$40 per million input/output tokens, down from $10/$50. Mythos stays limited to vetted cyber and biomedical organizations.",
+     "why": "It's a capability upgrade and a 20% price cut ahead of the IPO, which puts pressure on competitors' pricing.",
+     "published": "2026-11-17T99",
+     "keywords": [
+      "$8/$40",
+      "$10/$50",
+      "20%"
+     ]
+    },
+    {
+     "title": "New Claude Enterprise tools",
+     "date": "Nov 10–16",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Launches include Claude Meetings, Whiteboards, Sheets and Data, plus connectors for Adobe, Atlassian and HubSpot.",
+     "why": "Anthropic is moving deeper into workplace suites that Microsoft and Google dominate.",
+     "published": "2026-11-17T98",
+     "keywords": [
+      "Claude Meetings"
+     ]
+    },
+    {
+     "title": "IPO set for this week",
+     "date": "Nov 10–16",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "The price range is $70–78 a share, with about $61–64B raised publicly and a roughly $26B private placement. Trading is expected to start Nov 19.",
+     "why": "It's the benchmark valuation for the AI sector. The valuation is down from the earlier $2T talk, and Q3 showed a $567M operating loss.",
+     "published": "2026-11-17T97",
+     "keywords": [
+      "$70–78 a share",
+      "$61–64B",
+      "$26B",
+      "$2T",
+      "$567M"
+     ]
+    },
+    {
+     "title": "Chinese releases: Alibaba Qwen4-Max Pro and Tencent Hy4 Flash",
+     "date": "Nov 16",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Qwen4-Max is listed as proprietary. Tencent's license isn't stated.",
+     "why": "There was no major new open-weight model this cycle. China's top-tier models are increasingly closed.",
+     "published": "2026-11-17T96",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Cursor supply-chain breach",
+     "date": "Nov 16",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Attackers used a leaked key stored at Fireworks AI to plant malicious versions of the Claude Code extension in Cursor's marketplace cache. They were live for about 11 hours and could have reached up to 5,000 users.",
+     "why": "AI developer tooling is now a top target. Audit your extensions and rotate credentials.",
+     "published": "2026-11-17T99",
+     "keywords": [
+      "11 hours",
+      "5,000 users"
+     ]
+    },
+    {
+     "title": "Check Point gateways hit with wipers",
+     "date": "Nov 16",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Attackers chained PHP2Shell remote-code-execution flaws with a root escalation to plant webshells, backdoors and wipers. The first wave hit Israeli organizations starting Oct 30.",
+     "why": "The flaw was patched Oct 21, so any unpatched edge appliance is exposed.",
+     "published": "2026-11-17T98",
+     "keywords": []
+    },
+    {
+     "title": "Maersk confirms data theft",
+     "date": "Nov 16",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "WhiteArmor claims about 100GB taken from a legacy system and demands $5M.",
+     "why": "Systems inherited through acquisitions are a recurring weak point.",
+     "published": "2026-11-17T97",
+     "keywords": [
+      "100GB",
+      "$5M"
+     ]
+    },
+    {
+     "title": "N-able and Outlook zero-days exploited",
+     "date": "Nov 16",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "The N-able N-central flaw was exploited within hours of proof-of-concept code being published. The Outlook bug (CVE-2026-124194) leaks NTLMv2 hashes and was fixed in November's Patch Tuesday.",
+     "why": "The window between disclosure and exploitation has shrunk to hours, so patch quickly.",
+     "published": "2026-11-17T96",
+     "keywords": [
+      "N-able N-central",
+      "CVE-2026-124194",
+      "November's Patch Tuesday"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthi–Saudi escalation",
+     "date": "Nov 16–17",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "The Saudi-led coalition says the Houthis launched drones at Mecca and Riyadh, and the Houthis are advancing toward Aden. The Houthis say Saudi strikes killed three people, and Riyadh named a new commander for the coalition.",
+     "why": "The 2022 truce has collapsed, and there are direct threats to Saudi cities.",
+     "published": "2026-11-17T99",
+     "keywords": []
+    },
+    {
+     "title": "Strait of Hormuz under attack",
+     "date": "Nov 16–17",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Iran says mines have damaged six tankers since Sunday. A third US carrier has reportedly arrived in the region.",
+     "why": "This is a direct risk to Gulf exports, although oil prices are steady for now.",
+     "published": "2026-11-17T98",
+     "keywords": []
+    },
+    {
+     "title": "Diplomacy on the US–Iran war",
+     "date": "Nov 16–17",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Vice President Vance ruled out a prolonged war. Pakistan is trying to revive talks, and Iran is refusing UN nuclear inspections until the war ends.",
+     "why": "There's no off-ramp yet, but mediators are active.",
+     "published": "2026-11-17T97",
+     "keywords": [
+      "President Vance"
+     ]
+    },
+    {
+     "title": "Israel–Lebanon and Gaza",
+     "date": "Nov 16–17",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Israel made its first deep strike in Lebanon in months. Germany is pressing Israel to let more aid into Gaza before winter.",
+     "why": "The June ceasefire with Hezbollah is fragile.",
+     "published": "2026-11-17T96",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Trump–Putin–Xi meeting",
+   "text": "Their first trilateral meeting is planned in Shenzhen on Nov 18–19, which could shift the Ukraine negotiations. Separately, Ukraine reportedly launched about 600 drones at Moscow."
+  },
+  {
+   "title": "Anthropic's first trading day (Nov 19)",
+   "text": "It lands the same week as Nvidia's earnings, so it will test AI market sentiment."
+  },
+  {
+   "title": "Note from this briefing",
+   "text": "A few caveats: several sources are aggregators, and the dollar figures for the IPO differ slightly between reports. I couldn't load the France 24 page on Ukraine, so the drone figure comes from its headline only."
+  }
+ ],
+ "sources": [
+  {
+   "name": "AI Business",
+   "url": "https://aibusiness.com/generative-ai/anthropic-launches-new-ai-models"
+  },
+  {
+   "name": "Kuwait Times",
+   "url": "https://kuwaittimes.com/article/53372/business/anthropic-reveals-new-models-ahead-of-wall-st-debut/"
+  },
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html"
+  },
+  {
+   "name": "UPI",
+   "url": "https://www.upi.com/Top_News/US/2026/11/10/anthropic-ipo-stock-range-nasdaq/6651794326745/"
+  },
+  {
+   "name": "LLM Stats",
+   "url": "https://llm-stats.com/llm-updates"
+  },
+  {
+   "name": "Opper",
+   "url": "https://opper.ai/model-releases"
+  },
+  {
+   "name": "Innovate Cybersecurity",
+   "url": "https://innovatecybersecurity.com/security-threat-advisory/top-10-cybersecurity-news-november-16-2026-and-more/"
+  },
+  {
+   "name": "Khaleej Times",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-16-2026"
+  },
+  {
+   "name": "AP via KSAT",
+   "url": "https://www.ksat.com/news/world/2026/11/16/houthis-accuse-saudi-arabia-of-strikes-that-killed-3-including-a-child-and-other-mideast-news/"
+  },
+  {
+   "name": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-17-2026/4127219"
+  },
+  {
+   "name": "France 24",
+   "url": "https://france24.com/en/europe/20261116-live-600-ukrainian-drones-target-moscow-strike-crimea-bridge-halts-traffic"
+  }
+ ],
+ "terms": {
+  "root": "Full administrator control of a system: the attacker can do anything.",
+  "proof-of-concept": "Public code that shows a flaw really works. It often turns into a ready-made attack tool within days.",
+  "backdoor": "Hidden access that lets an attacker return to a computer whenever they want."
+ }
+}

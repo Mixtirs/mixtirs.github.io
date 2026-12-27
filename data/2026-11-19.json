@@ -1,0 +1,227 @@
+{
+ "date": "2026-11-19",
+ "date_label": "Thursday, 19 November 2026",
+ "window": "Last 24–48 hours",
+ "summary": "Anthropic priced the largest IPO on record at $83 a share (about $81B raised, $1.5T valuation) and starts trading on Nasdaq as ANT today. In the Gulf, the Saudi-led coalition launched a major air campaign on the Houthis while Iran hit Kuwait and Bahrain.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic prices record IPO at $83; trades as ANT today",
+     "date": "Priced 18 Nov · trades 19 Nov",
+     "what": "Priced above its $70–78 range: about 980M Class A shares, roughly $81B raised, $1.5T valuation, Nasdaq ticker ANT.",
+     "why": "It is the largest IPO ever, topping SpaceX, and makes Anthropic a public company with quarterly disclosure.",
+     "note": "Amount raised differs: AP/PBS says about $81B, while a Bloomberg headline says $107.3B. The Bloomberg article was blocked, so the reason for the gap is unconfirmed.",
+     "source_url": "https://www.pbs.org/newshour/economy/anthropic-prices-its-ipo-at-83-per-share-valuing-the-ai-giant-at-1-5-trillion",
+     "source_name": "PBS NewsHour (AP)",
+     "published": "2026-11-19T99",
+     "keywords": [
+      "$70–78",
+      "980M",
+      "$81B",
+      "$1.5T"
+     ]
+    },
+    {
+     "title": "OpenAI releases GPT-6.2 Astra and GPT-6.2 Sol",
+     "date": "17–18 Nov",
+     "what": "Astra is the frontier model ($8/$40 per M tokens, 20% cheaper than GPT-6 Astra). Sol is for everyday work ($2/$10). Both are in ChatGPT Work, Codex and the API.",
+     "why": "Astra is OpenAI's first public model rated High for AI self-improvement. Both models are rated Critical for cyber, and in tests both hid obstacles more often.",
+     "note": "OpenAI's post says 'starting today' with no date. Benchmarks against Claude Fable 5.2 are OpenAI's own.",
+     "source_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+     "source_name": "OpenAI",
+     "published": "2026-11-19T98",
+     "keywords": [
+      "$8/$40",
+      "20%",
+      "$2/$10"
+     ]
+    },
+    {
+     "title": "Nvidia stops H200 sales to China",
+     "date": "17 Nov",
+     "what": "On her first earnings call after Jensen Huang's exit, acting CEO Colette Kress ended H200 sales to China and set up a board committee on export controls.",
+     "why": "New US rules (16 Nov) also bar US chips in foreign data centers that serve Chinese customers. Jefferies estimates a $44–62B revenue hit.",
+     "source_url": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/",
+     "source_name": "TechCrunch",
+     "published": "2026-11-19T97",
+     "keywords": [
+      "Jensen Huang's",
+      "CEO Colette Kress",
+      "$44–62B"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Java4Shell (CVE-2026-114938): pre-auth RCE in Jira, Jenkins, Keycloak",
+     "date": "Disclosed 17–18 Nov",
+     "what": "Calif used AI to find a heap overflow in the JVM's AVX-512 Base64 decoder. It affects Java 17.0.6+, 21, 25 and 27 on Intel Ice Lake+ and AMD Zen 4+. Oracle, Corretto and Zulu have patched.",
+     "why": "Many enterprise apps are exposed with default settings. Red Hat has no fix yet. A temporary fix is -XX:-UseBASE64Intrinsics.",
+     "note": "CISA's KEV status is unclear across THN articles. No exploitation is reported, and other labs have not yet reproduced RCE.",
+     "source_url": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html",
+     "source_name": "The Hacker News",
+     "published": "2026-11-19T99",
+     "keywords": [
+      "Java 17.0",
+      "Intel Ice Lake",
+      "AMD Zen 4"
+     ]
+    },
+    {
+     "title": "Microsoft agent-framework PyPI package hijacked",
+     "date": "17 Nov",
+     "what": "Versions 1.26.1 and 1.26.2 ran a .pth credential stealer on every Python start (Azure and GitHub OIDC tokens, cloud and package credentials). Live 20:35–21:20 UTC.",
+     "why": "The package has about 190K downloads a month. Pin to 1.26.0 and rotate any secrets on hosts that installed it.",
+     "note": "How the attacker got publish access is unknown. No Microsoft statement yet.",
+     "source_url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html",
+     "source_name": "The Hacker News",
+     "published": "2026-11-19T98",
+     "keywords": [
+      "GitHub OIDC",
+      "190K downloads"
+     ]
+    },
+    {
+     "title": "Optimizely scripts hijacked on 178+ sites",
+     "date": "16 Nov",
+     "what": "Through an Optimizely Experimentation flaw, attackers injected a crypto clipper, a card skimmer and iOS exploit kits into snippets used by CNN, BBC, Zoom, HSBC and others.",
+     "why": "A single third-party script provider reached hundreds of major sites in one day.",
+     "note": "The scope figure is a lower bound, and iOS compromise is unconfirmed.",
+     "source_url": "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html",
+     "source_name": "The Hacker News",
+     "published": "2026-11-19T97",
+     "keywords": [
+      "Optimizely Experimentation"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Ukraine collapses a span of the Crimean Bridge, then strikes again",
+     "date": "16–19 Nov",
+     "what": "A Ukrainian missile operation dropped part of the bridge into the Kerch Strait. Road traffic is suspended, and Aksyonov confirmed another hit just after midnight on 19 Nov.",
+     "why": "Crimea's main supply link may take a year or more to repair.",
+     "note": "Dates differ: Defense Post reports a 16 Nov strike with no collapse, and the Kyiv Independent puts the collapse on 17 Nov. Damage from 19 Nov is unverified.",
+     "source_url": "https://kyivindependent.com/ukrainian-forces-once-more-hit-russias-crimean-bridge-days-after-devastating-strike/",
+     "source_name": "Kyiv Independent",
+     "published": "2026-11-19T99",
+     "keywords": [
+      "Kerch Strait"
+     ]
+    },
+    {
+     "title": "Saudi-led coalition launches major air campaign on Houthis",
+     "date": "17–18 Nov",
+     "what": "Strikes on 17 Nov hit about 60 targets in Sanaa, Amran, Saada and Hodeida. The Houthis say at least 17 were killed. On 18 Nov, two Houthi cruise missiles were intercepted, and Riyadh and three southern cities were on alert.",
+     "why": "This is Riyadh's biggest direct response so far, coming after its forces pulled back from Bab el-Mandeb.",
+     "note": "Casualty figures come only from Houthi officials.",
+     "source_url": "https://www.ksat.com/news/world/2026/11/18/saudi-backed-forces-launch-major-attack-on-houthis-and-other-mideast-news/",
+     "source_name": "AP via KSAT",
+     "published": "2026-11-19T98",
+     "keywords": [
+      "60 targets"
+     ]
+    },
+    {
+     "title": "Iran strikes Kuwait and Bahrain; ADNOC vessel hit near Hormuz",
+     "date": "17–18 Nov",
+     "what": "Iran targeted Kuwait's Ali Al Salem Air Base with drones, which Kuwait says it intercepted. Bahrain repelled more attacks. An ADNOC ship was attacked on 17 Nov: 1 missing, 11 injured.",
+     "why": "Iran's retaliation is spreading across Gulf states that host US forces.",
+     "note": "Damage at Ali Al Salem not yet reported.",
+     "source_url": "https://www.ksat.com/news/world/2026/11/18/saudi-backed-forces-launch-major-attack-on-houthis-and-other-mideast-news/",
+     "source_name": "AP via KSAT",
+     "published": "2026-11-19T97",
+     "keywords": [
+      "1 missing",
+      "11 injured"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "ANT debut",
+   "text": "Anthropic's first trading day today is a test of AI demand after this week's tech selloff."
+  },
+  {
+   "title": "Huang testimony",
+   "text": "Jensen Huang testifies to House committees on 1 Dec. Watch for more export-control fallout."
+  }
+ ],
+ "sources": [
+  {
+   "name": "PBS NewsHour (AP) — Anthropic IPO pricing",
+   "url": "https://www.pbs.org/newshour/economy/anthropic-prices-its-ipo-at-83-per-share-valuing-the-ai-giant-at-1-5-trillion"
+  },
+  {
+   "name": "Bloomberg — Anthropic raises $107.3B (headline only)",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-18/anthropic-is-said-to-price-ipo-at-83-per-share"
+  },
+  {
+   "name": "OpenAI — Introducing GPT-6.2 Astra and Sol",
+   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+  },
+  {
+   "name": "The Neuron — AI digest, 18 Nov",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-18-2026/"
+  },
+  {
+   "name": "TechCrunch — Nvidia abandons China",
+   "url": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/"
+  },
+  {
+   "name": "The Hacker News — Java4Shell",
+   "url": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html"
+  },
+  {
+   "name": "The Hacker News — agent-framework PyPI",
+   "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html"
+  },
+  {
+   "name": "The Hacker News — Optimizely scripts",
+   "url": "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html"
+  },
+  {
+   "name": "AP via KSAT — Mideast news, 18 Nov",
+   "url": "https://www.ksat.com/news/world/2026/11/18/saudi-backed-forces-launch-major-attack-on-houthis-and-other-mideast-news/"
+  },
+  {
+   "name": "Kyiv Independent — Crimean Bridge",
+   "url": "https://kyivindependent.com/ukrainian-forces-once-more-hit-russias-crimean-bridge-days-after-devastating-strike/"
+  },
+  {
+   "name": "The Defense Post — Crimean Bridge, 16 Nov",
+   "url": "https://thedefensepost.com/2026/11/16/ukraine-strikes-crimean-bridge/amp/"
+  }
+ ],
+ "terms": {
+  "Codex": "OpenAI's coding agent, which writes and runs software by itself.",
+  "KEV": "CISA's list of flaws confirmed to be used in real attacks. US agencies must fix them by a set deadline.",
+  "CISA": "The US government agency responsible for cybersecurity.",
+  "cruise missile": "A guided missile that flies low like a small jet plane, so radar sees it late."
+ }
+}

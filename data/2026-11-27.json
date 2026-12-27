@@ -1,0 +1,263 @@
+{
+ "date": "2026-11-27",
+ "date_label": "Friday, 27 November 2026",
+ "window": "Last 24–48 hours",
+ "summary": "The Gulf war spread to Kuwait, where an Iran-blamed drone attack killed two Italians, while Houthi fire on Saudi refineries continued; Iran denies the Kuwait strike. In tech, 1Password disclosed a backend breach that exposed customer records and source code.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "OpenAI tests \"Private Inference\" alpha",
+     "date": "25–26 Nov",
+     "what": "A limited alpha for business customers runs on isolated, independently verifiable hardware so OpenAI cannot read prompts or outputs. A companion system scans for abuse without staff seeing content.",
+     "why": "Confidential computing is becoming a selling point for enterprise AI.",
+     "note": "Seen only via secondary roundup citing The Decoder/CNBC TV18; announced on X by Sam Altman. Exact date, pricing and supported models not stated.",
+     "source_url": "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-26",
+     "source_name": "AI Frontier Daily (Substack)",
+     "published": "2026-11-27T99",
+     "keywords": []
+    },
+    {
+     "title": "Anthropic moves the Claude Messages API from Python to Rust",
+     "date": "25 Nov",
+     "what": "Anthropic says public API traffic has run on Rust since September. It reports about 70% less CPU and over 80% less memory per request, and about 20% faster median time to first token. Claude wrote the first Rust draft; most effort went into a side-by-side verifier.",
+     "why": "It shows a large production rewrite done mostly by AI, with checking, not writing, as the hard part.",
+     "note": "The CPU figure covers one region and the latency figure covers only Claude Code requests (about 7–21 Sep), per Anthropic's own captions.",
+     "source_url": "https://www.anthropic.com/research/migrating-api-to-rust",
+     "source_name": "Anthropic",
+     "published": "2026-11-27T98",
+     "keywords": [
+      "70%",
+      "80%",
+      "20%"
+     ]
+    },
+    {
+     "title": "ChatGPT and Codex to share one usage limit",
+     "date": "25 Nov",
+     "what": "From December, Plus, Pro and Business plans get a single usage meter across ChatGPT and Codex. Instant-model chats stay unlimited.",
+     "why": "Heavy Codex users may hit limits sooner on chat.",
+     "note": "Secondary roundup only (citing The Verge and TechCrunch); OpenAI's own post not opened.",
+     "source_url": "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-26",
+     "source_name": "AI Frontier Daily (Substack)",
+     "published": "2026-11-27T97",
+     "keywords": []
+    },
+    {
+     "title": "Sakana AI announces Namazu Small, a 30B reasoning model",
+     "date": "25 Nov",
+     "what": "Built on NVIDIA's Nemotron 3 Nano base with extra pre- and post-training. Sakana says it beats Nemotron 3 Nano and the ~4x larger Nemotron 3 Super on a 25-benchmark average.",
+     "why": "Japan's sovereign-AI push (GENIAC-funded) is producing competitive mid-size models.",
+     "note": "Licence and open-weights status are not stated; Sakana only says an on-premises offering will be detailed in early-to-mid December. Benchmarks are Sakana's own; it trails on SimpleQA Verified (6.8).",
+     "source_url": "https://sakana.ai/namazu-small/",
+     "source_name": "Sakana AI",
+     "published": "2026-11-27T96",
+     "keywords": [
+      "NVIDIA's Nemotron 3 Nano",
+      "Nemotron 3 Super"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "1Password backend breached via hijacked employee GitHub account",
+     "date": "Investigation from 19 Nov · disclosed 25 Nov",
+     "what": "An attacker pushed malicious code to backend services, copied customer records (names, emails, account IDs, public keys, auth parameters) and private source code, and reached CI/CD. Vaults and recovery keys were not affected, 1Password says.",
+     "why": "A password manager's build pipeline was reached; watch for phishing aimed at 1Password users.",
+     "note": "Number of affected customers not disclosed. CSA advises rotating SSO/recovery flows; SecurityWeek reports 1Password says no customer action is needed.",
+     "source_url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
+     "source_name": "SecurityWeek",
+     "published": "2026-11-27T99",
+     "keywords": []
+    },
+    {
+     "title": "Juniper Session Smart Conductor flaw exploited, added to KEV",
+     "date": "Flagged 24 Nov · KEV 25 Nov",
+     "what": "CVE-2026-103406, an OS command injection giving root via a crafted Salt minion ID, was patched 28 Oct; Juniper now reports exploitation. Fixed in 7.2.3, 7.1.7, 7.0.5. CISA set a 3-day deadline.",
+     "why": "SD-WAN controllers are high-value; patch now.",
+     "note": "CVSS 9.8 per SecurityWeek vs 9.5 per CVE Brief. Exploitation date not stated.",
+     "source_url": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
+     "source_name": "SecurityWeek",
+     "published": "2026-11-27T98",
+     "keywords": [
+      "CVE-2026-103406"
+     ]
+    },
+    {
+     "title": "Drupal: earlier installer fix left a gap, now exploited",
+     "date": "25 Nov",
+     "what": "New advisory SA-CORE-2026-019 (CVE-2026-136716): sites left in incomplete install states after the CVE-2026-132165 fix can still be taken over. Fixed in 11.4.14, 11.3.23, 10.6.23; an update hook must run after upgrading.",
+     "why": "Sites that patched last week may still be exposed.",
+     "note": "Drupal says it is exploited in the wild but gives no date or scale.",
+     "source_url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
+     "source_name": "SecurityWeek",
+     "published": "2026-11-27T97",
+     "keywords": [
+      "CVE-2026-136716",
+      "CVE-2026-132165"
+     ]
+    },
+    {
+     "title": "Five Mitel MiCollab zero-days added to CISA KEV",
+     "date": "25 Nov",
+     "what": "CISA listed five exploited AWV-component flaws (CVE-2026-133324, -133275, -133303, -133323, -133311), including auth bypass and command injection.",
+     "why": "Unified-comms servers are often internet-facing.",
+     "note": "SecurityWeek's headline calls the attacks suspected AI-assisted; that article was not opened. Patch status not confirmed.",
+     "source_url": "https://cvebrief.com/archive/2026/11/26/",
+     "source_name": "CVE Brief",
+     "published": "2026-11-27T96",
+     "keywords": [
+      "CVE-2026-133324"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthi attack on a Saudi refinery kills one; more missiles at Riyadh",
+     "date": "25–26 Nov",
+     "what": "The coalition says Houthis attacked a refinery in the south, killing one and forcing a temporary shutdown, and that it destroyed the launcher used against Jazan. Two ballistic missiles toward Riyadh, a cruise missile and drones near Jeddah were downed. Sanaa was hit afterwards.",
+     "why": "Attacks on Saudi energy sites are now causing casualties and outages.",
+     "note": "Refinery death and shutdown seen only in Khaleej Times headlines; body not read. TN/CBS place the refinery attack at Ras Tanura (east), not Jazan. Interception day differs: 25 Nov (CBS) vs 26 Nov (TN, KT).",
+     "source_url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-26-2026",
+     "source_name": "Khaleej Times",
+     "published": "2026-11-27T99",
+     "keywords": []
+    },
+    {
+     "title": "Drone attack in Kuwait kills two Italians; Iran denies role",
+     "date": "26 Nov",
+     "what": "Kuwait says Iranian drones targeted a vital site. Shrapnel injured four people; two Italians later died. Iran's military calls it a false flag.",
+     "why": "Western civilians killed in a Gulf state raises EU pressure on Tehran.",
+     "note": "Attribution rests on Kuwait; no independent confirmation in sources read.",
+     "source_url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648",
+     "source_name": "ABC News",
+     "published": "2026-11-27T98",
+     "keywords": []
+    },
+    {
+     "title": "Russian strikes kill 10 in Ukraine; Ukraine hits Nevinnomyssk Azot",
+     "date": "25–26 Nov",
+     "what": "Ballistic missiles and 113 drones hit Ukraine overnight; 10 killed and 58 injured in a day, including 7 hurt at a Kyiv shopping centre. Ukrainian drones struck the Azot explosives-precursor plant in Stavropol and oil sites in Bashkortostan.",
+     "why": "Zelensky warns a new mass strike on energy is coming.",
+     "note": "Single source (Kyiv Independent headlines/ledes); one article URL names Samara Oblast while its headline names Volgograd.",
+     "source_url": "https://kyivindependent.com/",
+     "source_name": "Kyiv Independent",
+     "published": "2026-11-27T97",
+     "keywords": [
+      "113 drones",
+      "10 killed",
+      "58 injured"
+     ]
+    },
+    {
+     "title": "Hormuz: projectile near tanker off Dubai; ADNOC crew member dead",
+     "date": "25–26 Nov",
+     "what": "UKMTO reported an unknown projectile exploding near a tanker ~50 nm west of Dubai, with no damage. ADNOC confirmed a missing crew member died after an earlier vessel attack. IRGC claims two more tankers hit mines north of Khasab.",
+     "why": "Shipping risk is spreading west of the strait.",
+     "note": "ADNOC item is a headline only; vessel and date not stated. IRGC mine claims are uncorroborated.",
+     "source_url": "https://www.cbsnews.com/live-updates/iran-war-us-military-ai-weapons-oil/",
+     "source_name": "CBS News",
+     "published": "2026-11-27T96",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Islamabad",
+   "text": "Saudi–Pakistan–Turkey pact states are due to discuss Yemen; watch for any joint military step."
+  },
+  {
+   "title": "Nvidia on the Hill",
+   "text": "Closed-door House interviews 1 Dec, Jensen Huang before Senate Banking 3 Dec."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Anthropic — Migrating the API to Rust",
+   "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+  },
+  {
+   "name": "Sakana AI — Namazu Small",
+   "url": "https://sakana.ai/namazu-small/"
+  },
+  {
+   "name": "AI Frontier Daily, 26 Nov",
+   "url": "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-26"
+  },
+  {
+   "name": "SecurityWeek — 1Password breach",
+   "url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/"
+  },
+  {
+   "name": "SecurityWeek — Juniper",
+   "url": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/"
+  },
+  {
+   "name": "SecurityWeek — Drupal gap",
+   "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
+  },
+  {
+   "name": "CVE Brief, 26 Nov",
+   "url": "https://cvebrief.com/archive/2026/11/26/"
+  },
+  {
+   "name": "CSA CISO Daily Briefing, 26 Nov",
+   "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261126/"
+  },
+  {
+   "name": "ABC News — Iran live updates",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+  },
+  {
+   "name": "CBS News — Iran war live updates",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-military-ai-weapons-oil/"
+  },
+  {
+   "name": "Khaleej Times — live updates, 26 Nov",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-26-2026"
+  },
+  {
+   "name": "The National — Saudi intercepts Houthi attacks",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/11/26/saudi-arabia-intercepts-wave-of-retaliatory-houthi-attacks/"
+  },
+  {
+   "name": "Kyiv Independent",
+   "url": "https://kyivindependent.com/"
+  }
+ ],
+ "terms": {
+  "Codex": "OpenAI's coding agent, which writes and runs software by itself.",
+  "CISA": "The US government agency responsible for cybersecurity.",
+  "cruise missile": "A guided missile that flies low like a small jet plane, so radar sees it late.",
+  "ballistic missiles": "Missiles that fly a high, arcing path, very fast on the way down. Hard to intercept, but launches are easy to detect.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "root": "Full administrator control of a system: the attacker can do anything.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy office that collects and shares reports of attacks on ships.",
+  "Khasab": "A port town in Oman on the Musandam peninsula, next to the Strait of Hormuz.",
+  "Drupal": "Free software used to build and run websites, popular with governments and universities."
+ }
+}

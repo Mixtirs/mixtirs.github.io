@@ -1,0 +1,269 @@
+{
+ "date": "2026-12-05",
+ "date_label": "Saturday, 5 December 2026",
+ "window": "Last 24–48 hours (3–5 Dec)",
+ "summary": "Houthi missile fire at Riyadh continues, with another ballistic missile intercepted this morning. Iran's president says Tehran is open to US talks, while the IRGC claims another tanker blast near Hormuz. In tech, Alibaba released its first open-weight Qwen4 model and Woolworths disclosed a breach affecting 14 million customers.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Alibaba releases Qwen4-35B-A3B, the first open-weight Qwen4",
+     "date": "4 Dec",
+     "what": "A 35B-parameter MoE model with about 3B active parameters, a 1M-token context and image input, released under Apache 2.0 on Hugging Face and ModelScope. Artificial Analysis puts its cost at $0.55 per task, versus $3.53 for Qwen3.8-27B.",
+     "why": "It is the strongest open model under 150B parameters on Artificial Analysis's index (score 25), and it runs locally.",
+     "note": "Active-parameter count differs: the model card says 3B, while Hugging Face's post says about 3.8B (roughly 56B total including n-gram embeddings).",
+     "source_url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+     "source_name": "The Decoder",
+     "published": "2026-12-05T99",
+     "keywords": [
+      "35B",
+      "3B",
+      "1M",
+      "$0.55 per task",
+      "$3.53"
+     ]
+    },
+    {
+     "title": "MiniMax launches M4; shares jump 17%",
+     "date": "Release 3 Dec · shares 4 Dec",
+     "what": "MiniMax says M4 is a natively multimodal model with 2.74T total and 66B active parameters and a 1M-token context. It supports Huawei and T-Head chips and costs $0.80/$3.10 per 1M tokens. MiniMax stock closed up 17.2% at HK$155.40.",
+     "why": "Chinese labs are shipping trillion-parameter models on domestic chips at low prices despite US compute curbs.",
+     "note": "The source does not say whether the weights are open or what the license is. No benchmarks have been published.",
+     "source_url": "https://www.unite.ai/minimax-shares-rally-after-m4-release-but-finish-below-intraday-peak/",
+     "source_name": "Unite.AI",
+     "published": "2026-12-05T98",
+     "keywords": [
+      "66B",
+      "1M",
+      "$0.80/$3.10",
+      "17.2%",
+      "$155.40"
+     ]
+    },
+    {
+     "title": "Nasdaq confirms Anthropic will join the Nasdaq-100 on 21 Dec",
+     "date": "3 Dec",
+     "what": "In an official release, Nasdaq said ANT will join the index before the open on 21 December under its Fast Entry rules. Full reconstitution results come after the close on 11 December. J.P. Morgan estimates about $12.7B of passive buying.",
+     "why": "The forced index buying lands on a thin float, which could add volatility to a stock already about 46% above its IPO price.",
+     "note": "The 4 Dec close was not confirmed. One page snapshot showed about $126 intraday.",
+     "source_url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html",
+     "source_name": "Nasdaq via Yahoo Finance",
+     "published": "2026-12-05T97",
+     "keywords": [
+      "$12.7B",
+      "46%"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "INC Ransom claims a 650 GB Nvidia data theft",
+     "date": "Claim 3 Dec",
+     "what": "The group listed Nvidia on its leak site with 25 screenshots and says it holds 2019–2026 engineering files, including Vera Rubin documentation. This is the second claim in about two weeks, after The Gentlemen's claim on 18 Nov.",
+     "why": "Leaked Vera Rubin documents would hand next-generation platform details to rivals.",
+     "note": "Unverified. Nvidia has not addressed this claim. Its only comment, on 19 Nov, was about a possible third-party breach.",
+     "source_url": "https://cryptobriefing.com/nvidia-data-breach-inc-ransom-claim/",
+     "source_name": "Crypto Briefing",
+     "published": "2026-12-05T99",
+     "keywords": [
+      "Vera Rubin",
+      "The Gentlemen's"
+     ]
+    },
+    {
+     "title": "Woolworths breach exposes data of 14M Australians",
+     "date": "Disclosed 4 Dec",
+     "what": "Attackers accessed a database holding names, dates of birth, addresses, emails, phone numbers and Everyday Rewards details. Woolworths says cards, bank details and passwords were not affected, and it has restricted access to its app and site.",
+     "why": "This is one of the largest retail breaches in Australia and creates a high risk of follow-on phishing.",
+     "note": "The breach date and attack method have not been stated.",
+     "source_url": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm",
+     "source_name": "Insurance Journal",
+     "published": "2026-12-05T98",
+     "keywords": []
+    },
+    {
+     "title": "OpenMage (Magento 1 fork) zero-day used to plant web shells",
+     "date": "Advisory 3 Dec",
+     "what": "A flaw in the legacy product-media API (GHSA-qjwx-wccq-qmj5, CVSS 6.6–7.2) lets attackers overwrite files. It is fixed in 20.18.6, 20.19.4 and 21.0.0-beta7.",
+     "why": "Many stores still run on Magento 1 forks and are frequent targets for card skimmers.",
+     "note": "There is no CVE. Only one compromised store is confirmed, and the exploitation date is not stated.",
+     "source_url": "https://gbhackers.com/openmage-magento-zero-day-vulnerability/",
+     "source_name": "GBHackers",
+     "published": "2026-12-05T97",
+     "keywords": [
+      "CVSS 6.6",
+      "Magento 1"
+     ]
+    },
+    {
+     "title": "Second Acronis cPanel plugin zero-day exploited; added to KEV",
+     "date": "3 Dec",
+     "what": "CVE-2026-87887 (CVSS 7.5) is an authorization flaw in the Acronis Backup plugin for cPanel/WHM that leaks sensitive data. It is fixed in 1.9.3.1031, but the 1.9.4 branch is still unpatched, so Acronis advises downgrading. CISA's deadline is 17 Dec.",
+     "why": "Hosting providers should act now. This is the second exploited bug in the same plugin since September.",
+     "note": "Acronis has not said when exploitation began, and no technical details have been published.",
+     "source_url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+     "source_name": "SecurityWeek",
+     "published": "2026-12-05T96",
+     "keywords": [
+      "CVE-2026-87887",
+      "CVSS 7.5"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Ballistic missiles hit Kyiv homes; drone strikes city centre",
+     "date": "4–5 Dec",
+     "what": "A strike on Dniprovskyi district hit 6 homes and killed at least 2. A drone injured 4 in central Kyiv and damaged a government building and Suspilne's office. The EU pledged €1.8B for SAMP/T air defence.",
+     "why": "Russia is still hitting Kyiv while the US, Europe and Ukraine try to align positions before peace talks.",
+     "note": "The injury count differs: the Kyiv Independent headline says 17, its article body says 12, and h.ua reported 1 dead.",
+     "source_url": "https://kyivindependent.com/",
+     "source_name": "Kyiv Independent",
+     "published": "2026-12-05T99",
+     "keywords": [
+      "1.8B"
+     ]
+    },
+    {
+     "title": "Another Houthi ballistic missile at Riyadh intercepted",
+     "date": "5 Dec",
+     "what": "The coalition said on X that it destroyed a missile aimed at the Riyadh region. The Houthis say Saudi jets struck a telecom network in Al-Tafah and hit Al-Bayda twice. Yemen's government reported 16 strikes in Taiz on Friday.",
+     "why": "Riyadh now faces near-daily fire, and Saudi strikes keep widening across Yemen.",
+     "note": "Houthi strike claims and the Yemeni government's figures have not been independently verified.",
+     "source_url": "https://www.malaymail.com/news/world/2026/12/05/saudi-arabia-says-it-intercepts-houthi-missile-targeting-riyadh/246008",
+     "source_name": "Malay Mail (AFP)",
+     "published": "2026-12-05T98",
+     "keywords": [
+      "16 strikes"
+     ]
+    },
+    {
+     "title": "IRGC claims a tanker exploded east of Hormuz during an STS transfer",
+     "date": "4–5 Dec",
+     "what": "The IRGC Navy says a tanker using an \"unlawful route\" exploded while carrying out a ship-to-ship crude transfer. It warned that if Iran's oil cannot be exported, \"no nation's oil\" will be.",
+     "why": "Iran is openly tying attacks on shipping to the US blockade, which raises the risk for Gulf exporters, including Saudi Arabia.",
+     "note": "The tanker was not named and UKMTO has not confirmed the explosion. This may overlap with the 2–4 Dec IRGC claim already covered.",
+     "source_url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-carrying-out-ship-ship-transfer-crude-explodes-hormuz-irgc-says",
+     "source_name": "Middle East Eye",
+     "published": "2026-12-05T97",
+     "keywords": [
+      "\"unlawful route\"",
+      "\"no nation's oil\""
+     ]
+    },
+    {
+     "title": "Pezeshkian says Iran welcomes US talks; Trump floats Israeli strikes",
+     "date": "4 Dec",
+     "what": "At the ECO summit in Tehran, Pezeshkian said Iran is \"still ready for dialogue.\" Rezaei said Hormuz stays shut until Iran's seven conditions are met. Trump told NewsNation that new Israeli strikes \"would certainly make sense\" once Israel forms a government. Pakistan renewed its offer to host talks in Islamabad.",
+     "why": "The messages are mixed and there is no sign of an imminent deal.",
+     "source_url": "https://www.yahoo.com/news/politics/articles/iranian-president-says-tehran-welcomes-181409459.html",
+     "source_name": "Fox News via Yahoo",
+     "published": "2026-12-05T96",
+     "keywords": [
+      "\"still ready for dialogue.\"",
+      "\"would certainly make sense\""
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Nasdaq-100 reshuffle (11 Dec)",
+   "text": "The full list of additions and removals will show how much index buying ANT faces before 21 Dec."
+  },
+  {
+   "title": "Hormuz STS transfers",
+   "text": "Watch whether UKMTO or shipowners confirm the IRGC's tanker claims, and whether war-risk premiums rise further."
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Decoder — Qwen4-35B-A3B",
+   "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/"
+  },
+  {
+   "name": "Let's Data Science — Qwen4 specs",
+   "url": "https://letsdatascience.com/news/alibaba-qwen-releases-open-weight-qwen4-35b-a3b-under-apache-dfa38350"
+  },
+  {
+   "name": "Unite.AI — MiniMax M4",
+   "url": "https://www.unite.ai/minimax-shares-rally-after-m4-release-but-finish-below-intraday-peak/"
+  },
+  {
+   "name": "Nasdaq release via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html"
+  },
+  {
+   "name": "24/7 Wall St. — ANT record / index buying",
+   "url": "https://247wallst.com/investing/2026/12/04/anthropic-stock-hits-a-record-as-it-gets-fast-tracked-into-the-nasdaq-100/"
+  },
+  {
+   "name": "Insurance Journal — Woolworths",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
+  },
+  {
+   "name": "SecurityWeek — Acronis",
+   "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
+  },
+  {
+   "name": "Crypto Briefing — Nvidia / INC Ransom",
+   "url": "https://cryptobriefing.com/nvidia-data-breach-inc-ransom-claim/"
+  },
+  {
+   "name": "GBHackers — OpenMage",
+   "url": "https://gbhackers.com/openmage-magento-zero-day-vulnerability/"
+  },
+  {
+   "name": "Malay Mail (AFP) — Riyadh intercept",
+   "url": "https://www.malaymail.com/news/world/2026/12/05/saudi-arabia-says-it-intercepts-houthi-missile-targeting-riyadh/246008"
+  },
+  {
+   "name": "Middle East Eye — IRGC tanker claim",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-carrying-out-ship-ship-transfer-crude-explodes-hormuz-irgc-says"
+  },
+  {
+   "name": "Fox News via Yahoo — Pezeshkian",
+   "url": "https://www.yahoo.com/news/politics/articles/iranian-president-says-tehran-welcomes-181409459.html"
+  },
+  {
+   "name": "Kyiv Independent",
+   "url": "https://kyivindependent.com/"
+  },
+  {
+   "name": "h.ua — Kyiv 5 Dec attack",
+   "url": "https://en.h.ua/2026/12/05/russia-attacks-kyiv-ballistic-missiles-drones-december-5"
+  }
+ ],
+ "terms": {
+  "CISA": "The US government agency responsible for cybersecurity.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "holds": "A senator can place a \"hold\" to delay a decision, such as an arms sale, while asking questions.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy office that collects and shares reports of attacks on ships.",
+  "cPanel": "A popular control panel for managing websites and shared web hosting.",
+  "Taiz": "A large city in south-west Yemen, held by the recognised government and surrounded by the Houthis."
+ }
+}

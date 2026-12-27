@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-09",
+ "date_label": "Wednesday, 9 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "A Houthi attack damaged Riyadh's Kingdom Centre tower overnight and injured 13 people. In tech, Anthropic barred Claude from cryptography-breaking work, Microsoft called for a US law that could halt dangerous AI releases, and the year's last Patch Tuesday left the exploited Exchange flaw with only a mitigation.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic bars Claude from cryptography-breaking work",
+     "date": "8 Dec",
+     "what": "A Usage Policy update bans using Claude to develop new or improved ways to break widely used cryptography, or to solve the math problems its security depends on. The safeguards are live on Opus 5.5, Fable 5.2 and Mythos 5.2, apply to all customers including the Cyber Verification Program, and should affect under 0.006% of Opus sessions. Adding encryption to apps and fixing crypto bugs are still allowed.",
+     "why": "This follows the 5 Dec Anthropic–OpenAI statement on encryption weaknesses. It is the first time a frontier lab has put a whole field of mathematics behind a usage ban.",
+     "note": "The changelog describes no exemption process. It says some legitimate number-theory or new-cryptography research may be flagged by mistake.",
+     "source_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+     "source_name": "Claude changelog",
+     "published": "2026-12-09T99",
+     "keywords": [
+      "Usage Policy",
+      "Opus 5.5",
+      "0.006%"
+     ]
+    },
+    {
+     "title": "Microsoft asks for a law to halt dangerous frontier models",
+     "date": "8 Dec",
+     "what": "Brad Smith published a 65-page white paper, 'AI Safety Can't Wait'. It proposes pre-release testing, government power to stop a frontier release, know-your-customer checks at cloud providers, 72-hour incident reporting, and a ban on private AI built to break encryption. Open-weight models would be exempt from testing. Microsoft wants the law passed in the first half of 2027.",
+     "why": "A hyperscaler is now asking for an FDA-style AI regulator. This sets up a clash with the Trump administration's hands-off approach.",
+     "source_url": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith",
+     "source_name": "The Next Web",
+     "published": "2026-12-09T98",
+     "keywords": [
+      "AI Safety Can't Wait'",
+      "FDA-style AI"
+     ]
+    },
+    {
+     "title": "Google launches Nano Banana 3 image model",
+     "date": "8 Dec",
+     "what": "Google's new image model is rolling out globally in Search (AI Mode) and the Gemini app. It brings finer editing, better instruction following and character consistency, and transparent backgrounds. Image creation is limited to signed-in users aged 18 and over.",
+     "why": "It raises the bar in consumer image generation, and Search gives it a huge distribution channel.",
+     "note": "Google's post lists no specific countries, only 'all supported AI Mode locations'.",
+     "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+     "source_name": "Google blog",
+     "published": "2026-12-09T97",
+     "keywords": [
+      "AI Mode"
+     ]
+    },
+    {
+     "title": "Microsoft, Nvidia, OpenAI and Notion form 'Interoperable Context' group",
+     "date": "7 Dec",
+     "what": "A new working group will create common file formats for moving agent context (files, instructions, skills, plugins) between AI agents, building on existing standards such as MCP and AGENTS.md.",
+     "why": "Anthropic, which created MCP and Agent Skills, is not a member, so the group could split agent standards.",
+     "source_url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+     "source_name": "SiliconANGLE",
+     "published": "2026-12-09T96",
+     "keywords": [
+      "Agent Skills"
+     ]
+    },
+    {
+     "title": "Amodei backs a conditional global AI pause; ANT shares dip",
+     "date": "6–7 Dec",
+     "what": "On 6 Dec, Dario Amodei said on X that he would support a coordinated global pause only if China joins. He called that unlikely and proposed a slowdown enforced by regulation and export controls as the fallback. ANT fell premarket on 7 Dec, after closing at $126 on 4 Dec.",
+     "why": "Lock-up expiries begin on 15 Dec, so investors are sensitive to any 'slow down' talk from the CEO.",
+     "note": "Crypto Briefing's summary says shares fell 5.4%, but its article body says about 3% premarket. The 7 Dec closing price was not found. The 15 Dec lock-up date comes only from a secondary source (Crypto Briefing).",
+     "source_url": "https://cryptobriefing.com/anthropic-shares-fall-amodei-global-ai-pause/",
+     "source_name": "Crypto Briefing",
+     "published": "2026-12-09T95",
+     "keywords": [
+      "Dario Amodei",
+      "$126"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Dec Patch Tuesday: huge release, Exchange still mitigation-only",
+     "date": "8 Dec",
+     "what": "This month's release includes four zero-days. Two are exploited: Exchange OWA CVE-2026-145693 and Azure APIM CVE-2026-139934 (fixed server-side on 19 Nov; rotate exposed secrets). Two were publicly disclosed: Entra Connect CVE-2026-20961 (SyncJacking) and Windows Narrator CVE-2026-135312.",
+     "why": "The federal KEV deadline for the Exchange flaw is 10 Dec. Confirm the EEMS/EOMT mitigation is on, because it may have been disabled after the June patch.",
+     "note": "Sources disagree on the total: BleepingComputer says 1,541, IT-Connect 1,327, Senserva 2,089. IT-Connect says there is no Exchange security update yet, while Senserva lists the flaw as fixed. BleepingComputer's page could not be opened.",
+     "source_url": "https://www.it-connect.tech/december-2026-patch-tuesday-1327-flaws-fixed-but-exchanges-zero-day-is-still-unpatched/",
+     "source_name": "IT-Connect",
+     "published": "2026-12-09T99",
+     "keywords": [
+      "zero-day",
+      "CVE-2026-145693",
+      "CVE-2026-139934",
+      "CVE-2026-20961",
+      "CVE-2026-135312"
+     ]
+    },
+    {
+     "title": "CrowdStrike: LLM-assisted intrusions via Apereo CAS",
+     "date": "Intrusions 4–9 Oct · reported 7 Dec",
+     "what": "An unattributed actor breached a US logistics firm and two insurers through an unauthenticated SpEL injection in Apereo CAS, which has no CVE. In one case it stole about 9,000 TOTP seeds along with SAML/JWT signing keys. The fastest intrusion took 74 minutes.",
+     "why": "Identity providers are the crown jewels. Update CAS to 7.3.8.3 or later and rotate MFA seeds and signing keys if you were exposed.",
+     "note": "CrowdStrike's assessment that a custom or fine-tuned LLM was used has only moderate confidence.",
+     "source_url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+     "source_name": "CrowdStrike",
+     "published": "2026-12-09T98",
+     "keywords": [
+      "Apereo CAS",
+      "74 minutes"
+     ]
+    },
+    {
+     "title": "LG Energy Solution halts global battery production after cyberattack",
+     "date": "6–7 Dec",
+     "what": "After detecting an external attack early on 6 Dec, LGES shut down its networks and stopped production at all 15 plants, including sites in Korea, the US, China, Poland and Canada. By the night of 7 Dec (KST), 10 of the 15 had restarted.",
+     "why": "It disrupts the EV and grid-storage battery supply chain, and it adds to a run of attacks on manufacturers.",
+     "note": "No ransomware group had claimed the attack, and LGES has not said whether data was stolen.",
+     "source_url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+     "source_name": "BleepingComputer",
+     "published": "2026-12-09T97",
+     "keywords": []
+    },
+    {
+     "title": "Transnet declares force majeure at all five container terminals",
+     "date": "Malware 4 Dec · force majeure 6 Dec",
+     "what": "Malware disrupted Transnet Port Terminals' systems in South Africa. The independently run Durban Gateway Terminal was not affected. Phased recovery is under way, with refrigerated containers prioritised.",
+     "why": "This is the second Transnet force majeure caused by a cyberattack (the first was in 2021), and it backs up cargo moving through Africa's busiest ports.",
+     "note": "The detection date is inferred: the report says 'Friday', which would be 4 Dec. No attribution or ransom demand has been reported, and no full restoration timeline has been given.",
+     "source_url": "https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html",
+     "source_name": "Security Affairs",
+     "published": "2026-12-09T96",
+     "keywords": [
+      "Transnet Port Terminals'",
+      "South Africa",
+      "Durban Gateway Terminal"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "More Houthi fire on Saudi south and west; heavy strikes on Sanaa",
+     "date": "8–9 Dec",
+     "what": "On 8 Dec, a Houthi drone hit a petrol station in Khamis Mushait and wounded 4. Two more drones heading south were downed. At 07:01 Riyadh time on 9 Dec, SPA reported a cruise missile heading west and two drones heading for the Riyadh region intercepted. The Houthis say 133 coalition strikes hit Sanaa and about eight governorates in 24 hours, including power substations and Mocha's port and airport.",
+     "why": "Attacks are now nightly on several fronts, and coalition strikes on Yemeni power infrastructure are escalating.",
+     "note": "The figure of 133 strikes is a Houthi claim. The 249 Houthi fighters the Yemeni government says it killed is also unverified. The 9 Dec interceptions come from SPA via an OSINT site (Defcon Level).",
+     "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+     "source_name": "Al Jazeera live (8 Dec)",
+     "published": "2026-12-09T99",
+     "keywords": [
+      "Khamis Mushait",
+      "24 hours"
+     ]
+    },
+    {
+     "title": "Houthi attack damages Riyadh's Kingdom Centre tower, 13 injured",
+     "date": "Night 8–9 Dec",
+     "what": "The coalition said it intercepted two ballistic missiles aimed at Riyadh, but a projectile hit the Kingdom Centre tower. Seven Saudis and six foreign residents were injured. Riyadh and the Eastern Province got emergency alerts that were later lifted. Earlier on 8 Dec, Houthi spokesman Saree had called the tower a 'legitimate target' and urged people to evacuate it.",
+     "why": "This is the third Riyadh landmark hit in a week, after interception debris on 3 Dec and the Al Faisaliah drone hit on 6 Dec. It shows the Houthis are trying to hit the capital's economic symbols.",
+     "note": "Reports have not said whether the projectile that hit the tower was ballistic or cruise. Al Jazeera's live blog also reported two cruise missiles intercepted toward Riyadh that evening, which was not reconciled with the ballistic-missile statement.",
+     "source_url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+     "source_name": "Al Jazeera",
+     "published": "2026-12-09T98",
+     "keywords": [
+      "Kingdom Centre",
+      "Eastern Province",
+      "Al Faisaliah"
+     ]
+    },
+    {
+     "title": "Qatar blames Iran for LNG tanker attack and goes to the UN; new US sanctions",
+     "date": "8 Dec",
+     "what": "Qatar formally called the 7 Dec strike on its Nakilat LNG carrier Umm Slal an 'alleged Iranian attack' and a 'grave escalation', and sent letters to the UN Secretary-General and Security Council. Türkiye condemned the attack. The US added sanctions on dozens of Iran-linked targets. Araghchi said Iran's peace proposal 'remains on the table' and visited Baghdad. Brent rose about 1% to $90.75.",
+     "why": "Qatar has now publicly accused Iran, which pulls a usually neutral mediator closer to the Gulf states' position.",
+     "note": "The tanker fire itself (7 Dec) was in yesterday's briefing. Only Qatar's attribution and UN move are new. The US sanctions count and Treasury release were not found. Iran's navy claim of two tankers hitting mines may overlap with a story already covered.",
+     "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+     "source_name": "Al Jazeera live (8 Dec)",
+     "published": "2026-12-09T97",
+     "keywords": [
+      "1%",
+      "$90.75"
+     ]
+    },
+    {
+     "title": "Russian strikes kill 3 in Vinnytsia; UK pledges Storm Shadows",
+     "date": "7–8 Dec",
+     "what": "An overnight attack on energy infrastructure in 11 regions killed at least 3 and injured 13 in Vinnytsia, and injured 8 in Poltava. During Zelensky's surprise London visit on 7 Dec, PM Burnham pledged a 'significant' package of Storm Shadow missiles from January. Budanov said a swap of more than 1,000 prisoners could happen this week.",
+     "why": "Russia is focusing its winter strikes on the power grid (about 150 energy attacks last week), while Ukraine's long-range strike capability is being replenished.",
+     "note": "The UK did not give a missile count. Euronews did not report drone or missile totals.",
+     "source_url": "https://www.euronews.com/2026/12/08/three-killed-and-13-injured-in-russian-strike-on-central-ukraine",
+     "source_name": "Euronews",
+     "published": "2026-12-09T96",
+     "keywords": [
+      "PM Burnham",
+      "Storm Shadow"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Exchange OWA",
+   "text": "The KEV deadline is 10 Dec. Watch for an out-of-band Microsoft patch and for more confirmed victims."
+  },
+  {
+   "title": "US State Department",
+   "text": "Manila Times (8 Dec) headlines a confirmed State Department cyber breach. The article couldn't be opened, and no other source confirmed it by press time."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Claude changelog — cryptanalysis safeguards (8 Dec)",
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+  },
+  {
+   "name": "AP via KSAT — Anthropic restricts cryptography work",
+   "url": "https://www.ksat.com/business/2026/12/08/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development/"
+  },
+  {
+   "name": "The Next Web — Microsoft AI safety law",
+   "url": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith"
+  },
+  {
+   "name": "Google blog — Nano Banana 3",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+  },
+  {
+   "name": "SiliconANGLE — Interoperable Context",
+   "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
+  },
+  {
+   "name": "Crypto Briefing — Amodei pause",
+   "url": "https://cryptobriefing.com/anthropic-shares-fall-amodei-global-ai-pause/"
+  },
+  {
+   "name": "IT-Connect — Dec Patch Tuesday",
+   "url": "https://www.it-connect.tech/december-2026-patch-tuesday-1327-flaws-fixed-but-exchanges-zero-day-is-still-unpatched/"
+  },
+  {
+   "name": "Senserva — Dec Patch Tuesday",
+   "url": "https://senserva.com/patch-tuesday-2026-12"
+  },
+  {
+   "name": "CrowdStrike — Apereo CAS campaign",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/"
+  },
+  {
+   "name": "CSA CISO Daily Briefing (8 Dec)",
+   "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261208/"
+  },
+  {
+   "name": "BleepingComputer — LG Energy Solution",
+   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+  },
+  {
+   "name": "Security Affairs — Transnet",
+   "url": "https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html"
+  },
+  {
+   "name": "Al Jazeera — Kingdom Tower attack",
+   "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+  },
+  {
+   "name": "Al Jazeera — Iran war live, 8 Dec",
+   "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+  },
+  {
+   "name": "Defcon Level / SPA — 9 Dec interceptions",
+   "url": "https://www.defconlevel.com/alert/2026-12-09-saudi-press-agency-saudi-led-coalition-intercepts-cruise-missile-and-two-uavs-launched-toward-saudi-arabia"
+  },
+  {
+   "name": "ABC News — Umm Slal tanker",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+  },
+  {
+   "name": "Euronews — Vinnytsia strike",
+   "url": "https://www.euronews.com/2026/12/08/three-killed-and-13-injured-in-russian-strike-on-central-ukraine"
+  },
+  {
+   "name": "Kyiv Independent — Storm Shadow pledge",
+   "url": "https://kyivindependent.com/ukraine-war-latest-uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/"
+  }
+ ],
+ "terms": {
+  "malware": "Harmful software, such as programs that steal passwords or lock files.",
+  "zero-day": "A security flaw that attackers exploit before a fix exists, so even fully patched systems are exposed.",
+  "KEV": "CISA's list of flaws confirmed to be used in real attacks. US agencies must fix them by a set deadline.",
+  "cruise missile": "A guided missile that flies low like a small jet plane, so radar sees it late.",
+  "ballistic missiles": "Missiles that fly a high, arcing path, very fast on the way down. Hard to intercept, but launches are easy to detect.",
+  "Brent": "The main world price for crude oil.",
+  "zero-days": "Security flaws that attackers exploit before a fix exists.",
+  "signing key": "A secret key that proves a software package really comes from its maker."
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "date": "2026-11-16",
+ "date_label": "Monday, 16 November 2026",
+ "window": "Last 24–48 hours",
+ "summary": "Nvidia is still losing value after Jensen Huang resigned suddenly as CEO, and Anthropic's IPO is in its roadshow week. In the Gulf, Houthi missiles and drones fired at Riyadh and the Eastern Province are making the Saudi security picture worse.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic IPO roadshow is underway",
+     "date": "Nov 9–15",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Anthropic is offering 825M Class A shares at $70–78 on Nasdaq under the ticker \"ANT.\" Reports put the pricing date around Nov 19.",
+     "why": "This could be the largest tech IPO ever, and it will test how much public markets will pay for frontier AI.",
+     "published": "2026-11-16T99",
+     "keywords": [
+      "825M",
+      "$70–78",
+      "\"ANT.\""
+     ]
+    },
+    {
+     "title": "Claude Fable 5.2 and Mythos 5.2 launched",
+     "date": "Nov 9",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Anthropic released new top-tier models with gains in coding, finance and the sciences.",
+     "why": "Anthropic goes into its listing with a new flagship. In a Nov 13 preprint, Claude Code proposed a solar-absorber synthesis plan in about four minutes. None of its proposals has been tested in a lab yet.",
+     "published": "2026-11-16T98",
+     "keywords": [
+      "Claude Code"
+     ]
+    },
+    {
+     "title": "OpenAI launched ChatGPT Wallet",
+     "date": "Nov 13",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Agents can now pay with tokenized Visa, Mastercard and Amex cards after a biometric check.",
+     "why": "Agentic commerce is now live, but OpenAI hasn't said who pays when an agent makes a wrong or manipulated purchase.",
+     "published": "2026-11-16T97",
+     "keywords": []
+    },
+    {
+     "title": "Chinese preview models, plus a quiet week for open weights",
+     "date": "Nov 9–15",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Qwen4-Max-Preview and ERNIE 5.5 Flash Preview, both proprietary, shipped Nov 11. Separately, llama.cpp and ggml reached v1.0.",
+     "why": "Local inference tooling is maturing. A rumored Qwen4-27B open release on Nov 19 is still unconfirmed.",
+     "published": "2026-11-16T96",
+     "keywords": [
+      "ERNIE 5.5 Flash Preview",
+      "27B"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Jensen Huang resigned as Nvidia CEO",
+     "date": "Nov 12",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "The resignation took effect immediately and followed reports about his personal conduct. CFO Colette Kress is interim CEO. Nvidia closed below a $4T market value on Nov 13.",
+     "why": "The biggest AI supplier now has no permanent leader in the middle of an export-control fight. SemiAnalysis estimates more than 1.5 GW of restricted chips reached China.",
+     "published": "2026-11-16T99",
+     "keywords": [
+      "Colette Kress",
+      "$4T"
+     ]
+    },
+    {
+     "title": "Google Project Zero is shortening its disclosure deadline",
+     "date": "Nov 12–15",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "The deadline is a flat 90 days now, falls to 60 in February 2027 and to 30 in January 2028. The extra 30-day patch-adoption window is gone.",
+     "why": "Companies need faster patch processes and tighter vendor SLAs.",
+     "published": "2026-11-16T98",
+     "keywords": [
+      "90 days",
+      "February 2027",
+      "January 2028"
+     ]
+    },
+    {
+     "title": "Fake AI-brand domains are spreading malware",
+     "date": "Nov 12–15",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Island found 186 lookalike domains across 27 AI brands, including 18 imitating Claude. They spread ClickFix malware and search-hijacking extensions with about 972K declared users.",
+     "why": "Check AI tool URLs and extensions before installing anything.",
+     "published": "2026-11-16T97",
+     "keywords": [
+      "972K"
+     ]
+    },
+    {
+     "title": "Windows \"SignDrop\" privilege-escalation exploit is public and unpatched",
+     "date": "Nov 12–15",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "A published proof-of-concept abuses Windows CLFS log files to go from a standard user to SYSTEM. November's Patch Tuesday didn't fix it, and no in-the-wild use has been reported.",
+     "why": "Watch for an out-of-band patch.",
+     "published": "2026-11-16T96",
+     "keywords": [
+      "Windows CLFS",
+      "Patch Tuesday"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthi attacks on the Kingdom are escalating",
+     "date": "Nov 14–16",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "On Nov 15 the coalition intercepted 2 ballistic missiles fired at Riyadh and 3 drones over the Eastern Province. Saudi authorities count 26 dead since Sept 23.",
+     "why": "The US Embassy issued a nationwide alert urging caution at Saudi airports, so expect travel and energy-risk premiums.",
+     "published": "2026-11-16T99",
+     "keywords": [
+      "2 ballistic missiles",
+      "3 drones",
+      "26 dead"
+     ]
+    },
+    {
+     "title": "The Yemeni government's counteroffensive appears to be stalling",
+     "date": "Nov 14–16",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Reuters reports government forces are pulling back from Bab el-Mandeb to defend Aden, even as they claim gains in al-Jawf.",
+     "why": "Red Sea shipping and Saudi leverage in any talks are both at risk. The IOM says more than 340K people have been displaced since August.",
+     "published": "2026-11-16T98",
+     "keywords": [
+      "340K people"
+     ]
+    },
+    {
+     "title": "Iran–Gulf friction",
+     "date": "Nov 14–16",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Bahrain says it intercepted Iranian aerial attacks, and the IRGC claims it targeted a US radar site there.",
+     "why": "The risk of spillover into the GCC is rising.",
+     "published": "2026-11-16T97",
+     "keywords": []
+    },
+    {
+     "title": "Ukraine peace track",
+     "date": "Nov 14–16",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "The US has floated NATO membership for Ukraine in exchange for withdrawing from the rest of Donbas. Zelensky says \"we need specifics.\" Ukraine struck the Akhtubinsk airfield and plants in Tatarstan.",
+     "why": "This is the most concrete deal framework to date, but it is still unresolved.",
+     "published": "2026-11-16T96",
+     "keywords": [
+      "\"we need specifics.\""
+     ]
+    },
+    {
+     "title": "Gaza",
+     "date": "Nov 14–16",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "An Israeli strike on Nasser Hospital killed six. Eighteen Arab and Islamic states, presumably including Saudi Arabia, condemned it.",
+     "why": "The October 2025 ceasefire looks increasingly fragile.",
+     "published": "2026-11-16T95",
+     "keywords": [
+      "Nasser Hospital",
+      "Saudi Arabia",
+      "October 2025"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Anthropic IPO pricing, around Nov 19",
+   "text": "the final price and first-day trading will set the mood for AI valuations."
+  },
+  {
+   "title": "Bab el-Mandeb",
+   "text": "if Houthi forces move into ground pulled back from, shipping and insurance risk in the Red Sea rises quickly."
+  },
+  {
+   "title": "Note from this briefing",
+   "text": "Most coverage of Yemen and Iran comes from claims by one side or the other. I've marked figures that haven't been independently verified."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Anthropic News",
+   "url": "https://www.anthropic.com/news?hsLang=en"
+  },
+  {
+   "name": "SmartScope (IPO terms)",
+   "url": "https://smartscope.blog/en/blog/anthropic-ipo-roadshow-launched-announced-november-10-offering-2026/"
+  },
+  {
+   "name": "Nvidia 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
+  },
+  {
+   "name": "CNBC (Nvidia below $4T)",
+   "url": "https://www.cnbc.com/2026/11/13/nvidia-nvda-stock-jensen-huang-transition.html"
+  },
+  {
+   "name": "CSA CISO Daily Briefing",
+   "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261115/"
+  },
+  {
+   "name": "The Century Report, Nov 15",
+   "url": "https://sharedsapience.substack.com/p/the-century-report-november-15-2026"
+  },
+  {
+   "name": "LLM Stats",
+   "url": "https://llm-stats.com/llm-updates"
+  },
+  {
+   "name": "Al Jazeera (Riyadh intercepts)",
+   "url": "https://www.aljazeera.com/amp/news/2026/11/15/saudi-led-coalition-intercepts-two-missiles-two-drones-in-riyadh"
+  },
+  {
+   "name": "A Skeptic News, Middle East & Africa",
+   "url": "https://askeptic.substack.com/p/2026-11-16-middle-east-and-africa"
+  },
+  {
+   "name": "Kyiv Independent",
+   "url": "https://kyivindependent.com/ukraine-war-latest-russia-launches-mass-attack-on-odesa-oblast-as-ukraine-strikes-airfield-drone-launch-site-in-russia/"
+  }
+ ],
+ "terms": {
+  "malware": "Harmful software, such as programs that steal passwords or lock files.",
+  "ballistic missiles": "Missiles that fly a high, arcing path, very fast on the way down. Hard to intercept, but launches are easy to detect.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "NATO": "A defence alliance of 32 countries, mostly in Europe and North America. An attack on one is treated as an attack on all.",
+  "proof-of-concept": "Public code that shows a flaw really works. It often turns into a ready-made attack tool within days.",
+  "ClickFix": "A scam page that shows a fake error or check and tells you to paste a command, which installs malware.",
+  "Preprint": "A research paper shared before other experts have checked it."
+ }
+}

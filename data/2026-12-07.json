@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-07",
+ "date_label": "Monday, 7 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "A Houthi drone hit Riyadh's Al Faisaliah Tower on Sunday, the first direct strike on the landmark, and a Red Sea power plant was also hit. In tech, Microsoft confirmed attacks on an unpatched Exchange webmail zero-day, and Nvidia missed its SEC filing deadline because of a board probe into CEO Jensen Huang.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Nvidia misses its 10-Q deadline and flags material weaknesses",
+     "date": "4 Dec",
+     "what": "Nvidia delayed its quarterly report and cited weak internal controls tied to the conduct of Jensen Huang and former EVP Ajay Puri. Outside counsel is reviewing Huang's ties to Alice Huang, his workplace relationships, and possible diversion of chips to China. Nvidia is also re-checking some controlled shipments to Taiwan.",
+     "why": "This is a governance crisis at the main supplier of AI chips. It could slow filings and earnings and bring regulators back in.",
+     "note": "A 6 Dec AI digest says AG Blanche stated DOJ has no evidence of a crime but is investigating the company. That appears only in secondary reporting and conflicts with Blanche's earlier statements that Nvidia is not a target.",
+     "source_url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/",
+     "source_name": "AP via AJC",
+     "published": "2026-12-07T99",
+     "keywords": [
+      "Jensen Huang",
+      "EVP Ajay Puri",
+      "Alice Huang"
+     ]
+    },
+    {
+     "title": "DeepSeek may stop releasing open weights for its top models",
+     "date": "4 Dec",
+     "what": "A new three-tier safety policy says models that match top closed systems on cyber, CBRN, manipulation or loss-of-control risk stay off public download unless testing shows a clear safety margin.",
+     "why": "The leading Chinese open-weights lab is signaling that its frontier models may no longer be open.",
+     "note": "I did not open DeepSeek's policy page. This is based on secondary reporting, and the policy does not publish exact test thresholds.",
+     "source_url": "https://www.androidheadlines.com/2026/12/deepseek-open-weight-ai-safety-policy-restrictions.html",
+     "source_name": "Android Headlines",
+     "published": "2026-12-07T98",
+     "keywords": []
+    },
+    {
+     "title": "Amazon releases Chronos-3 open-weights forecasting models",
+     "date": "4 Dec",
+     "what": "Amazon released five sizes, from Tiny to Large, under Apache 2.0. Forecasts can be steered with natural-language context, which Amazon says cuts error by about 30% on fev-text, and Large tops fev-bench and GIFT-Eval.",
+     "why": "This is the strongest open time-series foundation model so far, and the text steering is new.",
+     "note": "The benchmarks are Amazon's own. A digest gives 25M–1.5B parameters and a 32K context, but the primary blog does not state either.",
+     "source_url": "https://amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+     "source_name": "Amazon Science",
+     "published": "2026-12-07T97",
+     "keywords": [
+      "Apache 2.0",
+      "30%"
+     ]
+    },
+    {
+     "title": "Anthropic: AI finds logic bugs in macOS, the eBPF verifier, Caliptra and rustc",
+     "date": "2 Dec · reported 4 Dec",
+     "what": "In blind agentic code review, Claude Mythos 5 rediscovered 11 of 21 known logic bugs. Across all methods it found 316 bugs, 127 of them being reported now, plus CVE-2026-11835 (Caliptra), CVE-2026-43783 (macOS) and CVE-2026-98041 (eBPF local privilege escalation).",
+     "why": "AI is now finding non-crash bugs that fuzzers miss, in kernels and hardware roots of trust.",
+     "note": "The post says Mythos 5 was used for the technique comparison, but its cross-model chart names Mythos 5.2 as best (15/21 blind).",
+     "source_url": "https://www.anthropic.com/research/finding-logic-bugs",
+     "source_name": "Anthropic Research",
+     "published": "2026-12-07T96",
+     "keywords": [
+      "CVE-2026-11835",
+      "CVE-2026-43783",
+      "CVE-2026-98041"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Exchange OWA zero-day CVE-2026-145693 under attack, no patch",
+     "date": "6 Dec",
+     "what": "This is a CVSS 9.3 XSS flaw in Exchange Server SE. A crafted email runs attacker script when it is opened in OWA. Microsoft re-issued its May content-security-policy mitigation through EMS or EOMT. Exchange Online is not affected.",
+     "why": "Attackers can read or send mail as the victim without logging in. Exchange 2016/2019 will never be patched.",
+     "note": "Based on secondary write-ups of the MSRC entry; I could not open the advisory itself. No IOCs or exploitation start date have been published.",
+     "source_url": "https://computingforgeeks.com/exchange-server-cve-2026-145693-owa-zero-day/",
+     "source_name": "ComputingForGeeks",
+     "published": "2026-12-07T99",
+     "keywords": [
+      "CVSS 9.3",
+      "Exchange Server SE"
+     ]
+    },
+    {
+     "title": "Principal Financial confirms cyberattack and takes systems offline",
+     "date": "Detected 2 Dec · confirmed 6 Dec",
+     "what": "Its website, portals, app and call centers were down for days. Principal says it has found no impact on customer data so far.",
+     "why": "A large US insurer and retirement provider (about 83M customers) was knocked offline.",
+     "note": "The attack type, how attackers got in and whether data was stolen have not been disclosed.",
+     "source_url": "https://bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline",
+     "source_name": "BleepingComputer",
+     "published": "2026-12-07T98",
+     "keywords": [
+      "83M customers"
+     ]
+    },
+    {
+     "title": "OpenEMR: eight CVEs exploited against medical-records servers",
+     "date": "9–27 Nov · reported 4 Dec",
+     "what": "VulnCheck logged 1,053 attacks using SQLi, file read/write and command injection. Attackers stole DB credentials, planted webshells and added SSH keys.",
+     "why": "About 100k medical offices use OpenEMR, and none of these CVEs were in CISA KEV as of 30 Nov.",
+     "note": "VulnCheck does not name the fixed OpenEMR versions.",
+     "source_url": "https://www.vulncheck.com/blog/openemr-under-siege",
+     "source_name": "VulnCheck",
+     "published": "2026-12-07T97",
+     "keywords": [
+      "CISA KEV"
+     ]
+    },
+    {
+     "title": "NVIDIA GPU driver flaw lets a pod become root on the host",
+     "date": "Reported 3 Dec",
+     "what": "CVE-2026-47597, a use-after-free in NVIDIA's open GPU kernel modules, lets an unprivileged process in a GPU pod gain host root (Stealthium). Fixed in 580.178.04, 595.91.07, 610.57.04 and 615.71.09.",
+     "why": "Multi-tenant AI and GPU clouds should patch their nodes.",
+     "note": "Separate reports link an NHN Cloud intrusion to an NVIDIA driver flaw. I could not open them, so that link is unconfirmed.",
+     "source_url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+     "source_name": "The Hacker News",
+     "published": "2026-12-07T96",
+     "keywords": [
+      "CVE-2026-47597"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthis hit Riyadh's Al Faisaliah Tower and a Farasan power plant",
+     "date": "6 Dec",
+     "what": "A drone damaged one side of the tower, the first direct hit on the kingdom's first skyscraper. Late Sunday the coalition said the Houthis also struck a power station on Farasan Island. Officials reported no injuries in either attack.",
+     "why": "The Houthis carried out the threat they made on 5 Dec, and a key Riyadh landmark is now within reach.",
+     "note": "The Houthi threat against Aramco's Riyadh HQ has not been acted on so far.",
+     "source_url": "https://www.malaymail.com/news/world/2026/12/07/houthis-strike-saudi-skyscraper-red-sea-power-plant/246266",
+     "source_name": "AFP via Malay Mail",
+     "published": "2026-12-07T99",
+     "keywords": [
+      "Farasan Island"
+     ]
+    },
+    {
+     "title": "US disables tanker Fogas; Iran says it could reopen Hormuz in 2 days",
+     "date": "6 Dec",
+     "what": "CENTCOM disabled the Angola-flagged tanker Fogas in the Gulf of Oman after it left an Iranian port, with no injuries. Araghchi said Iran is waiting for a US reply and could reopen Hormuz within two days if its demands are met.",
+     "why": "The blockade is still being enforced while Gulf mediators try to restart talks.",
+     "note": "The incident time was not stated. I could not open UPI, so the details come from a secondary outlet.",
+     "source_url": "https://www.tokenpost.com/news/regulation/70101",
+     "source_name": "TokenPost",
+     "published": "2026-12-07T98",
+     "keywords": [
+      "Gulf of Oman"
+     ]
+    },
+    {
+     "title": "F-16 lost near Hormuz likely downed by friendly fire",
+     "date": "Reported 5–6 Dec",
+     "what": "An initial US review reportedly found that another American fighter shot down the F-16 on 4 Dec. The pilot is stable.",
+     "why": "This undercuts Iranian shoot-down claims, but it is the second US friendly-fire loss in this war.",
+     "note": "A CNN headline (6 Dec) says the US military made this assessment, but I could not open that article. Air & Space Forces cites unnamed sources, and Gen. Wilsbach called confirmation 'premature' on 5 Dec.",
+     "source_url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+     "source_name": "Air & Space Forces Magazine",
+     "published": "2026-12-07T97",
+     "keywords": []
+    },
+    {
+     "title": "Ukraine: Zaporizhzhia strike wounds 29; rolling blackouts in a deep freeze",
+     "date": "5–6 Dec",
+     "what": "Russian strikes wounded 29 in Zaporizhzhia, 4 of them children. Overnight Russia launched 127 drones (117 downed). Kharkiv fell to −18°C as most regions had blackouts. Ukraine hit a plant in Redkino, Tver region.",
+     "why": "Russia's winter campaign against the power grid is intensifying. The CIA director expects no let-up before spring.",
+     "note": "The date of the Redkino strike was not stated.",
+     "source_url": "https://www.vaticannews.va/en/world/news/2026-12/ukraine-russia-winter-zaporizhzhia-strikes-war-conflict-peace.html",
+     "source_name": "Vatican News",
+     "published": "2026-12-07T96",
+     "keywords": [
+      "127 drones"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Patch Tuesday (8 Dec)",
+   "text": "Watch whether Microsoft ships a real fix for the Exchange OWA zero-day."
+  },
+  {
+   "title": "Aramco HQ",
+   "text": "The Houthis have named it as a target and told staff to evacuate. Watch for coalition retaliation in Sanaa."
+  }
+ ],
+ "sources": [
+  {
+   "name": "AP via AJC — Nvidia 10-Q",
+   "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
+  },
+  {
+   "name": "AI News digest, 6 Dec",
+   "url": "https://aienews.org/digest/2026-12-06/"
+  },
+  {
+   "name": "Android Headlines — DeepSeek policy",
+   "url": "https://www.androidheadlines.com/2026/12/deepseek-open-weight-ai-safety-policy-restrictions.html"
+  },
+  {
+   "name": "Amazon Science — Chronos-3",
+   "url": "https://amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+  },
+  {
+   "name": "Anthropic — Finding logic bugs",
+   "url": "https://www.anthropic.com/research/finding-logic-bugs"
+  },
+  {
+   "name": "ComputingForGeeks — Exchange CVE-2026-145693",
+   "url": "https://computingforgeeks.com/exchange-server-cve-2026-145693-owa-zero-day/"
+  },
+  {
+   "name": "Cryptika — Exchange 0-day",
+   "url": "https://www.cryptika.com/hackers-are-actively-exploiting-exchange-0-day-flaw-to-target-outlook-webmail-users/"
+  },
+  {
+   "name": "BleepingComputer — Principal Financial",
+   "url": "https://bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline"
+  },
+  {
+   "name": "VulnCheck — OpenEMR",
+   "url": "https://www.vulncheck.com/blog/openemr-under-siege"
+  },
+  {
+   "name": "The Hacker News — ThreatsDay",
+   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
+  },
+  {
+   "name": "AFP via Malay Mail — Al Faisaliah",
+   "url": "https://www.malaymail.com/news/world/2026/12/07/houthis-strike-saudi-skyscraper-red-sea-power-plant/246266"
+  },
+  {
+   "name": "Dawn — Riyadh interception",
+   "url": "https://www.dawn.com/news/2049335/saudi-arabia-intercepts-houthi-missile-targeting-riyadh"
+  },
+  {
+   "name": "TokenPost — Fogas tanker",
+   "url": "https://www.tokenpost.com/news/regulation/70101"
+  },
+  {
+   "name": "Air & Space Forces — F-16",
+   "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
+  },
+  {
+   "name": "Vatican News — Ukraine",
+   "url": "https://www.vaticannews.va/en/world/news/2026-12/ukraine-russia-winter-zaporizhzhia-strikes-war-conflict-peace.html"
+  }
+ ],
+ "terms": {
+  "KEV": "CISA's list of flaws confirmed to be used in real attacks. US agencies must fix them by a set deadline.",
+  "CISA": "The US government agency responsible for cybersecurity.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "CISA KEV": "CISA's Known Exploited Vulnerabilities list: flaws confirmed to be under attack. US federal agencies must patch them by a set deadline.",
+  "root": "Full administrator control of a system: the attacker can do anything.",
+  "frontier models": "The most capable AI models available at a given time."
+ }
+}

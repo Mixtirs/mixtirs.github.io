@@ -1,0 +1,70 @@
+/* Terminal window. Dark in both page modes. */
+.trm-win{
+  --trm-ground:#12161C; --trm-raise:#1E242D; --trm-rule:#2A313B;
+  --trm-text:#DDE3EA; --trm-muted:#8C97A6; --trm-prompt:#FF9A45; --trm-link:#8CC8FF;
+  display:flex;flex-direction:column;height:360px;min-width:0;overflow:hidden;
+  border-radius:16px;background:var(--trm-ground);color:var(--trm-text);color-scheme:dark;
+  font:400 14.5px/1.55 ui-monospace,"SF Mono",Menlo,Consolas,monospace;text-align:left;
+}
+html[data-mode="dark"] .trm-win{box-shadow:0 0 0 1px #343B46}
+.trm-win *{box-sizing:border-box}
+.trm-win p,.trm-win ol,.trm-win ul,.trm-win dl,.trm-win dd,.trm-win pre{margin:0;padding:0;max-width:none;font:inherit;color:inherit}
+.trm-win ol,.trm-win ul{list-style:none}
+.trm-win button{font:inherit;cursor:pointer}
+
+.trm-win .trm-title{flex:none;padding:13px 20px 12px;border-bottom:1px solid var(--trm-rule);font:500 14px/1.2 var(--display,system-ui,sans-serif);color:var(--trm-muted)}
+
+/* output */
+.trm-out{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding:14px 20px;overflow-wrap:anywhere;scrollbar-width:thin;scrollbar-color:#465060 transparent}
+.trm-win .trm-p{max-width:82ch}
+.trm-win .trm-cmd{white-space:pre-wrap;margin:12px 0 4px}
+.trm-win .trm-cmd:first-child{margin-top:0}
+.trm-prompt{color:var(--trm-prompt)}
+.trm-win .trm-muted,.trm-win .trm-key,.trm-num{color:var(--trm-muted)}
+.trm-strong{font-weight:700}
+.trm-entry + .trm-entry{margin-top:12px}
+.trm-link,.trm-win .trm-run{color:var(--trm-link);text-decoration:underline;text-decoration-color:rgba(140,200,255,.4);text-underline-offset:3px}
+.trm-win .trm-run{display:inline;padding:0;border:0;background:none;text-align:left}
+.trm-link:hover,.trm-win .trm-run:hover{text-decoration-color:currentColor}
+
+.trm-pair{display:grid;grid-template-columns:13ch minmax(0,1fr);gap:0 2ch}
+.trm-help .trm-key{color:var(--trm-text)}
+.trm-help .trm-val{color:var(--trm-muted)}
+.trm-win .trm-help{margin-bottom:8px}
+.trm-item{display:grid;grid-template-columns:3ch minmax(0,1fr)}
+.trm-item .trm-muted{white-space:pre-wrap}
+.trm-files{display:flex;flex-wrap:wrap;gap:2px 3ch}
+.trm-fetch{display:flex;gap:4ch;align-items:flex-start}
+.trm-win .trm-art{flex:none;color:var(--trm-prompt);line-height:1.15;white-space:pre}
+
+/* input and chips */
+.trm-line{flex:none;display:flex;align-items:center;gap:1ch;margin:0 10px;padding:0 10px;border-radius:10px;background:var(--trm-raise)}
+.trm-line:focus-within{outline:2px solid var(--trm-link);outline-offset:-1px}
+.trm-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.trm-win .trm-input{flex:1;min-width:0;height:42px;padding:0;border:0;border-radius:0;background:none;color:inherit;font:inherit;caret-color:var(--trm-prompt);-webkit-appearance:none;appearance:none}
+.trm-win .trm-input:focus{outline:none}
+.trm-chips{flex:none;display:flex;flex-wrap:wrap;gap:8px;padding:10px}
+.trm-win .trm-chip{min-height:34px;padding:0 14px;border:1px solid #465060;border-radius:8px;background:none;color:var(--trm-text);font:500 14px/1 var(--display,system-ui,sans-serif)}
+.trm-win .trm-chip:hover{border-color:var(--trm-text)}
+.trm-win .trm-chip:active{background:var(--trm-raise)}
+.trm-chip:focus-visible,.trm-link:focus-visible,.trm-run:focus-visible{outline:2px solid var(--trm-link);outline-offset:2px}
+.trm-out:focus-visible{outline:2px solid var(--trm-link);outline-offset:-3px}
+
+@media (min-width:861px){
+  .trm-help{columns:2;column-gap:4ch}
+  .trm-help .trm-pair{break-inside:avoid}
+}
+@media (max-width:600px){
+  .trm-win{height:340px}
+  .trm-win .trm-title{padding:11px 16px 10px}
+  .trm-out{padding:12px 16px}
+  .trm-win .trm-input{font-size:16px}
+  .trm-line{margin:0 8px;padding:0 8px}
+  .trm-chips{gap:6px;padding:8px}
+  .trm-win .trm-chip{flex:1 1 auto;min-height:40px;padding:0 9px}
+  .trm-fetch{flex-direction:column;gap:10px}
+  .trm-help .trm-pair{grid-template-columns:12ch minmax(0,1fr);gap:0 1ch}
+  .trm-pairs:not(.trm-help) .trm-pair{display:block}
+  .trm-pairs:not(.trm-help) .trm-pair + .trm-pair{margin-top:6px}
+}
+@media (pointer:coarse){.trm-win .trm-input{font-size:16px}}

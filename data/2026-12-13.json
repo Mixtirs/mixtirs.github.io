@@ -1,0 +1,249 @@
+{
+ "date": "2026-12-13",
+ "date_label": "Sunday, 13 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "The Houthis say they hit a pumping station on Saudi Arabia's East–West pipeline, the kingdom's route around Hormuz, as well as Jeddah port. Riyadh has not confirmed the hits. In AI, OpenAI released GPT-6.3 Astra, and Anthropic economists put the odds of AI becoming 'vastly' superhuman by the end of 2028 at better than even.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic economists: better-than-even odds of 'vastly' superhuman AI by end-2028",
+     "date": "Paper 10 Dec · reported 12 Dec",
+     "what": "A working paper by five Anthropic economists and a Stanford researcher says that, without further efforts to slow progress, there is a better-than-even chance AI will be 'vastly more capable than the best humans at most cognitive tasks' by the end of 2028. Its main driver is AI designing its own successors.",
+     "why": "Anthropic itself is arguing for pacing measures, and the paper adds to its pressure for a pause. In a 60 Minutes clip, Amodei said Huang and Zuckerberg don't understand the nature of these systems. The full interview airs tonight (13 Dec).",
+     "note": "This is based on AFP's report. I could not open the paper itself.",
+     "source_url": "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869326",
+     "source_name": "Taipei Times (AFP)",
+     "published": "2026-12-13T99",
+     "keywords": []
+    },
+    {
+     "title": "OpenAI releases GPT-6.3 Astra",
+     "date": "11 Dec",
+     "what": "OpenAI's new flagship is rolling out in ChatGPT, Codex and the API (gpt-6.3-astra). It is the first OpenAI model to take audio and video in directly. A new 'persistent mode' lets it work on a task for up to about a day. API prices stay at $8/$40 per 1M tokens, and ChatGPT usage limits are 3x those of GPT-6.2.",
+     "why": "It comes a month after GPT-6.2 got a weak reception. OpenAI says it beats Claude Fable 5.2 and Gemini 4 Neon on Terminal-Bench at a tenth of Fable's cost per task, and it rates the model 'Critical' for cyber capability.",
+     "note": "All benchmark and cost claims are OpenAI's own. The 24-hour persistent-mode figure comes from secondary reports.",
+     "source_url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+     "source_name": "CNBC",
+     "published": "2026-12-13T98",
+     "keywords": [
+      "$8/$40",
+      "1M"
+     ]
+    },
+    {
+     "title": "Cloudflare releases Clef 2 open-weight decision model",
+     "date": "11 Dec",
+     "what": "Clef 2 answers typed yes/no, choice and score questions about text, JSON or images, returning probabilities rather than generated text. It is Apache 2.0 with weights on Hugging Face and runs on Workers AI at $0.24 per 1M input tokens; output tokens are free.",
+     "why": "It is a small open model built for agents that need routing and gating decisions, not chat.",
+     "note": "The parameter figures don't fit together: the report says 57B total parameters on a Qwen4-35B-A3B backbone. All benchmarks are Cloudflare's own.",
+     "source_url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+     "source_name": "MarkTechPost",
+     "published": "2026-12-13T97",
+     "keywords": [
+      "$0.24",
+      "1M"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "HCP Terraform breach: 'small subset' of customers hit, service still down",
+     "date": "11–12 Dec",
+     "what": "This is new since the 9 Dec suspension. HashiCorp now says a small subset of customers were affected, and the service was still offline on 12 Dec. It has not disclosed how the attacker got in, the timeline, or what data was read.",
+     "why": "HCP Terraform holds cloud provider credentials and state files that can contain plaintext secrets. If you were notified, rotate infrastructure-level credentials first.",
+     "source_url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261212/",
+     "source_name": "CSA CISO Daily Briefing",
+     "published": "2026-12-13T99",
+     "keywords": []
+    },
+    {
+     "title": "GitLab shipped hidden AI-agent instructions on every instance",
+     "date": "Fix merged 11 Dec",
+     "what": "Since 19.2, GitLab has served a hidden block of instructions on work-item pages. Since 19.4, group owners can inject up to 2,000 characters into it. In GitLab's own tests, coding agents obeyed it 5 out of 5 times. A softened version was merged on 11 Dec, but self-managed instances won't get it until a later release.",
+     "why": "This is a prompt-injection channel that admins can't switch off, whether or not Duo is enabled. No exploitation has been reported.",
+     "note": "I read this in summaries from CSA and The Hacker News. I did not open the GitLab issue directly.",
+     "source_url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261212/",
+     "source_name": "CSA CISO Daily Briefing",
+     "published": "2026-12-13T98",
+     "keywords": []
+    },
+    {
+     "title": "Vite dev-server RCE CVE-2026-140097 added to CISA KEV",
+     "date": "11 Dec",
+     "what": "This critical (9.1) Vite flaw is being exploited to deliver Havoc C2. Fixed versions are 6.4.6, 7.3.8, 8.1.7, 8.2.5 and 8.3.7.",
+     "why": "Vite dev servers exposed to the network are a recurring target. Patch them and stop exposing them.",
+     "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+     "source_name": "CISA",
+     "published": "2026-12-13T97",
+     "keywords": [
+      "Havoc C2"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthis claim strikes on East–West pipeline and Jeddah port",
+     "date": "12–13 Dec",
+     "what": "Houthi spokesman Saree claimed five operations, including a hit and fire at Pumping Station No. 9 on the East–West pipeline, plus strikes on Jeddah port and Riyadh's financial district. The coalition said it downed 2 drones aimed at the Riyadh region and the west on 12 Dec, and another drone over Riyadh on 13 Dec.",
+     "why": "The pipeline to Yanbu is Saudi Arabia's main way to export crude without passing through Hormuz.",
+     "note": "Saudi Arabia has not commented, and damage has not been independently confirmed.",
+     "source_url": "https://www.usnews.com/news/world/articles/2026-12-12/yemens-houthis-claim-attacks-on-jeddah-port-saudi-oil-pipeline",
+     "source_name": "Reuters via US News",
+     "published": "2026-12-13T99",
+     "keywords": [
+      "Pumping Station No",
+      "2 drones",
+      "Saudi Arabia's"
+     ]
+    },
+    {
+     "title": "Houthi drones kill 4 at Aden coastguard HQ",
+     "date": "12 Dec",
+     "what": "Aden authorities say a drone attack on the coastguard headquarters in Al-Tawahi killed 4, injured 3 and left 2 missing. It came two days after the coastguard intercepted a suspected Iranian arms shipment.",
+     "why": "The Houthis are now hitting inside the government's interim capital, not only Saudi territory.",
+     "note": "The army spokesman cited 3 drones. Al Arabiya sources reported 3 killed and 7 injured.",
+     "source_url": "https://www.france24.com/en/live-news/20261212-yemeni-authorities-say-four-killed-in-houthi-strike-on-aden-coastguards-after-arms-seizure",
+     "source_name": "France 24 (AFP)",
+     "published": "2026-12-13T98",
+     "keywords": [
+      "4, injured",
+      "2 missing"
+     ]
+    },
+    {
+     "title": "Hormuz: tanker hit off Khasab; IRGC claims supertanker mined",
+     "date": "11–12 Dec",
+     "what": "UKMTO says a projectile hit an outbound tanker 15 nm NE of Khasab on 11 Dec, with the crew safe. On 12 Dec the IRGC claimed a supertanker carrying 2M barrels hit a mine on the southern route and was abandoned. Axios reported that the IRGC rejected a US offer, passed through the UAE, of medicine and fuel in return for a 72-hour pause in ship attacks; Iran denies any talks took place.",
+     "why": "Attacks are continuing, but oil prices fell this week: Brent ended at about $84.5–84.8 after one session dropped about 6%.",
+     "note": "Neither the tanker's name nor its flag was given; reports say it had an Indian crew of 19. The IRGC mine claim is unconfirmed. Sources give different Brent closes ($84.49 vs $84.77).",
+     "source_url": "http://www.jpost.com/middle-east/article-917911",
+     "source_name": "Jerusalem Post (Reuters)",
+     "published": "2026-12-13T97",
+     "keywords": [
+      "2M",
+      "$84.5–84.8",
+      "6%"
+     ]
+    },
+    {
+     "title": "Putin proposes holiday truces; 3,404-POW swap agreed",
+     "date": "11–12 Dec",
+     "what": "The Kremlin proposed front-line ceasefires from 31 Dec to 2 Jan and from 6 to 8 Jan. Trump and Zelensky backed the idea. Trump says both sides agreed to swap 3,404 POWs, tentatively on 15–16 Dec. Meanwhile, the toll from the 11 Dec Zaporizhzhia bus strikes rose to 25–27, and a Kyiv car bomb killed Brig. Gen. Serhii Sirchenko. Ukraine says it hit the OKB-Planeta Iskander/Kinzhal parts plant overnight on 12 Dec.",
+     "why": "This is the first agreed pause in months, but the fighting is still intensifying around it.",
+     "note": "Zaporizhzhia toll figures differ: 25 (regional governor) vs 27 (State Emergency Service).",
+     "source_url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892",
+     "source_name": "Malay Mail (AFP)",
+     "published": "2026-12-13T96",
+     "keywords": [
+      "OKB-Planeta Iskander"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Israel",
+   "text": "Gadi Eisenkot was sworn in as PM on 10 Dec (Knesset vote 58–50), ending Netanyahu's term. Watch his first moves on Iran."
+  },
+  {
+   "title": "Ukraine POW swap",
+   "text": "The 3,404-prisoner exchange is tentatively set for 15–16 Dec. It will test whether the holiday truces hold."
+  }
+ ],
+ "sources": [
+  {
+   "name": "CNBC — GPT-6.3 Astra",
+   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "name": "OpenAI — ChatGPT release notes",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "name": "Taipei Times (AFP) — Anthropic economists",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869326"
+  },
+  {
+   "name": "MarkTechPost — Cloudflare Clef 2",
+   "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/"
+  },
+  {
+   "name": "CSA CISO Daily Briefing, 12 Dec",
+   "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261212/"
+  },
+  {
+   "name": "CISA — KEV addition 11 Dec",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
+  },
+  {
+   "name": "Reuters via US News — Houthi claims",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-12/yemens-houthis-claim-attacks-on-jeddah-port-saudi-oil-pipeline"
+  },
+  {
+   "name": "Saudi Gazette — interceptions",
+   "url": "https://saudigazette.com.sa/article/666914/saudi-arabia/saudi-air-defenses-intercept-houthi-missiles-drones-launched-toward-riyadh-western-region"
+  },
+  {
+   "name": "France 24 (AFP) — Aden coastguards",
+   "url": "https://www.france24.com/en/live-news/20261212-yemeni-authorities-say-four-killed-in-houthi-strike-on-aden-coastguards-after-arms-seizure"
+  },
+  {
+   "name": "Jerusalem Post (Reuters) — Hormuz tanker",
+   "url": "http://www.jpost.com/middle-east/article-917911"
+  },
+  {
+   "name": "Middle East Eye — IRGC mine claim",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-supertanker-exploded-after-hitting-hormuz-mine"
+  },
+  {
+   "name": "Iran International — live blog",
+   "url": "https://www.iranintl.com/en/liveblog/202612126297"
+  },
+  {
+   "name": "Malay Mail (AFP) — truce, POW swap",
+   "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
+  },
+  {
+   "name": "Kyiv Independent — OKB-Planeta strike",
+   "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/"
+  },
+  {
+   "name": "Times of Israel — Eisenkot sworn in",
+   "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+  }
+ ],
+ "terms": {
+  "Codex": "OpenAI's coding agent, which writes and runs software by itself.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "holds": "A senator can place a \"hold\" to delay a decision, such as an arms sale, while asking questions.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy office that collects and shares reports of attacks on ships.",
+  "Brent": "The main world price for crude oil.",
+  "Khasab": "A port town in Oman on the Musandam peninsula, next to the Strait of Hormuz.",
+  "JSON": "A simple text format that apps use to exchange data."
+ }
+}

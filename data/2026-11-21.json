@@ -1,0 +1,276 @@
+{
+ "date": "2026-11-21",
+ "date_label": "Saturday, 21 November 2026",
+ "window": "Last 24–48 hours",
+ "summary": "The Saudi-led coalition widened its campaign to Hodeidah port as more Houthi missiles and drones were intercepted, while Iran and US forces traded fire again around Qeshm. In tech, Trump threatened a 'tremendous tax' on US firms building data centers abroad, and Anthropic gave back most of its IPO gains on day two.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic (ANT) slides on day two; filings show huge compute bill",
+     "date": "20 Nov",
+     "what": "ANT opened Friday at $89.86, 7.5% below Thursday's $97.17 close and only modestly above the $83 IPO price. Filings cited show ~$70B of compute payments due in the 12 months to Sept 2027 and ~$451.6B in near-term infrastructure commitments.",
+     "why": "The debut pop has largely faded, and investors are now pricing the cost of Anthropic's compute commitments.",
+     "note": "The source is an intraday live blog (last updated 20 Nov afternoon ET); it gives no closing price for Friday. It cites the valuation as both ~$1.3T and $1.5T.",
+     "source_url": "https://www.foxnews.com/live-news/anthropic-stock-ipo-compute-costs-to-rise-11-20-26",
+     "source_name": "Fox Business live blog",
+     "published": "2026-11-21T99",
+     "keywords": [
+      "$89.86",
+      "7.5%",
+      "$97.17",
+      "$83",
+      "$70B"
+     ]
+    },
+    {
+     "title": "Thinking Machines lists Inkling 2 Mini",
+     "date": "20 Nov",
+     "what": "A release tracker lists a new 'Inkling 2 Mini' from Thinking Machines Lab, following Inkling 2 Small (594B MoE, 17B active; weights on Hugging Face since 12 Nov).",
+     "why": "Thinking Machines is building out an open-weight model family that competes with the Chinese open-weight models.",
+     "note": "Only one tracker (Opper) lists 'Inkling 2 Mini', with no specs. I found no primary announcement, and the Inkling 2 Small coverage does not mention a Mini variant. Treat as unconfirmed.",
+     "source_url": "https://opper.ai/model-releases",
+     "source_name": "Opper model tracker",
+     "published": "2026-11-21T98",
+     "keywords": [
+      "594B",
+      "17B"
+     ]
+    },
+    {
+     "title": "Alibaba launches Qwen4-Max (closed weights)",
+     "date": "16 Nov",
+     "what": "A 2.4T-parameter MoE model (~71B active) with a 1M-token context window and native vision, generally available on QwenCloud. Alibaba says the cost per task is about 58% lower than before. Only the smaller Qwen4 models will be released as open weights.",
+     "why": "Alibaba's flagship is now closed while it keeps releasing smaller open models. Prices for frontier-class models keep falling.",
+     "source_url": "https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max",
+     "source_name": "Alibaba Cloud press room",
+     "published": "2026-11-21T97",
+     "keywords": [
+      "71B",
+      "1M",
+      "58%",
+      "4 models"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Trump threatens 'tremendous tax' on US firms building data centers abroad",
+     "date": "20 Nov",
+     "what": "At a White House briefing, Trump said 'we're not going to allow our companies to build data centers outside of our country', threatening heavy taxes and penalties. He said 'China will take all of them.'",
+     "why": "This could affect Gulf AI campus plans involving US hyperscalers. The president cannot impose taxes on his own; that would need Congress.",
+     "note": "Neither article mentions Saudi Arabia or the UAE; the Gulf link is my inference. He gave no policy details and said he had not yet told his staff.",
+     "source_url": "https://www.yahoo.com/news/politics/articles/trump-seeks-curbs-us-companies-181633556.html",
+     "source_name": "The Hill (via Yahoo)",
+     "published": "2026-11-21T99",
+     "keywords": [
+      "White House",
+      "Gulf AI"
+     ]
+    },
+    {
+     "title": "Cisco Expressway CVE-2026-76466 exploited in the wild",
+     "date": "Report 19 Nov",
+     "what": "F6 says attackers used a public PoC of this CVSS 9.8 unauthenticated root RCE to compromise Expressway devices and cluster nodes, then exfiltrated GitLab data. Patches came out on 21 Oct.",
+     "why": "If you run Expressway X14/X15, patch to X15.5.20 or later now.",
+     "note": "The article body says 2 devices plus 2 cluster nodes were compromised; its summary says 'four devices'.",
+     "source_url": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html",
+     "source_name": "The Hacker News",
+     "published": "2026-11-21T98",
+     "keywords": [
+      "CVSS 9.8",
+      "Expressway X14"
+     ]
+    },
+    {
+     "title": "VMware vCenter zero-day CVE-2026-123890 exploited by UNC5221",
+     "date": "Exploited since Sept · patched 19 Nov",
+     "what": "Broadcom patched a CVSS 9.8 authentication bypass in VMware Directory Service that a China-linked group has exploited since early September, entering through a BeyondTrust zero-day.",
+     "why": "Attackers who control vCenter control the whole virtualization estate. Update to vCenter 8.0 U3m or 9.x 0200.",
+     "source_url": "https://www.hbs.net/cybersecurity-weekly/this-week-in-cybersecurity-november-20-2026",
+     "source_name": "HBS weekly",
+     "published": "2026-11-21T97",
+     "keywords": [
+      "CVSS 9.8",
+      "zero-day"
+     ]
+    },
+    {
+     "title": "N-able Mail Assure cloud server breached",
+     "date": "Disruption 16 Nov · disclosed 18 Nov",
+     "what": "An unknown actor accessed a server for Mail Assure/SpamExperts hosted cloud (Americas, APAC and EU regions).",
+     "why": "Another breach in the MSP supply chain. N-able says it has no evidence yet that tenant mailboxes were accessed.",
+     "source_url": "https://thehackernews.com/",
+     "source_name": "The Hacker News",
+     "published": "2026-11-21T96",
+     "keywords": [
+      "Mail Assure"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Hormuz: Iran fires on US escorts; US strikes near Qeshm again",
+     "date": "20 Nov",
+     "what": "Iran fired an anti-ship missile at US-escorted ships and a SAM at a US F-16. The US then struck near Qeshm city. A tanker was hit ~8 nm north of Khasab, and the IRGC says Hormuz stays shut until its conditions are met.",
+     "why": "The standoff has become a live exchange of fire, and Gulf shipping risk is rising again.",
+     "note": "Details of the US strike come from Iran's Tasnim agency via Gulf News; I found no US confirmation.",
+     "source_url": "https://gulfnews.com/world/mena/us-israel-war-on-iran-saudi-faces-houthi-missiles-trump-delays-iran-decision-1.500754425",
+     "source_name": "Gulf News live",
+     "published": "2026-11-21T99",
+     "keywords": [
+      "US F-16"
+     ]
+    },
+    {
+     "title": "Coalition strikes Hodeidah port; more Houthi fire intercepted",
+     "date": "20 Nov",
+     "what": "The coalition told civilians to leave Hodeidah, then struck the port and smuggling sites, plus targets in Sanaa, Saada and Taiz. It intercepted 5 drones and 1 ballistic missile on Friday morning, and Riyadh says it 'will not tolerate' attacks.",
+     "why": "Threats to each other's ports (Hodeidah vs Jeddah/Red Sea) put the Saudi Red Sea export route at risk.",
+     "note": "Interception counts differ: AP says 5 drones + 1 missile; CBS says 1 missile + 2 drones (south only). Houthi claim of 19 killed on a civilian boat is unverified.",
+     "source_url": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-yemen-houthi-missiles-drones-mideast-138314659",
+     "source_name": "AP via ABC News",
+     "published": "2026-11-21T98",
+     "keywords": [
+      "5 drones",
+      "Red Sea"
+     ]
+    },
+    {
+     "title": "Ukraine strike toll: 8 dead; objects fall in Poland",
+     "date": "20 Nov",
+     "what": "New details on the overnight attack: ~110 missiles (27 ballistic, only 3 of those intercepted) and ~400 drones; 8 killed and 28+ injured. Poland scrambled jets as 'objects' fell on its territory. US envoys met the Coalition of the Willing in Berlin.",
+     "why": "Ukraine is short of Patriot interceptors, and the war is spilling into NATO territory.",
+     "note": "Some reports say 9 dead. The 'two Kh-101 missiles in Poland' detail appears only in a Substack citing CBS, and CNN does not name the type. Trump's 'tired Putin' remark is reported second-hand by a European official.",
+     "source_url": "https://www.yahoo.com/news/world/articles/hours-trump-putin-talks-russia-074052765.html",
+     "source_name": "CNN (via Yahoo)",
+     "published": "2026-11-21T97",
+     "keywords": [
+      "110 missiles",
+      "400 drones",
+      "8 killed",
+      "28+ injured"
+     ]
+    },
+    {
+     "title": "Senate rejects Iran war-powers resolution; war cost hits $48.3B",
+     "date": "19 Nov",
+     "what": "The resolution failed 48–51. The Pentagon told lawmakers the war has cost $48.3B as of 13 Nov, up from the CBO's $38B estimate on 1 Aug.",
+     "why": "Congress will not constrain the war for now, so Washington's next step depends on Trump.",
+     "note": "CBS says 3 Republicans voted yes (Collins, Murkowski, Paul); ABC names only Murkowski and Paul.",
+     "source_url": "https://www.cbsnews.com/live-updates/iran-war-trump-tehran-denies-chemical-weapons/",
+     "source_name": "CBS News live",
+     "published": "2026-11-21T96",
+     "keywords": [
+      "$48.3B",
+      "$38B"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Red Sea ports",
+   "text": "If the Houthis follow through on threats to hit Jeddah after the Hodeidah strikes, the Saudi bypass route around Hormuz is at risk."
+  },
+  {
+   "title": "Data-center curbs",
+   "text": "Watch for an executive order, and whether Gulf AI campus deals involving US hyperscalers get exemptions."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Fox Business — Anthropic stock live, 20 Nov",
+   "url": "https://www.foxnews.com/live-news/anthropic-stock-ipo-compute-costs-to-rise-11-20-26"
+  },
+  {
+   "name": "Opper — model releases",
+   "url": "https://opper.ai/model-releases"
+  },
+  {
+   "name": "Let's Data Science — Inkling 2 Small",
+   "url": "https://letsdatascience.com/news/thinking-machines-lab-releases-inkling-2-small-a-594b-moe-mo-2b2a96ce"
+  },
+  {
+   "name": "Alibaba Cloud — Qwen4-Max",
+   "url": "https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max"
+  },
+  {
+   "name": "TechNode — Qwen4-Max",
+   "url": "https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/"
+  },
+  {
+   "name": "The Hill via Yahoo — data centers",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-seeks-curbs-us-companies-181633556.html"
+  },
+  {
+   "name": "Gizmodo — data centers",
+   "url": "https://gizmodo.com/trump-says-hell-prevent-u-s-companies-from-building-data-centers-overseas-2000843201"
+  },
+  {
+   "name": "The Hacker News — Cisco Expressway",
+   "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html"
+  },
+  {
+   "name": "The Hacker News — homepage",
+   "url": "https://thehackernews.com/"
+  },
+  {
+   "name": "HBS — This Week in Cybersecurity, 20 Nov",
+   "url": "https://www.hbs.net/cybersecurity-weekly/this-week-in-cybersecurity-november-20-2026"
+  },
+  {
+   "name": "AP via ABC News — Saudi intercepts",
+   "url": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-yemen-houthi-missiles-drones-mideast-138314659"
+  },
+  {
+   "name": "Gulf News — live, 20 Nov",
+   "url": "https://gulfnews.com/world/mena/us-israel-war-on-iran-saudi-faces-houthi-missiles-trump-delays-iran-decision-1.500754425"
+  },
+  {
+   "name": "CBS News — live updates",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-trump-tehran-denies-chemical-weapons/"
+  },
+  {
+   "name": "ABC News — live, 19 Nov",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-tanker-attacked-strait-hormuz-ukmto/?id=138171071"
+  },
+  {
+   "name": "CNN via Yahoo — Ukraine strikes",
+   "url": "https://www.yahoo.com/news/world/articles/hours-trump-putin-talks-russia-074052765.html"
+  }
+ ],
+ "terms": {
+  "zero-day": "A security flaw that attackers exploit before a fix exists, so even fully patched systems are exposed.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "NATO": "A defence alliance of 32 countries, mostly in Europe and North America. An attack on one is treated as an attack on all.",
+  "root": "Full administrator control of a system: the attacker can do anything.",
+  "vCenter": "VMware's control panel for managing all of a company's virtual servers.",
+  "Khasab": "A port town in Oman on the Musandam peninsula, next to the Strait of Hormuz.",
+  "Taiz": "A large city in south-west Yemen, held by the recognised government and surrounded by the Houthis."
+ }
+}

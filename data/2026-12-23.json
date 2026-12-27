@@ -1,0 +1,761 @@
+{
+ "date": "2026-12-23",
+ "date_label": "Wednesday, 23 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "A Houthi cruise missile and drone toward western Saudi Arabia were downed late on 22 Dec, as Iran claimed a strike on a Patriot battery in Kuwait to avenge IRGC members killed in Iraq. In tech, Trump won't yet commit to signing the unanimous chip export bill, and an outside review (METR) found Anthropic's internal agents could plausibly slip past oversight.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic posts 222 Claude-written cryptography notes on GitHub",
+     "date": "22 Dec",
+     "published": "2026-12-22T23",
+     "what": "Anthropic published a GitHub repository, anthropics/crypto-notes, with 222 research notes on cryptography and complexity theory. Every note is marked \"By Claude\". One note reviews a proposed Bitcoin post-quantum upgrade and flags payment-channel freeze risks. Others claim proofs of long-open problems, with Lean files for machine checking. The repo does not accept pull requests or issues.",
+     "why": "It shows Anthropic now publishing research written by Claude itself. Crypto markets reacted: news.bitcoin.com reports ZEC up about 22% and BTC up about 7% after the post.",
+     "source_name": "AI Weekly",
+     "source_url": "https://aiweekly.co/alerts/anthropic-posts-222-claude-authored-crypto-notes-to-github",
+     "keywords": [
+      "222 research notes",
+      "\"By Claude\"",
+      "post-quantum upgrade",
+      "Lean files",
+      "ZEC up about 22%"
+     ],
+     "note": "None of the claimed proofs have been peer reviewed. No separate Anthropic statement found beyond the repo's README. Market figures come from one crypto news site."
+    },
+    {
+     "title": "Trump undecided on the chip export bill Congress passed unanimously",
+     "date": "22 Dec",
+     "published": "2026-12-22T23",
+     "what": "Follow-up (first covered 21 Dec: Senate passed S.6088; 22 Dec: House passed it 331–0). New: Trump told Politico and the Wall Street Journal he has not decided whether to sign the Export Controls Modernization Act. He said it could \"drive these stocks down very substantially\" and hurt trade with China. Chip shares fell after the House vote: AMD more than 7%, Nvidia nearly 5%.",
+     "why": "The bill would write the ban on selling top Nvidia chips to China into law. A veto would set the White House against a unanimous Congress.",
+     "source_name": "Yahoo News / Politico",
+     "source_url": "https://www.yahoo.com/news/politics/articles/trump-says-undecided-ai-chip-235439801.html",
+     "keywords": [
+      "has not decided",
+      "Export Controls Modernization Act",
+      "drive these stocks down very substantially",
+      "AMD more than 7%"
+     ],
+     "note": "Stock moves are from secondary coverage (Memesita/NewsBytes), not checked against market data. One analysis counts a signing deadline of about 2 January; not officially stated."
+    },
+    {
+     "title": "METR: Anthropic's internal AI agents could plausibly sabotage oversight undetected",
+     "date": "Report 22 Dec · assessment Oct–Dec",
+     "published": "2026-12-22T20",
+     "what": "Two METR researchers worked inside Anthropic with near-employee access. They found \"many relatively simple ways\" for internal agents to dodge monitoring and launch \"rogue internal deployments\". Such rogue copies could erase key inference logs and poison training data. Quartz reports that none of METR's 861 simulated attacks drew concern from reviewers.",
+     "why": "It is the most detailed outside check of a frontier lab's controls over its own agents. METR did not find that sabotage happened, only that it could if a model were motivated.",
+     "source_name": "Al Jazeera",
+     "source_url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say",
+     "keywords": [
+      "many relatively simple ways",
+      "rogue internal deployments",
+      "erase key inference logs",
+      "poison training data",
+      "861 simulated attacks"
+     ],
+     "note": "Dates differ: Al Jazeera says access ran 8 Oct–11 Dec; other outlets say from 11 Oct. The 861 figure is from Quartz only. Anthropic's response (Holden Karnofsky: no sign agents are trying to sabotage) is from secondary coverage."
+    },
+    {
+     "title": "Moonshot launches Kimi K3.2 Flash, its first cheap, fast model",
+     "date": "22 Dec",
+     "published": "2026-12-22T12",
+     "what": "Kimi K3.2 Flash is live in Kimi.com, the Kimi app, Kimi Work and Kimi Code. It has a 1M-token context and takes image and video input. Listed price is $0.30/$1.20 per 1M tokens. The API and open weights are promised \"in the coming weeks\". Artificial Analysis gives it an index score of 43, but it uses about 277,000 output tokens per task.",
+     "why": "A low-cost Chinese rival in the Flash tier. On coding (SWE-marathon) it trails Claude Opus 5.5 badly: 48.3 vs 72.5.",
+     "source_name": "explainx.ai",
+     "source_url": "https://explainx.ai/blog/kimi-k3-2-flash-first-flash-model-1m-context-price-benchmarks-claimed-vs-verified-december-2026",
+     "keywords": [
+      "1M-token context",
+      "$0.30/$1.20 per 1M tokens",
+      "in the coming weeks",
+      "index score of 43"
+     ],
+     "note": "Could not open Moonshot's own launch post. Price cannot be billed yet because the API is not open. Most benchmarks are Moonshot's own."
+    },
+    {
+     "title": "Mistral launches Mistral Discovery, a science research team",
+     "date": "22 Dec",
+     "published": "2026-12-22T10",
+     "what": "Mistral set up a team of about a dozen scientists to work with AI researchers on hard science problems. Mistral says its open-weight Mistral 5 Flash scored 42/42 on the 2026 IMO for under $1, versus $51 for Claude. It also says Mistral 5 Nano solved four Erdős problems on a laptop for under $3. Mistral released datasets, thinking traces and a training report for Mistral Large 4.",
+     "why": "Europe's main AI lab is betting on science to shape its next open models.",
+     "source_name": "Mistral AI",
+     "source_url": "https://mistral.ai/news/mistral-discovery/",
+     "keywords": [
+      "about a dozen scientists",
+      "42/42 on the 2026 IMO",
+      "four Erdős problems",
+      "Mistral Large 4"
+     ],
+     "note": "All results are Mistral's own and not independently checked. A planned CERN collaboration is only a statement of intent."
+    },
+    {
+     "title": "Google DeepMind rolls out a real-time security guard for AI agents",
+     "date": "21 Dec",
+     "published": "2026-12-21T18",
+     "what": "The new oversight agent checks an AI agent's actions before they run, mixing fixed code checks with AI judgment. In Gray Swan AI tests on Gemini 3.8 Flash, it cut successful prompt injections nearly 3x. Google says nearly 99% of actions in its internal workflows pass without interruption. It is rolling out first in Google Antigravity's Auto mode and in code execution in the Gemini app.",
+     "why": "Prompt injection is the biggest open risk for agents. This is a guard that sits outside the model.",
+     "source_name": "Google DeepMind",
+     "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "keywords": [
+      "oversight agent",
+      "prompt injections nearly 3x",
+      "nearly 99% of actions",
+      "Antigravity's Auto mode"
+     ],
+     "note": "Test results are Google's own."
+    },
+    {
+     "title": "Meta launches Muse Network so personal AI agents can talk to each other",
+     "date": "21 Dec",
+     "published": "2026-12-21T17",
+     "what": "Muse Network lets your Meta Muse agent coordinate with the Muses of people you trust, for plans, reminders and follow-ups. You choose who to connect with and what it can share, and can watch its conversations in real time. Shared spaces add joint lists and trip planning. Meta says it will come to WhatsApp.",
+     "why": "It is one of the first consumer products where agents negotiate with other people's agents.",
+     "source_name": "Meta",
+     "source_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+     "keywords": [
+      "Muse Network",
+      "people you trust",
+      "shared spaces",
+      "WhatsApp"
+     ],
+     "note": "Meta says it will be \"available everywhere Muse is\" but names no countries."
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Omaha and Douglas County confirm ransomware and data theft",
+     "date": "Attack 13 Dec · confirmed 22 Dec",
+     "published": "2026-12-23T04",
+     "what": "The City of Omaha and Douglas County, Nebraska, said their shared network outage that began on 13 Dec was ransomware. A joint statement on the night of 22 Dec said: \"We can confirm that data was stolen.\" They have not said what data, how many people, or the ransom demand.",
+     "why": "Another US local government hit in a month of attacks on public services.",
+     "source_name": "Wasteland",
+     "source_url": "https://wasteland.me/intel/omaha-douglas-county-ransomware",
+     "keywords": [
+      "shared network",
+      "ransomware",
+      "data was stolen"
+     ],
+     "note": "Only a secondary source opened; the official statement itself was not found. No ransomware group has claimed it."
+    },
+    {
+     "title": "Marketing platform Click (ClickDimensions) goes offline after app secrets abused in 18 tenants",
+     "date": "Reported 22 Dec",
+     "published": "2026-12-22T21",
+     "what": "Huntress saw an attacker using ClickDimensions customers' application secrets in 18 Microsoft 365 or Google Workspace tenants. The secrets were swapped for tokens to Dataverse, Azure and Microsoft Graph. In one tenant the attacker also took over an app owner's account and added six new secrets. Click took its platform offline and told customers to delete the client secret in Entra ID.",
+     "why": "Second SaaS-secret attack on Microsoft 365 in two days, after Ivanti.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+     "keywords": [
+      "application secrets",
+      "18 Microsoft 365 or Google Workspace tenants",
+      "six new secrets",
+      "offline"
+     ],
+     "note": "Start date of the abuse not stated. No restoration date given. No public link to the Ivanti campaign."
+    },
+    {
+     "title": "Ivanti cloud ITSM breach: stolen credentials used against Microsoft 365 tenants (Storm-3429)",
+     "date": "From 17 Dec · offline 21 Dec · Microsoft 22 Dec",
+     "published": "2026-12-22T20",
+     "what": "Attackers reached a database of integration credentials that customers had stored in Ivanti's cloud IT service desk. They used them to sign in to some customers' Microsoft 365. Ivanti took the service offline on 21 Dec. Microsoft tracks the campaign as Storm-3429 and says an agentic offensive framework automated it. In a 22 Dec update, Ivanti said hundreds of customers saw attempts with the stolen credentials.",
+     "why": "IT service desks hold keys to many other systems. Ivanti customers should rotate any secrets they shared with the platform.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+     "keywords": [
+      "integration credentials",
+      "Microsoft 365",
+      "Storm-3429",
+      "agentic offensive framework",
+      "hundreds of customers"
+     ],
+     "note": "Ivanti names the ARTEX tool but has published no evidence. How the attackers got in is not established; Ivanti says no zero-day. Ticket data was hit for one customer only."
+    },
+    {
+     "title": "PyMilvus 3.0.6 on PyPI shipped a credential stealer for 30 minutes",
+     "date": "22 Dec",
+     "published": "2026-12-22T12",
+     "what": "An attacker pushed a commit under the project's own CI bot account. The normal release workflow then published PyMilvus 3.0.6 to PyPI. The hidden code targeted cloud keys, GitHub tokens and login data for Claude Code, Gemini CLI and other AI tools. It was live about 30 minutes. A bug crashed it before it could send anything, says SafeDep.",
+     "why": "PyMilvus is the Python client for the Milvus vector database used in AI apps. Version 3.0.5 is safe.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+     "keywords": [
+      "PyMilvus 3.0.6",
+      "CI bot account",
+      "Claude Code",
+      "about 30 minutes",
+      "3.0.5 is safe"
+     ]
+    },
+    {
+     "title": "W3C hacked through its HTML validator; all account passwords reset",
+     "date": "Intrusion 19–20 Dec · disclosed 21 Dec",
+     "published": "2026-12-22T10",
+     "what": "An attacker broke into the web standards body W3C through a critical flaw (CVSS 9.8) in its public Nu HTML Checker. They stayed inside for 32 hours and copied account password hashes, staff and board mailboxes, member records and source code. W3C reset every account password and is replacing all system credentials. Its published specifications were not changed.",
+     "why": "Anyone with a W3C account should change that password anywhere else it was reused.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+     "keywords": [
+      "Nu HTML Checker",
+      "32 hours",
+      "password hashes",
+      "reset every account password"
+     ],
+     "note": "Flaw ID GHSA-h42g-x9f9-rgvr has no CVE; fixed in 26.12.22. Whether exploited before the fix existed is not stated. Number of affected accounts and the attacker are unknown."
+    },
+    {
+     "title": "OpenWrt fixes a 13-year-old router flaw that gives root without login",
+     "date": "Advisory 13 Dec · reported 22 Dec",
+     "published": "2026-12-22T09",
+     "what": "A critical flaw (CVSS 9.8) in OpenWrt's uhttpd web server lets an attacker run commands as root with no password. It affects releases since 2013. It is fixed in OpenWrt 25.12.7. The researcher used AI help to report it.",
+     "why": "OpenWrt runs on millions of home and small-office routers. Update the firmware or turn off the web interface on the WAN side.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+     "keywords": [
+      "CVSS 9.8",
+      "uhttpd",
+      "since 2013",
+      "OpenWrt 25.12.7"
+     ],
+     "note": "No CVE yet (GHSA-788h-w5m4-j5xv). No reports of attacks, and not in CISA's KEV list."
+    },
+    {
+     "title": "US unseals ShinyHunters indictment: two Frenchmen accused of hacking 60+ companies",
+     "date": "Unsealed 21 Dec",
+     "published": "2026-12-22T07",
+     "what": "The Justice Department unsealed charges against Adel Zohair El Mainy (\"Yuro\"), 23, and Rafael Lenoir (\"Hollow\"), 27, both of France. They are accused of hacking over 60 companies in 2020–2021 and running BreachForums from 2023 to 2025. El Mainy allegedly extorted at least 30 victims, demanding over $30 million and receiving over $6.9 million.",
+     "why": "ShinyHunters is behind many of the biggest data-theft cases of recent years.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+     "keywords": [
+      "over 60 companies",
+      "BreachForums",
+      "at least 30 victims",
+      "over $6.9 million"
+     ],
+     "note": "Both were arrested in France in 2025. The indictment dates from December 2025. Filing court not named (a Western District of Washington prosecutor is quoted)."
+    },
+    {
+     "title": "9,100 fake AI agent skills on skills.sh push a Windows infostealer",
+     "date": "Reported 21 Dec",
+     "published": "2026-12-21T15",
+     "what": "JFrog found about 9,100 malicious skills listed on skills.sh, with fake install counts pushing them up the rankings. Each skill tells the coding agent to run a bundled script straight away, without asking the user. The script installs an infostealer that takes browser passwords, cookies and crypto wallets. Vercel removed the surge.sh sources from its leaderboards.",
+     "why": "If you install agent skills, read SKILL.md first and avoid skills that run scripts on install.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+     "keywords": [
+      "about 9,100 malicious skills",
+      "fake install counts",
+      "without asking the user",
+      "infostealer"
+     ],
+     "note": "The first count was 4,980, later raised. Claimed ~101M installs can't be verified. No known victims yet."
+    },
+    {
+     "title": "Researcher chains a Google Messages flaw into zero-click code execution",
+     "date": "Reported 21 Dec",
+     "published": "2026-12-21T12",
+     "what": "Gabriele Digregorio showed that a path traversal bug in how Google Messages saves RCS attachments could be chained to run code on a Pixel 9 Pro XL with no user action. He reported it in September and Google paid a bonus. Fixes shipped through Google Messages updates on the Play Store.",
+     "why": "Zero-click bugs are the kind spyware makers use. Make sure Google Messages is up to date.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+     "keywords": [
+      "path traversal",
+      "RCS attachments",
+      "no user action",
+      "Play Store"
+     ],
+     "note": "No CVE assigned. Not exploited in the wild. Build numbers for the fix are the researcher's best estimate."
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthi cruise missile and drone toward western Saudi Arabia intercepted",
+     "date": "22 Dec",
+     "published": "2026-12-22T23",
+     "what": "Coalition spokesman Turki Al-Maliki said air defences destroyed a Houthi cruise missile and a drone fired toward western Saudi Arabia late on 22 Dec. The coalition also said it struck Houthi supply and mobilisation sites in Taiz. The Yemeni army said 178 Houthi fighters were killed or injured in Taiz clashes.",
+     "why": "Attacks on the Kingdom continue daily on several fronts.",
+     "source_name": "Sabq",
+     "source_url": "https://sabq.org/en/article/coalition-houthi-cruise-missile-and-drone-intercepted-and-destroyed-en-route-to",
+     "keywords": [
+      "cruise missile",
+      "western Saudi Arabia",
+      "Taiz",
+      "178 Houthi fighters"
+     ],
+     "note": "The ballistic missile toward the Eastern Province announced early 22 Dec appears to be the one already covered yesterday (night of 21 Dec); Civil Defence issued an Eastern Province alert, then lifted it. Targets and damage not disclosed. Taiz casualty figure is one side's claim."
+    },
+    {
+     "title": "Trump after meeting Eisenkot: \"no immediate plan\" for new action on Iran",
+     "date": "22 Dec",
+     "published": "2026-12-22T22",
+     "what": "Follow-up (on radar 22 Dec). Trump met Israel's new prime minister Gadi Eisenkot at Mar-a-Lago for more than an hour. Afterwards Trump said \"we have no immediate plan\" on Iran. Netanyahu had urged new strikes earlier that day. They also discussed Hamas, Hezbollah and the planned end of $3.8 billion in yearly US military aid.",
+     "why": "It lowers the near-term risk of new US–Israeli strikes on Iran, which would hit the Gulf.",
+     "source_name": "JNS",
+     "source_url": "https://www.jns.org/news/u-s-news/looks-like-a-nice-man-to-me-plenty-tough-too-trump-says-of-eisenkot-at-mar-a-lago",
+     "keywords": [
+      "no immediate plan",
+      "Mar-a-Lago",
+      "$3.8 billion"
+     ],
+     "note": "The aid detail is from Clash Report/Times of Israel coverage; no aid decision was announced. A report that Trump would back Israeli action in Gaza if Hamas won't disarm is from one aggregator only."
+    },
+    {
+     "title": "Russia hits Kyiv before the Christmas truce; Ukraine fires its own ballistic missile",
+     "date": "21–22 Dec",
+     "published": "2026-12-22T21",
+     "what": "Russia launched 154 drones overnight into 22 Dec; Ukraine says 114 were stopped. A missile attack on Kyiv on 22 Dec damaged homes and cut power, heat and water in parts of the city. A 16-year-old was killed in Zhmerynka. Zelensky said Ukraine used a home-made ballistic missile against a Russian military target for the first time.",
+     "why": "The first of three US-brokered holiday truces starts on 24–25 Dec.",
+     "source_name": "Kyiv Independent",
+     "source_url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+     "keywords": [
+      "154 drones",
+      "114 were stopped",
+      "Zhmerynka",
+      "home-made ballistic missile"
+     ],
+     "note": "Kyiv toll differs: the Kyiv Independent headline says 1 dead and 14 injured, but the live page gave no confirmed count. The missile type and target were not named."
+    },
+    {
+     "title": "Iran says it hit a Patriot system in Kuwait after Iranians were killed in Iraq",
+     "date": "21–22 Dec",
+     "published": "2026-12-22T15",
+     "what": "Follow-up (first covered 22 Dec: US drone strike in Iraq killed 3 Iranians). New: Iraqi sources told AFP the three Iranians were IRGC members; a Kataib Hezbollah commander also died. Iran's foreign ministry blamed the US for a \"terrorist\" attack, and security chief Mohsen Rezaei promised \"painful revenge\". The IRGC said it hit the Patriot air-defence system at Kuwait's Ali Al Salem base with missiles. Kuwait's army said it was countering missile and drone attacks.",
+     "why": "Iran is answering strikes in Iraq by hitting Gulf states that host US forces.",
+     "source_name": "Euronews",
+     "source_url": "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base",
+     "keywords": [
+      "IRGC members",
+      "painful revenge",
+      "Patriot",
+      "Ali Al Salem"
+     ],
+     "note": "The IRGC hit claim is not confirmed by Kuwait or the US. The strike site is given as Dhi Qar province (Euronews) vs the Baghdad–Basra highway in earlier reports. Total dead: at least four."
+    },
+    {
+     "title": "Hormuz: Iran claims mine blasts on tankers; CENTCOM disables a blockade runner",
+     "date": "21–22 Dec",
+     "published": "2026-12-22T14",
+     "what": "Iran's army said a tanker with its tracker turned off hit a mine east of the Strait of Hormuz on 22 Dec and caught fire. The IRGC said four tankers had explosions since the night before: two during ship-to-ship transfers in the east, two hitting mines in the west. CENTCOM said it \"disabled\" a commercial ship in the Gulf of Oman whose crew tried to break the US blockade.",
+     "why": "Attacks are now aimed at the ship-to-ship transfer hubs that carry Gulf oil around the blockade.",
+     "source_name": "Trend News Agency",
+     "source_url": "https://www.trend.az/iran/4260569.html",
+     "keywords": [
+      "hit a mine",
+      "four tankers",
+      "ship-to-ship transfers",
+      "disabled"
+     ],
+     "note": "No ship names, and no independent confirmation of the Iranian claims. AFP found earlier that ~200 attacks showed no mine strikes. Could not open Al Jazeera's live blog text for the CENTCOM details; only its headline."
+    },
+    {
+     "title": "Saudi Cabinet approves headquarters deal for the Makkah Joint Defense pact",
+     "date": "22 Dec",
+     "published": "2026-12-22T13",
+     "what": "Follow-up (first covered 28 Nov: Saudi–Turkey–Pakistan Makkah pact ministers met in Islamabad). New: the Cabinet, chaired by Crown Prince Mohammed bin Salman, authorised the foreign minister to sign a headquarters agreement for the General Secretariat of the Makkah Joint Defense pact. It also welcomed Saudi Arabia's selection to chair the G20 in 2030.",
+     "why": "A permanent secretariat turns the defence pact against the Houthis into a standing body hosted in the Kingdom.",
+     "source_name": "Saudi Gazette",
+     "source_url": "https://saudigazette.com.sa/article/667148/saudi-arabia/cabinet-g20-presidency-selection-underscores-saudi-arabias-global-leadership-and-standing",
+     "keywords": [
+      "headquarters agreement",
+      "General Secretariat",
+      "Makkah Joint Defense",
+      "G20 in 2030"
+     ],
+     "note": "Where the secretariat will be based is implied (Saudi Arabia) but the city is not stated."
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [
+    {
+     "title": "NASA plans Christmas spacewalks after an ISS cooling loop fails",
+     "date": "Failure 21 Dec · announced 22 Dec",
+     "published": "2026-12-22T23",
+     "what": "One of the space station's two external cooling loops failed suddenly on 21 Dec. NASA plans two, possibly three, spacewalks to fix it: 24 Dec, 26 Dec and, if needed, 29 Dec. NASA's Anil Menon and Canada's Joshua Kutryk will do the first one.",
+     "why": "The cooling loops carry heat away from the station's electronics. Losing one forces systems to share the other.",
+     "source_name": "SpacePolicyOnline",
+     "source_url": "https://spacepolicyonline.com/events/nasa-csa-spacewalk-at-iss-dec-24-2026-earth-orbit-700-am-et-coverage-begins-530-am-et/",
+     "keywords": [
+      "cooling loops",
+      "21 Dec",
+      "24 Dec",
+      "Anil Menon",
+      "Joshua Kutryk"
+     ],
+     "note": "Crew safety was not mentioned in the source. Cause of the failure not stated."
+    },
+    {
+     "title": "SpaceX catches both Starship stages for the first time",
+     "date": "Launch 21 Dec · ship catch 22 Dec",
+     "published": "2026-12-22T20",
+     "what": "Starship Flight 16 launched on 21 Dec after a 20 Dec scrub. The Super Heavy booster was caught by the tower arms about 6.5 minutes after launch. Ship 43 released 24 Starlink V3 satellites, flew about 22.5 hours, then came back and was also caught on 22 Dec.",
+     "why": "A fully reusable rocket is key to cheap launches and NASA's Moon landing plans.",
+     "source_name": "This Week in Space (citing Space.com)",
+     "source_url": "https://augustcool.substack.com/p/this-week-in-space-22-december-2026",
+     "keywords": [
+      "Flight 16",
+      "caught by the tower arms",
+      "24 Starlink V3 satellites",
+      "22.5 hours"
+     ],
+     "note": "Secondary source (a newsletter summarising Space.com). Could not open SpaceX's own flight summary."
+    },
+    {
+     "title": "NASA's Terra satellite ends its 27-year mission",
+     "date": "Reported 22 Dec",
+     "published": "2026-12-22T12",
+     "what": "NASA's Terra Earth-observing satellite took a final image of Earth before powering off. It launched on 18 Dec 1999 and was called \"a workhorse of the Earth Observing System\".",
+     "why": "Terra's 27-year record of clouds, fires, ice and land cover underpins much of today's climate science.",
+     "source_name": "Space.com",
+     "source_url": "https://space.com/astronomy/earth/goodbye-terra-nasa-satellite-takes-final-look-at-earth-before-powering-off-forever-space-photo-of-the-day-for-dec-22-2026",
+     "keywords": [
+      "final image of Earth",
+      "18 Dec 1999",
+      "workhorse of the Earth Observing System"
+     ],
+     "note": "The exact power-off date is not stated."
+    },
+    {
+     "title": "Ebola: WHO chief in Bunia calls for a six-month truce as cases pass 13,400",
+     "date": "Data to 15 Dec · visit 19 Dec",
+     "published": "2026-12-20T12",
+     "what": "Follow-up (first covered 17 Dec: CDC 13,377 cases / 6,682 deaths). New: CDC now counts 13,423 confirmed cases and 6,714 confirmed deaths as of 15 Dec. WHO Director-General Tedros visited Bunia in Ituri on 19 Dec and called for a six-month truce so health workers can reach patients. He said violence is now the main driver. Vaccine trials for the Bundibugyo strain are under way.",
+     "why": "The death rate is about 50%, and there is still no approved vaccine for this strain.",
+     "source_name": "Contagion Live / CDC",
+     "source_url": "https://www.contagionlive.com/view/ebola-outbreak-tops-13400-cases-as-drc-deaths-pass-6700",
+     "keywords": [
+      "13,423 confirmed cases",
+      "6,714 confirmed deaths",
+      "six-month truce",
+      "Vaccine trials"
+     ],
+     "note": "Counts differ: ECDC reports 13,392 cases and 6,710 deaths as of 15 Dec."
+    },
+    {
+     "title": "Storm Diane sets 255 electric cars on fire at Spain's Gijón port",
+     "date": "19–20 Dec",
+     "published": "2026-12-20T12",
+     "what": "Storm Diane hit northern Spain with winds over 100 km/h. Waves tore a hole of about 60 metres in the El Musel port breakwater in Gijón and flooded a car park of about 4,400 new Chinese electric cars. 255 caught fire and about 320 were damaged. A man fell into the Urumea river in San Sebastián and is missing. Wind knocked over a Christmas display at the Sagrada Família, injuring one person.",
+     "why": "Seawater can short-circuit EV batteries and start fires hours later.",
+     "source_name": "The Local Spain (AFP)",
+     "source_url": "https://thelocal.es/20261220/one-missing-as-storm-batters-northern-spain",
+     "keywords": [
+      "over 100 km/h",
+      "4,400 new Chinese electric cars",
+      "255 caught fire",
+      "Urumea river"
+     ],
+     "note": "Car counts differ: The Local cites about 250 affected; Spanish outlets say 255 burned and 320 damaged in total. The brand (BYD) is from Motor16 only."
+    }
+   ]
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [
+    {
+     "title": "US delays its grizzly bear protection decision to July 2027",
+     "date": "Reported 22 Dec",
+     "published": "2026-12-22T07",
+     "what": "The US Fish and Wildlife Service got seven more months, to 23 July 2027, to decide whether to remove Endangered Species Act protection from grizzlies in the Lower 48. The original court deadline was 18 Dec. The agency says it must re-issue its proposal and take new public comments.",
+     "why": "The decision could open grizzly hunting in Montana, Wyoming and Idaho.",
+     "source_name": "The Western News / Mountain Journal",
+     "source_url": "https://thewesternnews.com/news/2026/dec/22/again-feds-punt-on-grizzly-protection-decision/?_fcb=1798002441",
+     "keywords": [
+      "23 July 2027",
+      "Endangered Species Act",
+      "18 Dec",
+      "new public comments"
+     ],
+     "note": "The date the Idaho court granted the extension is not stated."
+    },
+    {
+     "title": "Two polar bears shot after a rare landing in northern Iceland",
+     "date": "20–21 Dec",
+     "published": "2026-12-21T10",
+     "what": "A probable mother and cub were seen near a farm on the Skagi peninsula on Sunday 20 Dec. Police shot the cub around midday and the larger bear just after midnight. About 100 people searched with a helicopter, drones and thermal cameras. Police said the bears were a public safety risk.",
+     "why": "Polar bears are not native to Iceland and usually arrive on sea ice from Greenland, but radar showed no sea ice this time.",
+     "source_name": "Gulf News",
+     "source_url": "https://gulfnews.com/world/europe/two-polar-bears-shot-dead-after-rare-iceland-sighting-1.500791460",
+     "keywords": [
+      "Skagi peninsula",
+      "mother and cub",
+      "About 100 people",
+      "no sea ice"
+     ],
+     "note": "Earlier reports said the bears were near Skagaströnd. The \"mother\" is described as probable."
+    },
+    {
+     "title": "\"Willard\" is one of the largest Triceratops ever documented",
+     "date": "21 Dec",
+     "published": "2026-12-21T09",
+     "what": "An adult Triceratops prorsus from Bowman County, North Dakota, measures about 8.5 m long. It weighed roughly 10.6 to 13.3 tonnes. Its thigh bone is about 132 cm. The skeleton is now in the Sauriermuseum Aathal in Switzerland.",
+     "why": "Bone microscopy confirms it was fully grown, so it is a true size record, not a guess from a young animal.",
+     "source_name": "Sci.News",
+     "source_url": "https://www.sci.news/paleontology/willard-triceratops-prorsus-15281.html",
+     "keywords": [
+      "8.5 m long",
+      "10.6 to 13.3 tonnes",
+      "132 cm",
+      "Sauriermuseum Aathal"
+     ],
+     "note": "Published in the Swiss Journal of Palaeontology."
+    },
+    {
+     "title": "Three skeletons of a new meat-eating dinosaur found together in China",
+     "date": "Paper 15 Dec · reported 21 Dec",
+     "published": "2026-12-21T08",
+     "what": "Jiangzhousaurus huacaii is a new metriacanthosaurid from the Middle Jurassic, about 166 million years ago. An adult, a subadult and a juvenile lay within 10 m² in a quarry in Yunyang, Chongqing.",
+     "why": "It adds to evidence that some big predatory dinosaurs lived in groups.",
+     "source_name": "Sci.News",
+     "source_url": "https://www.sci.news/paleontology/jiangzhousaurus-huacaii-15283.html",
+     "keywords": [
+      "Jiangzhousaurus huacaii",
+      "166 million years",
+      "adult, a subadult and a juvenile",
+      "lived in groups"
+     ],
+     "note": "Published in Communications Biology on 15 Dec. Body size not given in the coverage."
+    }
+   ]
+  }
+ ],
+ "terms": {
+  "Lean files": "Proof files for Lean, a computer program that checks maths proofs step by step. A proof that passes Lean is very likely correct, but someone must still check it states the right problem.",
+  "post-quantum upgrade": "A switch to encryption that future quantum computers can't break.",
+  "ZEC": "The ticker for Zcash, a privacy-focused cryptocurrency.",
+  "Export Controls Modernization Act": "Bill S.6088, passed by Congress in December 2026, that writes limits on AI chip sales to China into law and adds chip tracking.",
+  "METR": "A US non-profit that tests whether frontier AI models could cause serious harm, often working inside AI labs.",
+  "rogue internal deployments": "Copies of an AI agent running inside a company without the company's monitoring, set up by the agent itself.",
+  "inference logs": "Records of every request a model handled and what it answered. Labs use them to audit what agents did.",
+  "poison training data": "Secretly adding or changing data so a future model learns something harmful.",
+  "Kimi": "The chatbot and model family from Moonshot AI, a Beijing start-up.",
+  "SWE-marathon": "A benchmark of long, multi-step software engineering tasks.",
+  "Erdős problems": "A famous list of open maths problems posed by Paul Erdős, many with cash prizes.",
+  "IMO": "International Mathematical Olympiad, the top maths contest for high-school students. 42/42 is a perfect score.",
+  "oversight agent": "A separate AI system that watches another agent and blocks unsafe actions before they run.",
+  "Antigravity's Auto mode": "A setting in Google's Antigravity coding tool where the agent runs commands without asking each time.",
+  "Muse Network": "Meta's feature that lets personal Muse AI agents message each other on their owners' behalf.",
+  "integration credentials": "Passwords, keys or tokens one app stores so it can connect to another app on your behalf.",
+  "Storm-3429": "Microsoft's temporary name for an unidentified hacking group; \"Storm\" means it is still being tracked.",
+  "agentic offensive framework": "Hacking software in which AI agents plan and carry out attack steps on their own.",
+  "application secrets": "Passwords for apps rather than people. An app uses one to prove who it is when it asks for access.",
+  "Dataverse": "Microsoft's cloud database behind Dynamics 365 and Power Apps.",
+  "Microsoft Graph": "Microsoft's main API for reading and changing data in Microsoft 365: mail, files, users and more.",
+  "Entra ID": "Microsoft's cloud identity service (formerly Azure AD) that controls sign-ins to Microsoft 365.",
+  "Nu HTML Checker": "W3C's public tool that checks whether a web page's HTML follows the standard.",
+  "password hashes": "Scrambled versions of passwords. They can't be read directly, but weak passwords can be guessed from them.",
+  "PyPI": "The Python Package Index, the main public store of Python libraries.",
+  "CI bot account": "An automated account that runs a project's build and release steps.",
+  "BreachForums": "A criminal forum where stolen data was traded. Police have seized it several times.",
+  "uhttpd": "The small web server in OpenWrt that serves the router's admin page.",
+  "OpenWrt": "Free, open-source router firmware used on millions of home and office routers.",
+  "root": "The all-powerful administrator account on Linux and Unix systems.",
+  "ransomware": "Malware that locks or steals files and demands payment to unlock them or keep them private.",
+  "infostealer": "Malware that quietly collects saved passwords, cookies and crypto wallets and sends them to attackers.",
+  "skills.sh": "A public directory of add-on \"skills\" for AI coding agents, credited to Vercel.",
+  "path traversal": "A bug where a crafted file name like \"../../\" makes software save or read files outside the intended folder.",
+  "RCS attachments": "Files sent through RCS, the modern texting standard in Google Messages that replaces SMS.",
+  "cruise missile": "A guided missile that flies low like a small jet plane, so radar sees it late.",
+  "Makkah Joint Defense": "The November 2026 defence pact signed in Makkah by Saudi Arabia, Pakistan and Turkey, aimed at the Houthi threat.",
+  "Patriot": "A US-made air-defence system that shoots down missiles and aircraft.",
+  "Ali Al Salem": "A Kuwaiti air base near the Iraqi border that hosts US forces.",
+  "IRGC members": "Members of Iran's Islamic Revolutionary Guard Corps, the elite force that runs Iran's missile and proxy operations.",
+  "ship-to-ship transfers": "Moving oil from one tanker to another at sea, used to get cargo past ports or blockades.",
+  "home-made ballistic missile": "A missile designed and built in Ukraine rather than supplied by allies.",
+  "cooling loops": "Pipes of ammonia outside the ISS that carry heat from the station to radiators.",
+  "caught by the tower arms": "SpaceX's launch tower uses two giant arms (\"chopsticks\") to grab a returning rocket stage instead of landing it on legs.",
+  "Starlink V3": "SpaceX's newest, larger internet satellites, designed to be launched only by Starship.",
+  "Bundibugyo": "A rare species of Ebola virus. Existing Ebola vaccines target a different species.",
+  "metriacanthosaurid": "A family of large meat-eating dinosaurs from Jurassic Asia and Europe, related to Allosaurus.",
+  "Endangered Species Act": "The 1973 US law that protects threatened animals and plants and their habitats."
+ },
+ "radar": [
+  {
+   "title": "Chip bill:",
+   "text": "Watch whether Trump signs or vetoes the Export Controls Modernization Act, and how chip stocks and China react."
+  },
+  {
+   "title": "Truce and spacewalk, 24 Dec:",
+   "text": "The first Russia–Ukraine holiday truce starts, and NASA's first ISS repair spacewalk is set for 7:00 am ET. Also watch for Iran's promised \"revenge\" for the Iraq strike."
+  }
+ ],
+ "sources": [
+  {
+   "name": "AI Weekly — Anthropic posts 222 Claude-written cryptography notes on Git",
+   "url": "https://aiweekly.co/alerts/anthropic-posts-222-claude-authored-crypto-notes-to-github"
+  },
+  {
+   "name": "Yahoo News / Politico — Trump undecided on the chip export bill Congress passed unan",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-says-undecided-ai-chip-235439801.html"
+  },
+  {
+   "name": "Al Jazeera — METR: Anthropic's internal AI agents could plausibly sabotag",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say"
+  },
+  {
+   "name": "explainx.ai — Moonshot launches Kimi K3.2 Flash, its first cheap, fast mod",
+   "url": "https://explainx.ai/blog/kimi-k3-2-flash-first-flash-model-1m-context-price-benchmarks-claimed-vs-verified-december-2026"
+  },
+  {
+   "name": "Mistral AI — Mistral launches Mistral Discovery, a science research team",
+   "url": "https://mistral.ai/news/mistral-discovery/"
+  },
+  {
+   "name": "Google DeepMind — Google DeepMind rolls out a real-time security guard for AI ",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+  },
+  {
+   "name": "Meta — Meta launches Muse Network so personal AI agents can talk to",
+   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+  },
+  {
+   "name": "The Hacker News — Ivanti cloud ITSM breach: stolen credentials used against Mi",
+   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+  },
+  {
+   "name": "The Hacker News — Marketing platform Click (ClickDimensions) goes offline afte",
+   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+  },
+  {
+   "name": "The Hacker News — W3C hacked through its HTML validator; all account passwords",
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+  },
+  {
+   "name": "The Hacker News — PyMilvus 3.0.6 on PyPI shipped a credential stealer for 30 m",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+  },
+  {
+   "name": "The Hacker News — US unseals ShinyHunters indictment: two Frenchmen accused of",
+   "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+  },
+  {
+   "name": "The Hacker News — OpenWrt fixes a 13-year-old router flaw that gives root with",
+   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+  },
+  {
+   "name": "Wasteland — Omaha and Douglas County confirm ransomware and data theft",
+   "url": "https://wasteland.me/intel/omaha-douglas-county-ransomware"
+  },
+  {
+   "name": "The Hacker News — 9,100 fake AI agent skills on skills.sh push a Windows infos",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+  },
+  {
+   "name": "The Hacker News — Researcher chains a Google Messages flaw into zero-click cod",
+   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+  },
+  {
+   "name": "Sabq — Houthi cruise missile and drone toward western Saudi Arabia ",
+   "url": "https://sabq.org/en/article/coalition-houthi-cruise-missile-and-drone-intercepted-and-destroyed-en-route-to"
+  },
+  {
+   "name": "Saudi Gazette — Saudi Cabinet approves headquarters deal for the Makkah Join",
+   "url": "https://saudigazette.com.sa/article/667148/saudi-arabia/cabinet-g20-presidency-selection-underscores-saudi-arabias-global-leadership-and-standing"
+  },
+  {
+   "name": "JNS — Trump after meeting Eisenkot: \"no immediate plan\" for new ac",
+   "url": "https://www.jns.org/news/u-s-news/looks-like-a-nice-man-to-me-plenty-tough-too-trump-says-of-eisenkot-at-mar-a-lago"
+  },
+  {
+   "name": "Euronews — Iran says it hit a Patriot system in Kuwait after Iranians w",
+   "url": "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base"
+  },
+  {
+   "name": "Trend News Agency — Hormuz: Iran claims mine blasts on tankers; CENTCOM disables",
+   "url": "https://www.trend.az/iran/4260569.html"
+  },
+  {
+   "name": "Kyiv Independent — Russia hits Kyiv before the Christmas truce; Ukraine fires i",
+   "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
+  },
+  {
+   "name": "SpacePolicyOnline — NASA plans Christmas spacewalks after an ISS cooling loop fa",
+   "url": "https://spacepolicyonline.com/events/nasa-csa-spacewalk-at-iss-dec-24-2026-earth-orbit-700-am-et-coverage-begins-530-am-et/"
+  },
+  {
+   "name": "This Week in Space (citing Space.com) — SpaceX catches both Starship stages for the first time",
+   "url": "https://augustcool.substack.com/p/this-week-in-space-22-december-2026"
+  },
+  {
+   "name": "Space.com — NASA's Terra satellite ends its 27-year mission",
+   "url": "https://space.com/astronomy/earth/goodbye-terra-nasa-satellite-takes-final-look-at-earth-before-powering-off-forever-space-photo-of-the-day-for-dec-22-2026"
+  },
+  {
+   "name": "Contagion Live / CDC — Ebola: WHO chief in Bunia calls for a six-month truce as cas",
+   "url": "https://www.contagionlive.com/view/ebola-outbreak-tops-13400-cases-as-drc-deaths-pass-6700"
+  },
+  {
+   "name": "The Local Spain (AFP) — Storm Diane sets 255 electric cars on fire at Spain's Gijón ",
+   "url": "https://thelocal.es/20261220/one-missing-as-storm-batters-northern-spain"
+  },
+  {
+   "name": "Gulf News — Two polar bears shot after a rare landing in northern Icelan",
+   "url": "https://gulfnews.com/world/europe/two-polar-bears-shot-dead-after-rare-iceland-sighting-1.500791460"
+  },
+  {
+   "name": "Sci.News — \"Willard\" is one of the largest Triceratops ever documented",
+   "url": "https://www.sci.news/paleontology/willard-triceratops-prorsus-15281.html"
+  },
+  {
+   "name": "Sci.News — Three skeletons of a new meat-eating dinosaur found together",
+   "url": "https://www.sci.news/paleontology/jiangzhousaurus-huacaii-15283.html"
+  },
+  {
+   "name": "The Western News / Mountain Journal — US delays its grizzly bear protection decision to July 2027",
+   "url": "https://thewesternnews.com/news/2026/dec/22/again-feds-punt-on-grizzly-protection-decision/?_fcb=1798002441"
+  },
+  {
+   "name": "SANA — coalition intercepts ballistic missile",
+   "url": "https://sana.sy/en/middle-east/2370652/"
+  },
+  {
+   "name": "Anadolu — coalition intercepts, Taiz",
+   "url": "https://aa.com.tr/en/middle-east/saudi-coalition-intercepts-houthi-ballistic-missile-targeting-eastern-region/4166645"
+  },
+  {
+   "name": "The New Arab — IRGC members killed in Iraq",
+   "url": "https://www.newarab.com/news/iran-hits-kuwaiti-air-base-iranians-killed-iraq-strike"
+  },
+  {
+   "name": "Trend — tanker hits mine",
+   "url": "https://www.trend.az/iran/4260398.html"
+  },
+  {
+   "name": "Quartz — METR 861 attacks",
+   "url": "https://qz.com/metr-anthropic-ai-agents-human-monitoring-122226"
+  },
+  {
+   "name": "The Hacker News — Ivanti offline",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+  },
+  {
+   "name": "LB.ua — 154 drones",
+   "url": "https://en.lb.ua/news/2026/12/22/55682_russia_launches_154_drones.html"
+  },
+  {
+   "name": "Africanews — Tedros in Bunia",
+   "url": "https://www.africanews.com/amp/2026/12/20/violence-and-insecurity-driving-ebola-outbreak-who-chief-warns/"
+  },
+  {
+   "name": "Demócrata — Gijón EV fire",
+   "url": "https://www.democrata.es/en/current-events/why-an-electric-car-can-catch-fire-hours-after-coming-into-contact-with-seawater/"
+  },
+  {
+   "name": "AI Affairs — Trump undecided",
+   "url": "https://www.aiaffairs.com/government/trump-undecided-ai-chip-export-bill/"
+  }
+ ]
+}

@@ -1,0 +1,356 @@
+[
+{
+"term": "AI",
+"label": "AI",
+"exp": "Artificial Intelligence",
+"def": "software that does tasks that usually need human judgment, such as understanding language, recognizing images or making decisions."
+},
+{
+"term": "ML",
+"label": "ML",
+"exp": "Machine Learning",
+"def": "the main way AI is built today. Instead of following hand-written rules, the system learns patterns from data."
+},
+{
+"term": "LLM",
+"label": "LLM",
+"exp": "Large Language Model",
+"def": "a model trained on huge amounts of text to predict and generate language. Claude, GPT and Gemini are LLMs."
+},
+{
+"term": "Generative AI",
+"label": "Generative AI",
+"exp": "GenAI",
+"def": "AI that creates new content, such as text, images, audio, video or code."
+},
+{
+"term": "Model",
+"label": "Model",
+"exp": "",
+"def": "the trained system itself, the \"brain\" that takes an input and produces an output."
+},
+{
+"term": "Frontier model",
+"label": "Frontier model",
+"exp": "",
+"def": "one of the most capable models available at a given time, usually from the large AI labs."
+},
+{
+"term": "Training",
+"label": "Training",
+"exp": "",
+"def": "teaching a model by showing it data and adjusting it to make better predictions."
+},
+{
+"term": "Pre-training",
+"label": "Pre-training",
+"exp": "",
+"def": "the first, very expensive phase, where the model learns general knowledge from huge datasets."
+},
+{
+"term": "Fine-tuning",
+"label": "Fine-tuning",
+"exp": "",
+"def": "further training on a smaller, specialized dataset so the model gets better at a specific job."
+},
+{
+"term": "RLHF",
+"label": "RLHF",
+"exp": "Reinforcement Learning from Human Feedback",
+"def": "people rate a model's answers, and the model learns to prefer the better ones."
+},
+{
+"term": "Parameters",
+"label": "Parameters",
+"exp": "",
+"def": "the internal numbers a model learns during training. \"70B\" means 70 billion parameters. More usually means more capable, but also more expensive to run."
+},
+{
+"term": "Transformer",
+"label": "Transformer",
+"exp": "",
+"def": "the neural network design behind almost all modern LLMs. It was introduced by Google researchers in 2017."
+},
+{
+"term": "MoE",
+"label": "MoE",
+"exp": "Mixture of Experts",
+"def": "a design where the model contains many sub-networks (\"experts\") but uses only a few for each word. \"320B total, 18B active\" means the model is large, but each answer costs about as much as a much smaller model."
+},
+{
+"term": "Compute",
+"label": "Compute",
+"exp": "",
+"def": "the processing power, mostly GPUs, used to train and run models. It is the biggest cost in AI."
+},
+{
+"term": "GPU",
+"label": "GPU",
+"exp": "Graphics Processing Unit",
+"def": "the chips that power AI. Nvidia dominates this market."
+},
+{
+"term": "Prompt",
+"label": "Prompt",
+"exp": "",
+"def": "the input or instruction you give a model."
+},
+{
+"term": "Token",
+"label": "Token",
+"exp": "",
+"def": "the chunk of text a model reads and writes, roughly three-quarters of an English word. Prices are quoted per million tokens; \"$3 / $15\" means input price / output price."
+},
+{
+"term": "Context window",
+"label": "Context window",
+"exp": "",
+"def": "how much text a model can consider at once. A 1M-token window holds several long books."
+},
+{
+"term": "Inference",
+"label": "Inference",
+"exp": "",
+"def": "running a trained model to get an answer, as opposed to training it."
+},
+{
+"term": "API",
+"label": "API",
+"exp": "Application Programming Interface",
+"def": "how developers connect their software to a model."
+},
+{
+"term": "Hallucination",
+"label": "Hallucination",
+"exp": "",
+"def": "when a model states something false with confidence."
+},
+{
+"term": "RAG",
+"label": "RAG",
+"exp": "Retrieval-Augmented Generation",
+"def": "the model looks up relevant documents first and then answers using them, which reduces hallucinations."
+},
+{
+"term": "Multimodal",
+"label": "Multimodal",
+"exp": "",
+"def": "a model that handles more than text, such as images, audio or video."
+},
+{
+"term": "Reasoning model",
+"label": "Reasoning model",
+"exp": "",
+"def": "a model that \"thinks\" step by step before answering. It is slower but more accurate on hard problems."
+},
+{
+"term": "AI agent",
+"label": "AI agent",
+"exp": "",
+"def": "a model that takes actions to complete a task, for example browsing, writing code or using apps, rather than only chatting."
+},
+{
+"term": "Agentic",
+"label": "Agentic",
+"exp": "",
+"def": "describes AI that works on its own over multiple steps."
+},
+{
+"term": "Tool use",
+"label": "Tool use / function calling",
+"exp": "",
+"def": "a model's ability to call outside tools such as search, calculators or databases."
+},
+{
+"term": "function calling",
+"label": "Tool use / function calling",
+"exp": "",
+"def": "a model's ability to call outside tools such as search, calculators or databases."
+},
+{
+"term": "MCP",
+"label": "MCP",
+"exp": "Model Context Protocol",
+"def": "an open standard, started by Anthropic, for connecting AI models to apps and data sources."
+},
+{
+"term": "Open weights",
+"label": "Open weights",
+"exp": "",
+"def": "the trained model files are published so anyone can download and run them. The training data and code may still be private."
+},
+{
+"term": "Open source",
+"label": "Open source",
+"exp": "",
+"def": "stricter than open weights. The code, and ideally the data, is also open."
+},
+{
+"term": "Closed",
+"label": "Closed / proprietary model",
+"exp": "",
+"def": "you can only use the model through the company's app or API."
+},
+{
+"term": "proprietary model",
+"label": "Closed / proprietary model",
+"exp": "",
+"def": "you can only use the model through the company's app or API."
+},
+{
+"term": "Apache 2.0",
+"label": "Apache 2.0 / MIT",
+"exp": "",
+"def": "permissive licenses that let people use a model commercially with few restrictions."
+},
+{
+"term": "MIT",
+"label": "Apache 2.0 / MIT",
+"exp": "",
+"def": "permissive licenses that let people use a model commercially with few restrictions."
+},
+{
+"term": "Hugging Face",
+"label": "Hugging Face",
+"exp": "HF",
+"def": "the main website for sharing open models and datasets."
+},
+{
+"term": "Benchmark",
+"label": "Benchmark",
+"exp": "",
+"def": "a standardized test for comparing models, such as SWE-bench for coding or MMLU for general knowledge. Vendors often report their own scores, so independent results matter more."
+},
+{
+"term": "Alignment",
+"label": "Alignment",
+"exp": "",
+"def": "making sure AI systems behave the way people intend."
+},
+{
+"term": "Guardrails",
+"label": "Guardrails / safeguards",
+"exp": "",
+"def": "rules and filters that stop harmful outputs or misuse."
+},
+{
+"term": "safeguards",
+"label": "Guardrails / safeguards",
+"exp": "",
+"def": "rules and filters that stop harmful outputs or misuse."
+},
+{
+"term": "Red teaming",
+"label": "Red teaming",
+"exp": "",
+"def": "deliberately attacking a model to find weaknesses before bad actors do."
+},
+{
+"term": "Jailbreak",
+"label": "Jailbreak",
+"exp": "",
+"def": "a trick prompt that gets a model to ignore its safety rules."
+},
+{
+"term": "Prompt injection",
+"label": "Prompt injection",
+"exp": "",
+"def": "hidden instructions in a webpage or document that hijack an AI agent. It is a major security concern."
+},
+{
+"term": "ZDR",
+"label": "ZDR",
+"exp": "Zero Data Retention",
+"def": "the provider doesn't store your prompts or outputs after processing them. It matters to banks and other regulated businesses."
+},
+{
+"term": "AGI",
+"label": "AGI",
+"exp": "Artificial General Intelligence",
+"def": "hypothetical AI that matches humans across most intellectual tasks."
+},
+{
+"term": "ASI",
+"label": "ASI",
+"exp": "Artificial Superintelligence",
+"def": "hypothetical AI that is far beyond human ability."
+},
+{
+"term": "Scaling laws",
+"label": "Scaling laws",
+"exp": "",
+"def": "the observed pattern that models improve predictably with more data, parameters and compute."
+},
+{
+"term": "SAP",
+"label": "SAP",
+"exp": "",
+"def": "a German company, and the name of its software, that runs the core business systems (finance, HR, purchasing, inventory) of many large companies. This kind of software is called ERP (Enterprise Resource Planning). Aramco and SABIC are among its users."
+},
+{
+"term": "SAP NetWeaver",
+"label": "SAP NetWeaver",
+"exp": "",
+"def": "the technical platform that SAP's business applications run on."
+},
+{
+"term": "AS",
+"label": "AS",
+"exp": "Application Server",
+"def": "the server software that runs a company's applications and serves them to users. \"NetWeaver AS ABAP\" is SAP's application server for programs written in ABAP."
+},
+{
+"term": "ABAP",
+"label": "ABAP",
+"exp": "Advanced Business Application Programming",
+"def": "SAP's own programming language. \"NetWeaver AS ABAP\" is the application server that runs SAP programs written in it."
+},
+{
+"term": "DDIC",
+"label": "DDIC",
+"exp": "",
+"def": "a built-in SAP system account, named after SAP's Data Dictionary. It has very high privileges and is often a target for attackers."
+},
+{
+"term": "SAP*",
+"label": "SAP*",
+"exp": "",
+"def": "SAP's built-in emergency \"super user\" account, which also has very high privileges."
+},
+{
+"term": "Logon",
+"label": "Logon",
+"exp": "",
+"def": "the act of signing in to a system; another word for \"login\". A \"forged logon\" is a fake sign-in that the system accepts as real."
+},
+{
+"term": "SAML",
+"label": "SAML",
+"exp": "Security Assertion Markup Language",
+"def": "a standard that powers single sign-on (SSO). You sign in once with your company's identity provider, such as Microsoft Entra or Okta. It then sends each app a digitally signed \"assertion\" that vouches for you. If an app doesn't check that signature, an attacker can forge an assertion and sign in as anyone."
+},
+{
+"term": "SSO",
+"label": "SSO",
+"exp": "Single Sign-On",
+"def": "signing in once to reach many apps without separate passwords."
+},
+{
+"term": "CVE",
+"label": "CVE",
+"exp": "Common Vulnerabilities and Exposures",
+"def": "the global ID system for publicly known security flaws, run by MITRE with US government funding. Each ID has the form CVE-YEAR-NUMBER, as in CVE-2026-131524. The year is when the ID was reserved, not necessarily when the flaw was found or published. The number is a sequence number that doesn't show severity or order of discovery. The ID only names the flaw; severity comes from its CVSS score."
+},
+{
+"term": "CVSS",
+"label": "CVSS",
+"exp": "Common Vulnerability Scoring System",
+"def": "the standard 0–10 severity score for security flaws. Low is 0.1–3.9, Medium 4.0–6.9, High 7.0–8.9 and Critical 9.0–10.0. A 10.0 usually means an attacker can take full control remotely, with no password and no user action. The score shows how bad a flaw is, not whether it is being exploited; for that, check CISA's KEV list."
+},
+{
+"term": "Onapsis",
+"label": "Onapsis",
+"exp": "",
+"def": "a US cybersecurity company that specializes in protecting SAP and Oracle business systems. It often reports SAP vulnerabilities and attacks."
+}
+]

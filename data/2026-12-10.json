@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-10",
+ "date_label": "Thursday, 10 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "Attacks on Riyadh continue: two more Houthi cruise missiles were intercepted overnight, and Saudi strikes on Sanaa intensified. In cyber, attackers compromised about 1,400 organisations within 36 hours through NemesIIS, an AI-discovered .NET flaw patched on Patch Tuesday.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Google rolls out Gemini agent and 'minis' worldwide, with Claude as an option",
+     "date": "9 Dec",
+     "what": "The Workspace Gemini agent is now available to businesses worldwide. Coworker 'minis' are in preview, and team minis get their own Workspace accounts. Admins can switch on Claude Opus 5.5 and Sonnet 5.5 now, and OpenAI models arrive in preview next week.",
+     "why": "Google is putting rival frontier models inside its own agent, which could make it the place enterprises go to choose between models.",
+     "source_url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+     "source_name": "Google (Sundar Pichai)",
+     "published": "2026-12-10T99",
+     "keywords": [
+      "Workspace Gemini",
+      "Claude Opus 5.5",
+      "Sonnet 5.5"
+     ]
+    },
+    {
+     "title": "Anthropic: async tools GA on the Messages API",
+     "date": "9 Dec",
+     "what": "Claude can keep working while slow tools such as tests or data ingestion run, then use their results when they arrive. It is generally available on the Messages API and in public beta in Managed Agents, for Opus 4.8 and newer.",
+     "why": "It removes a main source of slowness in long-running agents.",
+     "source_url": "https://claude.com/blog/async-tools",
+     "source_name": "Claude blog",
+     "published": "2026-12-10T98",
+     "keywords": [
+      "Messages API",
+      "Managed Agents",
+      "Opus 4.8"
+     ]
+    },
+    {
+     "title": "Claude finds a dwarf planet candidate in public telescope data",
+     "date": "8 Dec",
+     "what": "A University of Toronto PhD student asked Claude to search archival images. Claude wrote its own shift-and-stack software and found an object 700–900 km across beyond Neptune. An MIT team found the same object independently and named it TESS TNO-2.",
+     "why": "It is a concrete example of an AI agent making a scientific discovery from data that was already public.",
+     "note": "This is a candidate only. It has been submitted to the Minor Planet Center and is not confirmed.",
+     "source_url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+     "source_name": "Anthropic",
+     "published": "2026-12-10T97",
+     "keywords": [
+      "University of Toronto PhD",
+      "TESS TNO-2"
+     ]
+    },
+    {
+     "title": "California bills would cap the compute labs spend on self-improving AI",
+     "date": "7 Dec",
+     "what": "Sen. Josh Becker and AG Bonta introduced the Keeping Human Control of AI Act. It would cap the share of compute that the five fastest-moving labs spend on recursive self-improvement, add a waiting period before new models are used to train others, and require monthly verified reports. A separate bill from Bauer-Kahan would place state auditors inside labs and give officials emergency powers to halt models.",
+     "why": "These are the first proposals in the US to directly limit AI R&D speed.",
+     "note": "The cap figures are left blank in the bill. The report that Amodei welcomed the plan (9 Dec) comes from a secondary roundup only. OpenAI says it is reviewing the bill.",
+     "source_url": "https://sfstandard.com/2026/12/07/california-wants-put-speed-limit-ai-builds-smarter-versions-itself/",
+     "source_name": "SF Standard",
+     "published": "2026-12-10T96",
+     "keywords": [
+      "AG Bonta",
+      "Keeping Human Control of AI",
+      "AI R&D"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "NemesIIS .NET/IIS RCE mass-exploited within hours",
+     "date": "Patched 8 Dec · exploited 9 Dec",
+     "what": "CVE-2026-142748 (CVSS 9.8) lets attackers run code on IIS/ASP.NET servers without logging in. Searchlight Cyber and OpenAI found it with AI. Huntress counted 1,579 servers compromised at 1,437 organisations by 21:00 UTC on 9 Dec, with webshells, miners, Cobalt Strike and theft of machine keys.",
+     "why": "Patch, restart, rotate ASP.NET machine keys and hunt for compromise. Patching alone does not remove attackers already inside.",
+     "source_url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+     "source_name": "The Register",
+     "published": "2026-12-10T99",
+     "keywords": [
+      "CVE-2026-142748",
+      "CVSS 9.8",
+      "1,579 servers",
+      "1,437 organisations"
+     ]
+    },
+    {
+     "title": "F5 BIG-IP APM zero-day exploited; CISA deadline 12 Dec",
+     "date": "9 Dec",
+     "what": "CVE-2026-145717 (CVSS 9.8) is an unauthenticated RCE on BIG-IP with an APM VDI profile. F5 has released engineering hotfixes in advisory K000163963, and an iRule mitigation is available on request. Mandiant reported the flaw.",
+     "why": "Edge appliances are a top target. Federal agencies must collect forensic evidence before patching.",
+     "note": "F5 has not disclosed the attackers, when exploitation started or how many customers are affected.",
+     "source_url": "https://breachnews.com/cyber-attacks/f5-big-ip-apm-vdi-zero-day-exploited/",
+     "source_name": "BreachNews (F5 advisory)",
+     "published": "2026-12-10T98",
+     "keywords": [
+      "CVE-2026-145717",
+      "CVSS 9.8"
+     ]
+    },
+    {
+     "title": "HashiCorp CI breach: HCP Terraform suspended",
+     "date": "5–9 Dec",
+     "what": "Hijacked bot accounts pushed branches that steal secrets into 12 repos on 5 Dec. On 9 Dec HashiCorp reported unauthorised access inside HCP Terraform and suspended the service. It says it has found no compromised releases so far.",
+     "why": "This is a supply-chain risk for Terraform and Vault users. Pin providers with lock files and pause automatic upgrades.",
+     "note": "Aikido says signing credentials were taken. HashiCorp says the Signore1 key shows no sign of compromise. Its investigation is ongoing.",
+     "source_url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+     "source_name": "HashiCorp HCSEC-2026-64",
+     "published": "2026-12-10T97",
+     "keywords": [
+      "12 repos",
+      "HCP Terraform"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Saudi strikes on Houthi areas intensify",
+     "date": "9–10 Dec",
+     "what": "The Yemeni government military says it carried out 133 strikes on Sanaa in 24 hours, including a site at Beit Baws that it says makes missile fuel, and 675 operations nationwide. Strikes also hit Mocha, al-Jawf and Marib. A health centre in Taiz was destroyed.",
+     "why": "The coalition is escalating against Houthi missile production.",
+     "note": "The figure of 133 strikes matches the Houthi claim covered yesterday. The Beit Baws claims come from unnamed sources. It is unclear who hit the Taiz clinic.",
+     "source_url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
+     "source_name": "Al Jazeera",
+     "published": "2026-12-10T99",
+     "keywords": [
+      "133 strikes",
+      "24 hours"
+     ]
+    },
+    {
+     "title": "Two cruise missiles at Riyadh intercepted; Houthis claim Jeddah port and Jizan",
+     "date": "9–10 Dec",
+     "what": "The coalition (al-Maliki) says it destroyed two cruise missiles heading for the Riyadh region and two drones heading south. The Houthis separately claimed attacks on Jeddah port and a Jizan power station.",
+     "why": "Riyadh is now under nightly fire, one day after the Kingdom Centre was hit.",
+     "note": "The interceptions come from Gulf Insider citing Saudi Gazette. Saudi Arabia has not confirmed the Jeddah and Jizan claims.",
+     "source_url": "https://www.gulf-insider.com/saudi-air-defenses-intercept-houthi-cruise/",
+     "source_name": "Gulf Insider",
+     "published": "2026-12-10T98",
+     "keywords": [
+      "Kingdom Centre"
+     ]
+    },
+    {
+     "title": "IAEA's Grossi: an Iran deal without inspections is 'a piece of paper'",
+     "date": "9 Dec",
+     "what": "At the Aspen Security Forum, Grossi said inspectors have had no access since last June. He said the location of Iran's enriched material is unknown.",
+     "why": "Even if talks restart, verification is still the main obstacle.",
+     "source_url": "https://www.thenationalnews.com/news/us/2026/12/10/grossi-iran-nuclear/",
+     "source_name": "The National",
+     "published": "2026-12-10T97",
+     "keywords": [
+      "Aspen Security Forum"
+     ]
+    },
+    {
+     "title": "Ukraine: Trump ties aid to the shutdown fight; Zelensky pushes back",
+     "date": "7–9 Dec",
+     "what": "Trump threatened to halt Ukraine aid and move troops out of Europe and Asia if the government shuts down after Friday's 11 Dec deadline. In a Politico interview, Zelensky said the US administration doesn't want Ukraine to win. He also said partners have agreed to send more missiles.",
+     "why": "US support could stop within days, in the middle of a winter campaign of strikes on Ukraine's energy system.",
+     "source_url": "https://kyivindependent.com/trump-says-us-could-halt-ukraine-aid-withdraw-troops-overseas-if-government-shuts-down/",
+     "source_name": "Kyiv Independent",
+     "published": "2026-12-10T96",
+     "keywords": []
+    },
+    {
+     "title": "Iran's tanker attacks move east to Fujairah and Gulf of Oman transfers",
+     "date": "9 Dec",
+     "what": "Six vessels have been hit in the Gulf of Oman in two weeks, and JMIC raised its threat level there to 'substantial'. Ships at the Fujairah anchorage fell by more than 40, and Qatari LNG exports are at about two-thirds of pre-war levels. The IRGC claims two more tankers exploded during ship-to-ship transfers on 9 Dec.",
+     "why": "The routes that bypass Hormuz, including Saudi crude exports, are now within Iran's reach.",
+     "note": "The IRGC claim is unconfirmed by UKMTO or the US.",
+     "source_url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm",
+     "source_name": "Bloomberg via Insurance Journal",
+     "published": "2026-12-10T95",
+     "keywords": [
+      "Gulf of Oman",
+      "Qatari LNG"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "US shutdown (11 Dec)",
+   "text": "Whether Congress funds the government, and whether Ukraine support is actually suspended if it does not."
+  },
+  {
+   "title": "HashiCorp",
+   "text": "When HCP Terraform comes back, and whether HashiCorp confirms that signing keys were rotated or misused."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Google (Sundar Pichai)",
+   "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+  },
+  {
+   "name": "Claude blog",
+   "url": "https://claude.com/blog/async-tools"
+  },
+  {
+   "name": "Anthropic",
+   "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+  },
+  {
+   "name": "SF Standard",
+   "url": "https://sfstandard.com/2026/12/07/california-wants-put-speed-limit-ai-builds-smarter-versions-itself/"
+  },
+  {
+   "name": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"
+  },
+  {
+   "name": "BreachNews (F5 advisory)",
+   "url": "https://breachnews.com/cyber-attacks/f5-big-ip-apm-vdi-zero-day-exploited/"
+  },
+  {
+   "name": "HashiCorp HCSEC-2026-64",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+  },
+  {
+   "name": "Gulf Insider",
+   "url": "https://www.gulf-insider.com/saudi-air-defenses-intercept-houthi-cruise/"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
+  },
+  {
+   "name": "Bloomberg via Insurance Journal",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
+  },
+  {
+   "name": "The National",
+   "url": "https://www.thenationalnews.com/news/us/2026/12/10/grossi-iran-nuclear/"
+  },
+  {
+   "name": "Kyiv Independent",
+   "url": "https://kyivindependent.com/trump-says-us-could-halt-ukraine-aid-withdraw-troops-overseas-if-government-shuts-down/"
+  }
+ ],
+ "terms": {
+  "cruise missile": "A guided missile that flies low like a small jet plane, so radar sees it late.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy office that collects and shares reports of attacks on ships.",
+  "Taiz": "A large city in south-west Yemen, held by the recognised government and surrounded by the Houthis.",
+  "frontier models": "The most capable AI models available at a given time.",
+  "machine keys": "Secret keys that ASP.NET sites use to trust their own data. An attacker who has them can forge it and take over.",
+  "IIS": "Microsoft's web server software, built into Windows Server."
+ }
+}

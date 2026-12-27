@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-01",
+ "date_label": "Tuesday, 1 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "Anthropic has pushed pre-training of its next frontier model back to January for safety and security work, and says unreleased Claude models found a theoretical attack on lattice cryptography. In the Gulf, the coalition says it intercepted 2 cruise missiles aimed at Riyadh and 6 drones over the Eastern Province, while the Houthis set out ceasefire terms through Oman.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic: Claude found a theoretical weakness in lattice cryptography",
+     "date": "30 Nov",
+     "what": "Anthropic published four papers. It says unreleased Claude models found a new theoretical method against the maths behind some encryption. Anthropic says the result has no practical effect on today's systems. Scott Aaronson agrees there is no immediate danger.",
+     "why": "Post-quantum cryptography relies on lattice problems. Even a theoretical crack found by AI is an early warning about those standards.",
+     "note": "The ABC (AP/Reuters) article does not link the papers or Anthropic's X post. The specific schemes affected are not named.",
+     "source_url": "https://abc.net.au/news/2026-12-01/anthropic-found-way-to-crack-encryption-that-protects-internet/107446598",
+     "source_name": "ABC News",
+     "published": "2026-12-01T99",
+     "keywords": []
+    },
+    {
+     "title": "OpenAI proposes evolving limits on superintelligence",
+     "date": "30 Nov",
+     "what": "A few hours after Anthropic's essay, a post signed by Altman and Brockman called for limits on how far AI may exceed human intelligence. Labs would have to show safeguards before passing each capability threshold.",
+     "why": "Both leading labs are now publicly proposing ways to slow the frontier.",
+     "note": "Secondary source only. The OpenAI post was not opened. A claim that OpenAI paused a model in September after an agent leaked user images has no other source and is not confirmed.",
+     "source_url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4",
+     "source_name": "AI Daily Digest (dev.to)",
+     "published": "2026-12-01T98",
+     "keywords": []
+    },
+    {
+     "title": "Anthropic delays pre-training of its next frontier model to January",
+     "date": "30 Nov",
+     "what": "In an essay, Dario Amodei said pre-training slips by at least six weeks to January 2027 for safety and security work. He said no incident caused the delay. More than 100 staff have moved to safety work. The essay also proposes a 60–90 day waiting period before new frontier models are deployed, as a target for legislation.",
+     "why": "This is the first time a leading lab has openly slowed its own frontier schedule. It also puts concrete numbers into the regulation debate.",
+     "note": "Secondary sources only (dev.to digest, CODEW). The CNBC report and Amodei's essay could not be opened. The sources disagree on whether the 18,000+ fixed issues were 'security' or 'safety' issues, and on the share drop (about 7% vs 7–10%).",
+     "source_url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4",
+     "source_name": "AI Daily Digest (dev.to)",
+     "published": "2026-12-01T97",
+     "keywords": [
+      "Dario Amodei",
+      "January 2027"
+     ]
+    },
+    {
+     "title": "Nvidia adds GPU location checks for overseas neoclouds",
+     "date": "30 Nov · testimony 1 & 3 Dec",
+     "what": "Neoclouds outside the US must use Nvidia's Fleet Intelligence to verify where each GPU is. Nvidia also created a Chief Compliance Officer post. Huang gives closed-door testimony today, and a public Senate Banking hearing follows on 3 Dec.",
+     "why": "This is Nvidia's response to the reports of Blackwell chips being diverted to China.",
+     "note": "Secondary sources disagree on whether the House Intelligence Committee is still part of today's session. The Nvidia announcement itself was not opened.",
+     "source_url": "https://www.thecodew.com/2026/12/the-newsroom-december1.html",
+     "source_name": "CODEW Newsroom",
+     "published": "2026-12-01T96",
+     "keywords": [
+      "Nvidia's Fleet Intelligence",
+      "Chief Compliance Officer",
+      "Senate Banking"
+     ]
+    },
+    {
+     "title": "Cursor is renamed Grok Build",
+     "date": "30 Nov",
+     "what": "SpaceX merged Cursor (acquired in August) with its Grok coding tools under the name Grok Build. Third-party models, including Anthropic's, stay available, and there are /import-claude commands. From 7 December, @Cursor mentions become @Build.",
+     "why": "A major IDE now sits inside the xAI/SpaceX ecosystem, a direct rival to Claude Code.",
+     "source_url": "https://grok.com/news/cursor-is-now-grok-build",
+     "source_name": "Grok News",
+     "published": "2026-12-01T95",
+     "keywords": [
+      "Grok Build",
+      "Claude Code"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "WP Rocket RCE exploited at scale (CVE-2026-125812)",
+     "date": "Exploited from 25 Nov · reported 30 Nov",
+     "what": "An unauthenticated PHP code-execution flaw (CVSS 9.8) affects versions before 3.24.2, but only when 'LazyLoad CSS backgrounds' or 'Host Fonts Locally' is enabled. Automated attacks began on 26 Nov.",
+     "why": "The plugin is on about 5.5M sites. Updating does not remove files attackers have already planted, so check affected sites for webshells.",
+     "note": "The install count is 5.5M+ according to Patchstack and 5.6M according to BleepingComputer.",
+     "source_url": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/",
+     "source_name": "Patchstack",
+     "published": "2026-12-01T99",
+     "keywords": [
+      "CVSS 9.8",
+      "5.5M"
+     ]
+    },
+    {
+     "title": "Japan's JERA reports a hack; Korea Post breach hits 113,855 customers",
+     "date": "28–30 Nov",
+     "what": "JERA, Japan's largest power generator, says an outside party accessed 428 items, possibly including emails and partner data. Separately, Korea Post confirmed attackers using overseas IP addresses abused its delivery-change service.",
+     "why": "Critical infrastructure and postal services in Asia are being hit at the same time.",
+     "note": "Seen only through Threatbeat summaries of The Record and UPI. The intrusion dates are not given and the primary notices were not opened.",
+     "source_url": "https://threatbeat.com/cyber-briefing/cyber-briefing-november-30-2026/",
+     "source_name": "Threatbeat",
+     "published": "2026-12-01T98",
+     "keywords": [
+      "Korea Post"
+     ]
+    },
+    {
+     "title": "easyDNS breach exposes customer data and AWS keys",
+     "date": "~29–30 Nov",
+     "what": "A breach reportedly exposed customer personal data and AWS keys.",
+     "why": "DNS providers are high-value targets. Leaked cloud keys allow follow-on attacks.",
+     "note": "Headline only (Health-ISAC list). Details, dates and the easyDNS statement were not checked.",
+     "source_url": "https://health-isac.org/health-isac-daily-cyber-headlines-november-30-2026/",
+     "source_name": "Health-ISAC",
+     "published": "2026-12-01T97",
+     "keywords": []
+    },
+    {
+     "title": "Czech Citizen Portal taken offline after defacement",
+     "date": "29 Nov",
+     "what": "Czech authorities shut down the Citizen Portal, eDoklady and the Public Administration Portal after a 'Gothic Panda Enterprises' defacement. The same signature appeared on an Andorran police site a day earlier. The agency says no data leaked.",
+     "why": "It shows how easily national e-government services can be knocked offline.",
+     "note": "Summary-level sourcing only (TechTimes via Threatbeat). Any link to the Chinese 'Gothic Panda' group is weak.",
+     "source_url": "https://threatbeat.com/cyber-briefing/cyber-briefing-november-30-2026/",
+     "source_name": "Threatbeat",
+     "published": "2026-12-01T96",
+     "keywords": [
+      "Citizen Portal",
+      "Public Administration Portal"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Cruise missiles at Riyadh and drones over Eastern Province intercepted",
+     "date": "29 Nov – 1 Dec",
+     "what": "The coalition says it destroyed 2 cruise missiles heading for Riyadh and 6 drones over the Eastern Province. On 29 Nov it also intercepted 3 cruise missiles and 1 drone aimed at the Western Region.",
+     "why": "Attacks are now reaching both the capital and the oil heartland around Ras Tanura and Abqaiq.",
+     "note": "All figures are coalition claims. Its 29 Nov strike tally is 24 targets in KUNA and 41 in Gulf News, and the two are not reconciled.",
+     "source_url": "https://www.jpost.com/middle-east/article-916681",
+     "source_name": "Jerusalem Post (Reuters)",
+     "published": "2026-12-01T99",
+     "keywords": [
+      "2 cruise missiles",
+      "6 drones",
+      "3 cruise missiles"
+     ]
+    },
+    {
+     "title": "Iran threatens US-linked AI data centres; Trump tells Israel to hold off",
+     "date": "29–30 Nov",
+     "what": "Mohsen Rezaei, a top Iranian security official, said Iran would target US-linked AI data centres in the region if the war resumes. The navy says a plan to break the blockade will come 'soon'. Trump told Axios Israel should not strike Iran until it has a stable government. Iran called the Kuwait drone attack a 'false flag'.",
+     "why": "The Gulf's AI data-centre build-out, including Saudi projects, is now a named target.",
+     "note": "These are statements from Iranian officials only. The Trump remark is from his Axios interview, which was not read directly.",
+     "source_url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596",
+     "source_name": "Gulf News",
+     "published": "2026-12-01T98",
+     "keywords": [
+      "US-linked AI",
+      "Axios Israel",
+      "Gulf's AI"
+     ]
+    },
+    {
+     "title": "Houthis set out ceasefire terms through Oman",
+     "date": "30 Nov",
+     "what": "Mahdi al-Mashat proposed a full ceasefire on land, sea and air, reopened airports and ports, oil exports to pay salaries, and prisoner swaps. He says Riyadh has not responded.",
+     "why": "This is the first public peace offer since the escalation. A Saudi answer would be a key signal.",
+     "note": "Houthi statement only; no Saudi response reported.",
+     "source_url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596",
+     "source_name": "Gulf News",
+     "published": "2026-12-01T97",
+     "keywords": []
+    },
+    {
+     "title": "Russia hits energy sites in six Ukrainian regions; Estonia shuts Russia border crossings",
+     "date": "29–30 Nov",
+     "what": "Overnight strikes hit energy sites in Dnipropetrovsk, Zhytomyr, Kirovohrad, Mykolaiv, Rivne and Sumy. Ukraine says energy sites were hit 79 times in the past week. EU and US envoys held security-guarantee talks in Kyiv. From 1 Dec, Estonia has closed its road and foot crossings with Russia.",
+     "why": "Russia is attacking Ukraine's grid as winter starts, and tension along NATO's eastern border is rising.",
+     "note": "Casualty and target figures come from Ukrainian officials. AP says they could not be independently verified.",
+     "source_url": "https://spectrumlocalnews.com/nys/central-ny/international/2026/11/30/russia-hits-ukraine-energy-sites",
+     "source_name": "Spectrum News (AP)",
+     "published": "2026-12-01T96",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Huang on Capitol Hill",
+   "text": "Nvidia CEO Jensen Huang testifies in closed session today and at a public Senate hearing on 3 Dec. New export-control limits could follow."
+  },
+  {
+   "title": "Riyadh's reply",
+   "text": "Watch whether Saudi Arabia engages with the Oman-relayed Houthi ceasefire terms, or whether the coalition escalates at Red Sea ports."
+  }
+ ],
+ "sources": [
+  {
+   "name": "AI Daily Digest, 1 Dec (dev.to)",
+   "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4"
+  },
+  {
+   "name": "ABC News — Anthropic encryption result",
+   "url": "https://abc.net.au/news/2026-12-01/anthropic-found-way-to-crack-encryption-that-protects-internet/107446598"
+  },
+  {
+   "name": "Grok News — Cursor is now Grok Build",
+   "url": "https://grok.com/news/cursor-is-now-grok-build"
+  },
+  {
+   "name": "CODEW Newsroom, 1 Dec",
+   "url": "https://www.thecodew.com/2026/12/the-newsroom-december1.html"
+  },
+  {
+   "name": "Patchstack — WP Rocket CVE-2026-125812",
+   "url": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/"
+  },
+  {
+   "name": "BleepingComputer — WP Rocket exploited",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites"
+  },
+  {
+   "name": "Threatbeat Cyber Briefing, 30 Nov",
+   "url": "https://threatbeat.com/cyber-briefing/cyber-briefing-november-30-2026/"
+  },
+  {
+   "name": "Health-ISAC Daily Headlines, 30 Nov",
+   "url": "https://health-isac.org/health-isac-daily-cyber-headlines-november-30-2026/"
+  },
+  {
+   "name": "Jerusalem Post (Reuters) — coalition intercepts",
+   "url": "https://www.jpost.com/middle-east/article-916681"
+  },
+  {
+   "name": "Kuwait Times (KUNA) — coalition strikes",
+   "url": "https://kuwaittimes.com/article/54632/world/coalition-strikes-24-houthi-targets-including-ras-isa-port/"
+  },
+  {
+   "name": "Gulf News live blog, 30 Nov",
+   "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+  },
+  {
+   "name": "Spectrum News (AP) — Ukraine energy strikes",
+   "url": "https://spectrumlocalnews.com/nys/central-ny/international/2026/11/30/russia-hits-ukraine-energy-sites"
+  },
+  {
+   "name": "ISW — Russian Offensive Campaign Assessment, 30 Nov",
+   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-30-2026-6b0e22d9cad15"
+  }
+ ],
+ "terms": {
+  "post-quantum cryptography": "New encryption designed to stay safe even against future quantum computers.",
+  "cruise missile": "A guided missile that flies low like a small jet plane, so radar sees it late.",
+  "NATO": "A defence alliance of 32 countries, mostly in Europe and North America. An attack on one is treated as an attack on all.",
+  "frontier models": "The most capable AI models available at a given time."
+ }
+}

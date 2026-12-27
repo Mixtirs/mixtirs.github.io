@@ -1,0 +1,305 @@
+{
+ "date": "2026-11-30",
+ "date_label": "Monday, 30 November 2026",
+ "window": "Last 24–48 hours (28–30 Nov)",
+ "summary": "Pakistan says it will send troops into Saudi Arabia as the Houthis threaten Jeddah and Red Sea ports, and the coalition tells civilians to leave Ras Isa port. In Hormuz, CENTCOM says it destroyed an Iranian sea drone that was trying to lay mines.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Claude Sonnet 4.5 retires today; Opus 4.8 fast mode removed",
+     "date": "30 Nov (scheduled)",
+     "what": "claude-sonnet-4-5-20250929 is retired on the Claude API today. Anthropic's recommended replacement is claude-sonnet-5-5. Fast mode for claude-opus-4-8 is also removed, and requests with speed \"fast\" will return errors.",
+     "why": "Any integration still pinned to these model IDs will start failing today.",
+     "note": "This was a scheduled change. The fast-mode removal comes from Releasebot's mirror of Anthropic's 30 Oct release notes, not from the official notes themselves.",
+     "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+     "source_name": "Claude Platform Docs — deprecations",
+     "published": "2026-11-30T99",
+     "keywords": [
+      "Claude API",
+      "\"fast\""
+     ]
+    },
+    {
+     "title": "Z.ai's GLM-5.5 is delayed by US chip curbs",
+     "date": "Reported ~29 Nov",
+     "what": "According to Reuters, Z.ai planned to release GLM-5.5 (about 3T parameters) in November and has not. A US rule in effect since 19 Nov requires licences for heavy use of overseas US-chip compute. The release could slip to Q1 2027, and Moonshot's Kimi K4 to around mid-2027.",
+     "why": "The new compute rule is already slowing Chinese frontier open-weight releases.",
+     "note": "The article's own publication date is not shown; it was surfaced in a brief dated 29 Nov. Z.ai and Moonshot did not comment.",
+     "source_url": "https://finance.yahoo.com/news/exclusive-us-chip-curbs-distillation-071923947.html",
+     "source_name": "Reuters via Yahoo Finance",
+     "published": "2026-11-30T98",
+     "keywords": [
+      "Q1 2027",
+      "Moonshot's Kimi K4"
+     ]
+    },
+    {
+     "title": "Google will route AI agents through Workspace MCP servers",
+     "date": "Reported 27–29 Nov",
+     "what": "AI agents that access Gmail, Drive, Docs, Calendar or Sheets must use Google-hosted MCP servers or the Workspace CLI instead of the REST APIs. Enforcement starts 1 Feb 2027.",
+     "why": "This changes how every third-party agent integrates with Workspace.",
+     "note": "Google's own announcement was not read. Reports date this 27 Nov or 29 Nov, and say Google edited the text on 26 Nov. The quota-based enforcement detail comes secondhand from The Information.",
+     "source_url": "https://aiagentstore.ai/ai-agent-news/this-week",
+     "source_name": "AI Agent Store (weekly roundup)",
+     "published": "2026-11-30T97",
+     "keywords": [
+      "Google-hosted MCP",
+      "Workspace CLI",
+      "REST APIs"
+     ]
+    },
+    {
+     "title": "Musk says Google wants more SpaceX compute",
+     "date": "28 Nov",
+     "what": "In an X post, Musk said Google wants to rent more computing capacity from SpaceX. No deal has been announced. Under the existing deal, Google pays about $920M a month for capacity that includes about 110,000 Nvidia GPUs.",
+     "why": "AI compute demand is spilling over to non-traditional cloud providers.",
+     "note": "Only Musk has made this claim. Google and SpaceX have not confirmed it.",
+     "source_url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
+     "source_name": "CNBC",
+     "published": "2026-11-30T96",
+     "keywords": [
+      "$920M a month",
+      "Nvidia GPUs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "New Balance Japan breach exposes 3.74M customer records",
+     "date": "Disclosed 29 Nov",
+     "what": "The online store was breached through a third party. The company has given few details.",
+     "why": "This is another large retail breach that came through a supplier.",
+     "note": "The primary source (BleepingComputer) was not opened, and the incident date is not stated. One reporter's URL points to the KARTE platform, but this is unconfirmed.",
+     "source_url": "https://databreaches.net/2026/11/29/new-balance-japan-data-breach-exposes-3-74-million-customer-records-after-karte-cyberattack/",
+     "source_name": "DataBreaches.net",
+     "published": "2026-11-30T99",
+     "keywords": []
+    },
+    {
+     "title": "Fake coding-agent skills deliver the MopsStealer password stealer",
+     "date": "29 Nov (campaign since July)",
+     "what": "Look-alike forks of popular agent skills, including Claude Code ones, install MopsStealer on Windows through a signed updater, and add Microsoft Defender exclusions to avoid detection. AIR counts more than 480 marketplaces and repos affected, with 413 copies still live.",
+     "why": "Skill marketplaces are now a supply-chain attack route, and public scanners marked these copies as safe.",
+     "note": "AIR's counts have not been independently confirmed, and AIR's original report was not linked.",
+     "source_url": "https://theindependentai.com/news/2026-11-29/fake-agent-skills-windows-trojan",
+     "source_name": "The Independent AI",
+     "published": "2026-11-30T98",
+     "keywords": [
+      "Claude Code",
+      "Microsoft Defender"
+     ]
+    },
+    {
+     "title": "GeoServer flaws added to CISA KEV; federal deadline is today",
+     "date": "KEV 27 Nov · due 30 Nov",
+     "what": "CISA added CVE-2026-120705 (CVSS 8.6, XML injection in WFS GetFeatureById, unauthenticated file read and server-side requests) and CVE-2026-129243 (CVSS 8.8, authorization bypass). Both are being actively exploited.",
+     "why": "GeoServer is common in government and utility GIS systems. Patch to 2.27.7, 2.28.6 or 3.0.2.",
+     "note": "The chain to remote code execution through CVE-2026-129245 appears only in CSA's report. SecurityAffairs' opening paragraph lists the wrong vendors, though its headline and CVE list are correct.",
+     "source_url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+     "source_name": "Security Affairs",
+     "published": "2026-11-30T97",
+     "keywords": [
+      "CVE-2026-120705",
+      "CVSS 8.6",
+      "CVE-2026-129243",
+      "CVSS 8.8"
+     ]
+    },
+    {
+     "title": "Five malicious GGUF models removed from Hugging Face",
+     "date": "Removed by 28 Nov",
+     "what": "A scan of 3.27M Hugging Face model repos found five malicious models from the accounts Mir2k and timdedid. Some carried a Windows remote-access trojan, and others pushed agents to run a remote script. They had 2,428 downloads.",
+     "why": "Model files are now a malware delivery route for local LLM users.",
+     "note": "The disclosure date is not stated. One copy was reportedly still live in Ollama's library.",
+     "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "source_name": "Malspark",
+     "published": "2026-11-30T96",
+     "keywords": [
+      "3.27M",
+      "Hugging Face"
+     ]
+    },
+    {
+     "title": "PolinRider: North Korea-linked worm poisons GitHub repos",
+     "date": "Reported 25–28 Nov",
+     "what": "Apiiro counts at least 7,609 infected repos across 2,330 accounts. Commits are forged to keep the original author and date. Payloads hide in conftest.py, .vscode/tasks.json and build configs.",
+     "why": "Code from trusted developers' own repos can no longer be assumed safe.",
+     "note": "This comes from CSA's briefing only. The Hacker News original was not opened, and no exact event date is given.",
+     "source_url": "https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-11-29/",
+     "source_name": "CSA CISO Briefing",
+     "published": "2026-11-30T95",
+     "keywords": [
+      "2,330 accounts"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "US destroys an Iranian mine-laying sea drone in Hormuz",
+     "date": "29 Nov · announced 30 Nov",
+     "what": "CENTCOM says a US aircraft destroyed an IRGC unmanned surface vessel before it laid any mines, and that the main routes remain mine-free. Iranian state media says a US drone hit a fishing boat off Sirik, leaving one person missing. The rial hit a record low of 3M to the dollar.",
+     "why": "Mine-laying in Hormuz remains Iran's main escalation tool.",
+     "note": "The fishing-boat incident rests on Iran's account alone. Iran says Hormuz could reopen \"within two days\" if its demands are met.",
+     "source_url": "https://www.arabnews.com/middle-east/us-says-it-destroyed-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-3014544",
+     "source_name": "Arab News",
+     "published": "2026-11-30T99",
+     "keywords": [
+      "3M"
+     ]
+    },
+    {
+     "title": "Coalition orders evacuation of Ras Isa; Houthis threaten Jeddah",
+     "date": "29 Nov",
+     "what": "Coalition spokesman al-Maliki told civilians to leave Ras Isa, the Houthis' main fuel-import port, and strikes were reported there. The Houthis said Jeddah and all Saudi Red Sea ports will be targeted, and claimed a strike on Jeddah port.",
+     "why": "Saudi Arabia's Red Sea export route is now an explicit target.",
+     "note": "The Ras Isa strike comes from Critical Threats citing Reuters; no Saudi confirmation was found. The claimed Jeddah strike is unconfirmed.",
+     "source_url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+     "source_name": "CBS News live updates",
+     "published": "2026-11-30T98",
+     "keywords": [
+      "Ras Isa",
+      "Saudi Red Sea",
+      "Arabia's Red Sea"
+     ]
+    },
+    {
+     "title": "Ukraine: deaths in Odesa and Zaporizhzhia; Russia claims 1,017 drones downed",
+     "date": "28–29 Nov",
+     "what": "Overnight strikes killed people in Odesa and Zaporizhzhia, and a drone killed one person in Kremenchuk. Russia says it downed 1,017 Ukrainian drones, with hundreds aimed at the Moscow region, and claims to have captured Kolomiytsi in Dnipropetrovsk region. Zelensky says Ukraine is ready for a front-line ceasefire.",
+     "why": "The scale of drone warfare is still rising on both sides.",
+     "note": "Al Jazeera's headline says three were killed, but the article itemises only two deaths. The drone counts are Russian figures only.",
+     "source_url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village",
+     "source_name": "Al Jazeera",
+     "published": "2026-11-30T97",
+     "keywords": []
+    },
+    {
+     "title": "Pakistan to send troops into Saudi Arabia",
+     "date": "29 Nov",
+     "what": "Pakistan's military says the troops will operate inside Saudi territory under the 7 Aug Mecca Joint Defense Agreement. The announcement follows the 27 Nov Islamabad meeting of the pact's ministers.",
+     "why": "This is the first concrete military commitment from the pact against the Houthis.",
+     "note": "No troop numbers or timing were given. A Pakistani official told Reuters in October that 30,000–40,000 Pakistani personnel were already deployed in Saudi Arabia, so the scale of this new deployment is unclear.",
+     "source_url": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541",
+     "source_name": "ABC News / AP",
+     "published": "2026-11-30T96",
+     "keywords": []
+    },
+    {
+     "title": "Five Houthi ballistic missiles intercepted in 12 hours",
+     "date": "28–29 Nov",
+     "what": "According to al-Maliki, the missiles were aimed at the south, Al-Shuqaiq and other areas. Debris fell but there were no injuries. The Houthis claimed hits on Jizan power stations, a Jizan refinery, Asir radars and eastern gas plants.",
+     "why": "Attacks on Saudi energy and military sites continue daily.",
+     "note": "CBS reports five missiles, while Critical Threats reports three on 28 Nov (2 over the east, 1 over Riyadh). None of the Houthi impact claims has been confirmed.",
+     "source_url": "https://www.criticalthreats.org/analysis/iran-update-november-29-2026-6b0ca2631b7ab",
+     "source_name": "Critical Threats — Iran Update 29 Nov",
+     "published": "2026-11-30T95",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Character.AI auction (1 Dec)",
+   "text": "42 state attorneys general are trying to block the sale of more than 21M users' chats in the bankruptcy auction. Watch for the court's ruling."
+  },
+  {
+   "title": "Claude \"Opus 5.6\" rumours",
+   "text": "Users report stealth model routing and talk of a December launch. Anthropic has announced nothing, and some of the circulating screenshots were fabricated."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Claude Platform Docs — model deprecations",
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+  },
+  {
+   "name": "Releasebot — Claude Developer Platform",
+   "url": "https://releasebot.io/updates/anthropic/claude-developer-platform"
+  },
+  {
+   "name": "Reuters via Yahoo — chip curbs & distillation",
+   "url": "https://finance.yahoo.com/news/exclusive-us-chip-curbs-distillation-071923947.html"
+  },
+  {
+   "name": "AI Agent Store — week of 29 Nov",
+   "url": "https://aiagentstore.ai/ai-agent-news/this-week"
+  },
+  {
+   "name": "CNBC — Musk/Google SpaceX compute",
+   "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html"
+  },
+  {
+   "name": "Security Affairs — GeoServer KEV",
+   "url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+  },
+  {
+   "name": "CSA CISO Briefing 29 Nov",
+   "url": "https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-11-29/"
+  },
+  {
+   "name": "DataBreaches.net — New Balance Japan",
+   "url": "https://databreaches.net/2026/11/29/new-balance-japan-data-breach-exposes-3-74-million-customer-records-after-karte-cyberattack/"
+  },
+  {
+   "name": "The Independent AI — fake agent skills",
+   "url": "https://theindependentai.com/news/2026-11-29/fake-agent-skills-windows-trojan"
+  },
+  {
+   "name": "Malspark — malicious GGUF models",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+  },
+  {
+   "name": "ABC News / AP — Pakistan troops",
+   "url": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541"
+  },
+  {
+   "name": "CBS News — Iran war live updates",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+  },
+  {
+   "name": "Critical Threats — Iran Update 29 Nov",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-29-2026-6b0ca2631b7ab"
+  },
+  {
+   "name": "Arab News — Hormuz sea drone",
+   "url": "https://www.arabnews.com/middle-east/us-says-it-destroyed-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-3014544"
+  },
+  {
+   "name": "Al Jazeera — Ukraine strikes 29 Nov",
+   "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+  }
+ ],
+ "terms": {
+  "malware": "Harmful software, such as programs that steal passwords or lock files.",
+  "CISA": "The US government agency responsible for cybersecurity.",
+  "Ras Isa": "An oil port on Yemen's Red Sea coast, held by the Houthis.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "remote code execution": "An attacker can run their own commands on the target over the network: usually the worst kind of flaw.",
+  "JSON": "A simple text format that apps use to exchange data."
+ }
+}

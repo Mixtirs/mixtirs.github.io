@@ -1,0 +1,1012 @@
+{
+ "date": "2026-12-18",
+ "date_label": "Friday, 18 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "Iran hit at least eight tankers in 24 hours, the most in a single day since the war began, and oil jumped. Houthi drones were also shot down on the way to Riyadh. In tech, flaws in Windows servers, Barracuda, FortiWeb and Drupal are under attack, and Mistral released two new open-weight models.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Claude can now type for you in almost any app, and translate live conversations",
+     "date": "17 Dec",
+     "published": "2026-12-17T22:00",
+     "what": "Anthropic added Quick write to the Claude desktop app. You hold a shortcut, speak, and Claude writes cleaned-up text into almost any app or website. A live translation beta on mobile translates aloud between two people sharing one phone. Dictation now covers 60 languages and voice mode covers 50.",
+     "why": "Quick write works on the Free plan too. Live translation needs a paid plan. Audio is not stored, but the cleaned-up text is saved.",
+     "source_name": "MacRumors",
+     "source_url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/",
+     "keywords": [
+      "Quick write",
+      "live translation",
+      "60 languages",
+      "Free plan",
+      "Audio is not stored"
+     ]
+    },
+    {
+     "title": "Anthropic opens Claude Conjectures: hundreds of AI-found biology ideas and up to $100M to test them",
+     "date": "17 Dec",
+     "published": "2026-12-17T17:00",
+     "what": "Claude agents searched public genome and protein data for about two months and produced tens of thousands of leads. Human scientists picked several hundred for an open catalog. Accepted research projects get $120,000 in cash plus $100,000 in Claude credits.",
+     "why": "It shifts the bottleneck in biology from finding ideas to testing them. The paper also gives a first look at Anthropic's unreleased Model 7, which found strong leads much faster than Opus 5.5.",
+     "source_name": "Anthropic",
+     "source_url": "https://www.anthropic.com/conjectures",
+     "keywords": [
+      "several hundred",
+      "open catalog",
+      "$120,000 in cash",
+      "$100,000 in Claude credits",
+      "Model 7"
+     ],
+     "note": "Nothing in the catalog is peer reviewed. Anthropic says some ideas will prove false. Coverage differs on testing: Latent Space reports early lab evidence for four examples, while Anthropic's page says conjectures are not confirmed by experiment."
+    },
+    {
+     "title": "Newsweek files a class-action copyright suit against OpenAI",
+     "date": "17 Dec",
+     "published": "2026-12-17T16:10",
+     "what": "Newsweek says OpenAI scraped its website and trained ChatGPT's models on its journalism without permission. It describes the case as a first-in-the-nation copyright class action against the company.",
+     "why": "A class action could let many publishers join one case, instead of suing one by one.",
+     "source_name": "The Washington Post",
+     "source_url": "https://www.washingtonpost.com/business/2026/12/17/chatgpt-maker-openai-faces-new-class-action-lawsuit-filed-by-newsweek/",
+     "keywords": [
+      "Newsweek",
+      "scraped its website",
+      "copyright class action",
+      "many publishers"
+     ],
+     "note": "Only the summary of the article could be read. The court, the damages sought and OpenAI's reply are not confirmed here. The first-in-the-nation claim is Newsweek's own."
+    },
+    {
+     "title": "Mistral 5 Nano and Flash: new open-weight models built with Nvidia",
+     "date": "17 Dec",
+     "published": "2026-12-17T15:00",
+     "what": "Both are previews with downloadable weights, image input and a 1M-token context. Flash has 422B parameters (24B active) and costs $0.21/$0.60 per 1M tokens. Nano has 95B (about 7B active), costs $0.105/$0.30, and is said to run on a single GPU.",
+     "why": "Mistral says Flash roughly matches DeepSeek's latest Flash model (40.4 against 40.6 on the Artificial Analysis index). That makes it a strong non-Chinese open option.",
+     "source_name": "Mistral AI",
+     "source_url": "https://mistral.ai/news/mistral-5/",
+     "keywords": [
+      "422B parameters (24B active)",
+      "$0.21/$0.60 per 1M tokens",
+      "single GPU",
+      "1M-token context",
+      "40.4 against 40.6"
+     ],
+     "note": "The licence is a modified MIT, not a standard one. Reports say companies with over $1 billion in yearly revenue, and firms selling hosted access, need a separate agreement. Benchmarks are from Mistral's own model cards."
+    },
+    {
+     "title": "Amazon and Microsoft join the White House AI safety accord",
+     "date": "16 Dec · reported 17 Dec",
+     "published": "2026-12-17T01:04",
+     "what": "Trump said both companies may sign the voluntary pact. Six firms signed in September: Alphabet, Nvidia, Anthropic, Meta, OpenAI and SpaceX's AI unit. It asks for internal safety teams, independent audits and board oversight.",
+     "why": "The accord has no legal force. Trump calls it morally binding, so it rests on the companies policing themselves.",
+     "source_name": "CNBC",
+     "source_url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+     "keywords": [
+      "voluntary pact",
+      "independent audits",
+      "board oversight",
+      "no legal force"
+     ]
+    },
+    {
+     "title": "Musk denies a Reuters report that SpaceX is building an AI chip with Broadcom",
+     "date": "16 Dec",
+     "published": "2026-12-16T21:24",
+     "what": "Reuters, citing unnamed sources, said SpaceX is designing its own AI chip with Broadcom and could start production as early as mid-2028. Elon Musk replied on X that this is not true.",
+     "why": "If the report were right, SpaceX would rely less on Nvidia, as Google and Amazon already do with their own chips.",
+     "source_name": "Data Center Dynamics",
+     "source_url": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/",
+     "keywords": [
+      "SpaceX",
+      "Broadcom",
+      "mid-2028",
+      "not true"
+     ],
+     "note": "Disputed: the Reuters sources and Musk contradict each other. SpaceX and Broadcom did not comment to Reuters."
+    },
+    {
+     "title": "Four US states sue the big AI labs to pause high-risk models",
+     "date": "16 Dec",
+     "published": "2026-12-16T18:00",
+     "what": "Rhode Island, Kentucky, New Mexico and New Hampshire sued in Rhode Island federal court. The targets are OpenAI, Anthropic, Google, Meta, SpaceX, DeepSeek, Alibaba, Moonshot and Z.ai. The states want work on high-risk models stopped until independent monitors confirm they are reasonably safe.",
+     "why": "It is a bipartisan group and it is not asking for damages. If a judge agreed, training of new frontier models could be frozen.",
+     "source_name": "The Boston Globe",
+     "source_url": "https://bostonglobe.com/2026/12/16/metro/ai-companies-safety-lawsuit-openai-antropic-meta-google",
+     "keywords": [
+      "Rhode Island federal court",
+      "high-risk models",
+      "independent monitors",
+      "not asking for damages"
+     ],
+     "note": "No judge has ruled and no hearing date was announced. Anthropic disputes the claims. TheStreet says the suit would also cap capability work at 10% of computing power; other outlets describe the 10% as a minimum share for safety work."
+    },
+    {
+     "title": "Researcher uses GPT-6.3 Astra to design a new attack on elliptic-curve encryption",
+     "date": "Preprint 16 Dec · reported 17 Dec",
+     "published": "2026-12-16T12:00",
+     "what": "Kaiyi Zhang of Tsinghua University published a method that runs on ordinary computers, not quantum ones. He says the AI produced the first version in about ten hours. For a 256-bit key it would need about 2^151 steps, more than the 2^128 of the best known attack.",
+     "why": "Nothing is broken today: the new method is slower than existing ones at real key sizes. But it adds pressure to move to post-quantum cryptography. This type of encryption protects Bitcoin and web traffic.",
+     "source_name": "The Decoder",
+     "source_url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+     "keywords": [
+      "Kaiyi Zhang",
+      "about ten hours",
+      "2^151 steps",
+      "Nothing is broken today",
+      "post-quantum cryptography"
+     ],
+     "note": "The preprint is not peer reviewed or independently verified."
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "US stocks jump as Nvidia gains 12%",
+     "date": "17 Dec",
+     "published": "2026-12-17T21:30",
+     "what": "The Nasdaq rose 4.14%, the S&P 500 3.19% and the Dow 2.21%. Nvidia gained about 12%, its best day since 23 November. Traders pointed to Trump leaving the door open to selling lower-end AI chips to China, and to a Senate hearing that eased fears about Nvidia's legal risk.",
+     "why": "Chip stocks had been falling for about two months. The rebound depends partly on a China policy that is not yet decided.",
+     "source_name": "Virginia Business (Reuters)",
+     "source_url": "https://virginiabusiness.com/us-stocks-surge-as-nvidia-and-chip-stocks-lead-tech-rally/",
+     "keywords": [
+      "Nasdaq rose 4.14%",
+      "about 12%",
+      "lower-end AI chips to China",
+      "not yet decided"
+     ]
+    },
+    {
+     "title": "US Commerce Secretary questioned for three hours over Nvidia chips reaching China",
+     "date": "17 Dec",
+     "published": "2026-12-17T20:00",
+     "what": "Follow-up (first covered 28 Nov: Nvidia chips tied to Megaspeed). New: Howard Lutnick told the Senate Banking Committee he expects Alice Huang, the former Megaspeed executive, to be indicted \"very, very soon\". He said a chip-tracking rule is coming. Senators from both parties challenged his account.",
+     "why": "Location trackers in AI chips would change how they are sold worldwide, including in the Gulf. Democrat Elizabeth Warren takes over the committee on 3 January.",
+     "source_name": "Al Jazeera",
+     "source_url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal",
+     "keywords": [
+      "Howard Lutnick",
+      "Alice Huang",
+      "chip-tracking rule",
+      "Location trackers",
+      "3 January"
+     ],
+     "note": "PolitiFact rated one of his claims False: that Nvidia's own no-sell list is the same as the government's entity list."
+    },
+    {
+     "title": "Redis hacked: developer accounts hijacked, customer backups stolen",
+     "date": "Incident 13–14 Dec · disclosed 17 Dec",
+     "published": "2026-12-17T19:24",
+     "what": "Attackers used stolen GitHub tokens to plant malicious workflows in Redis code repositories. Some credentials leaked, and backups from 26 small customer databases were taken (8.4 MB). The private key used to sign Redis's Linux packages was also exposed and has been replaced.",
+     "why": "If you install Redis from its APT or RPM repositories, remove the old signing key and add the new one. Redis says to take care with anything installed or updated since 14 December.",
+     "source_name": "BleepingComputer",
+     "source_url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+     "keywords": [
+      "stolen GitHub tokens",
+      "26 small customer databases",
+      "private key",
+      "remove the old signing key",
+      "since 14 December"
+     ],
+     "note": "Redis has found no sign so far that its released software was altered. The attacker is not identified."
+    },
+    {
+     "title": "PHP fixes 15 flaws, five of them critical",
+     "date": "17 Dec",
+     "published": "2026-12-17T14:30",
+     "what": "The updates are PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1. The critical flaws include two memory bugs in the Apache module that can run attacker code, and a SQL injection bug in the MySQL driver. Most need non-default settings.",
+     "why": "PHP runs a large share of the world's websites. No attacks are reported yet, but experts expect attackers to study the patches quickly. PHP 8.2 loses security support on 31 December.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+     "keywords": [
+      "PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1",
+      "Apache module",
+      "SQL injection",
+      "No attacks are reported yet",
+      "31 December"
+     ]
+    },
+    {
+     "title": "WeChat flaw let spyware run from an unaccepted friend request",
+     "date": "Fixed Oct · reported 17 Dec",
+     "published": "2026-12-17T14:00",
+     "what": "Citizen Lab found a zero-click attack on WeChat for Android and linked it to Candiru, an Israeli spyware maker. The target only had to open the app. Logs showed attempts on numbers in Israel, Finland, China and Yemen. Tencent blocked it on servers on 8 October.",
+     "why": "WeChat users should run version 8.0.80 or later. It shows spyware makers now target chat apps directly.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+     "keywords": [
+      "zero-click attack",
+      "Candiru",
+      "Yemen",
+      "version 8.0.80 or later"
+     ],
+     "note": "No infections were confirmed. Tencent says the impact was limited."
+    },
+    {
+     "title": "US Justice Department breach: eight database backups reportedly stolen",
+     "date": "Update 17 Dec",
+     "published": "2026-12-17T12:34",
+     "what": "Follow-up (first covered 10 Dec: NemesIIS patched 8 Dec, exploited from 9 Dec, so n-day; DOJ breach covered 17 Dec). New: SecurityWeek reports the hackers copied backups of eight databases from the crisis-notification system. They also took 34 weekly cloud vulnerability reports and used AI to pick their next targets from them.",
+     "why": "The stolen reports are a map of weak spots in other systems, so more break-ins could follow.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+     "keywords": [
+      "backups of eight databases",
+      "34 weekly cloud vulnerability reports",
+      "used AI to pick their next targets"
+     ],
+     "note": "These details come from researchers who read the attackers' logs. The DOJ has confirmed an attack on a legacy system, but not these specifics."
+    },
+    {
+     "title": "IIS2Bleed: Microsoft confirms attacks on Windows web servers",
+     "date": "Exploitation confirmed 16 Dec",
+     "published": "2026-12-17T11:19",
+     "what": "Follow-up (first covered 15 Dec, in the Etherscan breach; patched 8 Dec, exploited after the patch, so n-day). New: Microsoft now has reliable evidence that CVE-2026-145705 is being exploited. Attackers can read server memory without logging in. CISA added it to its KEV list, with a 19 December deadline for US agencies.",
+     "why": "Leaked memory can contain machine keys, which can lead to full control of a server. Patch Windows and IIS now, then replace exposed keys.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+     "keywords": [
+      "CVE-2026-145705",
+      "read server memory without logging in",
+      "19 December deadline",
+      "machine keys"
+     ],
+     "note": "Sources differ on the first attacks: Lupovis saw a group testing an exploit one day after the patch, while ConnectWise saw probing from 11 December."
+    },
+    {
+     "title": "EU fines TikTok a record €1.91 billion over addictive design",
+     "date": "17 Dec",
+     "published": "2026-12-17T11:07",
+     "what": "The European Commission says TikTok failed to limit harm from infinite scroll, autoplay and highly personalised feeds, especially for minors. It must change these features and has until the end of May to submit a plan. TikTok says it will appeal.",
+     "why": "It is the largest fine so far under the Digital Services Act. Meta faces a similar EU case, so the ruling could reshape other apps.",
+     "source_name": "Euronews",
+     "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+     "keywords": [
+      "infinite scroll, autoplay",
+      "end of May",
+      "appeal",
+      "largest fine so far",
+      "Digital Services Act"
+     ]
+    },
+    {
+     "title": "Abbott starts notifying patients; breach may affect 14.5 million people",
+     "date": "Breach 19 Jun–8 Jul · notices from 11 Dec",
+     "published": "2026-12-17T10:56",
+     "what": "Hackers entered Abbott's cancer diagnostics business (Exact Sciences) through voice phishing. The ShinyHunters group later leaked the data. It includes names, US Social Security numbers, financial details and medical records.",
+     "why": "Medical and identity data together are very useful for fraud, and cannot be changed like a password.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+     "keywords": [
+      "voice phishing",
+      "ShinyHunters",
+      "medical records",
+      "US Social Security numbers"
+     ],
+     "note": "The 14.5 million total comes from breach-tracking sites and SecurityWeek could not verify it. Texas lists about 1.3 million residents. Have I Been Pwned counted nearly 11 million email addresses."
+    },
+    {
+     "title": "Hack-for-hire group phishes Saudi and UAE government and energy staff",
+     "date": "Activity Nov 2025–Sep 2026 · reported 17 Dec",
+     "published": "2026-12-17T08:38",
+     "what": "Proofpoint tracks the group as TA393. It targets government, investment and energy bodies in Saudi Arabia and the UAE, plus their consultants and law firms. It starts with friendly emails or WhatsApp chats, then sends fake Microsoft logins, Apple text-message lures or Signal QR codes.",
+     "why": "This is close to home for anyone in IT in the Eastern Province. The fake pages use EvilGinx, which steals the live session, so ordinary one-time codes may not stop it. Warn staff about unexpected conference invitations and QR codes.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+     "keywords": [
+      "TA393",
+      "Saudi Arabia and the UAE",
+      "fake Microsoft logins",
+      "Signal QR codes",
+      "EvilGinx"
+     ],
+     "note": "Proofpoint does not name the clients behind the group. No victim count is given."
+    },
+    {
+     "title": "Drupal patches a critical flaw already being attacked",
+     "date": "Patched 16 Dec",
+     "published": "2026-12-17T07:16",
+     "what": "CVE-2026-154269 lets anyone read restricted content through Drupal's JSON:API module, with no login. Fixed versions are 12.0.1, 11.5.1 and 11.4.15, plus a one-off 10.6.24. This is separate from the Drupal installer flaw covered on 26 November.",
+     "why": "Sites on Drupal 11.3 or older get no fix and need to upgrade.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+     "keywords": [
+      "CVE-2026-154269",
+      "no login",
+      "12.0.1, 11.5.1 and 11.4.15",
+      "get no fix"
+     ],
+     "note": "Not stated whether attacks began before the patch (zero-day) or after it (n-day)."
+    },
+    {
+     "title": "Critical Node.js 26 flaw lets bad JSON crash servers",
+     "date": "Disclosed ~17 Dec",
+     "published": "2026-12-17T07:00",
+     "what": "CVE-2026-143945 scores 9.8. A specially nested piece of JSON corrupts memory in Node.js 26 and crashes the app. One private exploit also ran code, under narrow conditions. The fix is version 26.15.1. Node.js 22 and 24 are not affected.",
+     "why": "Almost every web app reads JSON, so this is easy to reach. No attacks are known. It was found by a researcher working with Claude.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+     "keywords": [
+      "CVE-2026-143945",
+      "version 26.15.1",
+      "Node.js 22 and 24 are not affected",
+      "No attacks are known"
+     ],
+     "note": "The release date of the fix is unclear: the advisory says 12 December, but GitHub dates it to the disclosure day."
+    },
+    {
+     "title": "FortiWeb attacks: hidden admin accounts survive the patch",
+     "date": "Update 17 Dec",
+     "published": "2026-12-17T06:00",
+     "what": "Follow-up (first covered 17 Dec: CVE-2026-142383 patched 9 Dec, exploited from 15 Dec, so n-day). New: rogue admin accounts created by attackers stay in place after updating. US agencies must fix it by 19 December.",
+     "why": "Patching alone is not enough. Check FortiWeb for unknown admin accounts and replace passwords and TLS keys.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+     "keywords": [
+      "rogue admin accounts",
+      "stay in place after updating",
+      "by 19 December",
+      "Patching alone is not enough"
+     ]
+    },
+    {
+     "title": "Google to pay a record $1 billion over Gemini and children's privacy",
+     "date": "Reported 16–17 Dec",
+     "published": "2026-12-17T05:30",
+     "what": "The US FTC says Google switched on Gemini by default for children under 13 without clear notice or parental consent. Google must delete data collected that way and offer a version of Search without AI Mode for under-13s.",
+     "why": "The FTC calls it its largest ever children's privacy (COPPA) penalty. It sets a price for adding AI to children's accounts.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+     "keywords": [
+      "children under 13",
+      "parental consent",
+      "without AI Mode",
+      "COPPA"
+     ]
+    },
+    {
+     "title": "Dirty Wrap: Linux bug gives ordinary users full root control",
+     "date": "Kernel fixes 14 Dec · exploit reported 16 Dec",
+     "published": "2026-12-16T20:00",
+     "what": "CVE-2026-145930 is in the kernel's kTLS code and dates from 2018. It gives an ordinary local user full root control. A public exploit works on Ubuntu, Debian, Red Hat and Fedora defaults. Fixed kernels include 6.1.195, 6.6.165, 6.12.122 and 6.18.68.",
+     "why": "It is worth checking on any Ubuntu server, including a home server that runs Docker: the researcher also escaped a default Docker container on Ubuntu 22.04 and 24.04. An attacker needs to run code on the machine first.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+     "keywords": [
+      "CVE-2026-145930",
+      "public exploit",
+      "full root control",
+      "Ubuntu 22.04 and 24.04",
+      "run code on the machine first"
+     ],
+     "note": "No real-world attacks reported. When the article was published, Ubuntu had no page for this flaw and Red Hat listed no fixed packages."
+    },
+    {
+     "title": "Barracuda email gateways hacked through a new zero-day",
+     "date": "Disclosed 16 Dec",
+     "published": "2026-12-16T18:00",
+     "what": "CVE-2026-151754 lets attackers run commands on Barracuda Email Security Gateway appliances without an account. It was already being exploited when disclosed. In some cases they took root control, planted files and deleted logs. The patch installs automatically where automatic updates are on.",
+     "why": "Devices on firmware 9.1 or older must upgrade to 9.4.0.033. Patching does not remove anything attackers already left behind.",
+     "source_name": "Barracuda",
+     "source_url": "https://trust.barracuda.com/security/cve-2026-151754",
+     "keywords": [
+      "CVE-2026-151754",
+      "without an account",
+      "deleted logs",
+      "9.4.0.033",
+      "Patching does not remove"
+     ],
+     "note": "Barracuda says a limited number of devices were hit. It does not say when the attacks began or who is behind them. This is separate from the Barracuda company breach covered on 18 November."
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Saudi and UK defence ministers meet in London",
+     "date": "17 Dec",
+     "published": "2026-12-17T21:52",
+     "what": "Prince Khalid bin Salman met UK Defence Secretary Wes Streeting, Foreign Secretary Ed Miliband and National Security Adviser Jonathan Powell. They discussed defence cooperation and regional security.",
+     "why": "The visit comes as Saudi Arabia faces near-daily Houthi attacks.",
+     "source_name": "Arab News",
+     "source_url": "https://www.arabnews.com/saudi-arabia/saudi-and-uk-defense-ministers-discuss-regional-security-in-london-talks-3016855",
+     "keywords": [
+      "Prince Khalid bin Salman",
+      "Wes Streeting",
+      "Ed Miliband",
+      "defence cooperation"
+     ],
+     "note": "No new agreement was announced."
+    },
+    {
+     "title": "Israeli shell kills four UN peacekeepers in Syria",
+     "date": "Incident 16 Dec · UN vote 17 Dec",
+     "published": "2026-12-17T20:30",
+     "what": "An Israeli artillery shell hit a UN base in southern Syria, killing four Nepalese peacekeepers and wounding 15. Israel said it was an accident and opened an investigation. On Thursday the UN Security Council extended the mission's mandate, and several countries told Israel to leave the area.",
+     "why": "It is an early test for new Israeli Prime Minister Gadi Eisenkot, and adds pressure over Israeli troops inside Syria.",
+     "source_name": "Al Jazeera",
+     "source_url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed",
+     "keywords": [
+      "four Nepalese peacekeepers",
+      "wounding 15",
+      "an accident",
+      "extended the mission's mandate"
+     ]
+    },
+    {
+     "title": "Two Houthi drones shot down on the way to Riyadh",
+     "date": "17 Dec",
+     "published": "2026-12-17T18:53",
+     "what": "Follow-up (first covered 18 Nov: Houthi attacks on Riyadh). New: the coalition said on Thursday evening that air defences destroyed two drones heading for the Riyadh region. No damage or injuries were reported. Local media add that the two ballistic missiles fired at the east that morning set off Civil Defence phone alerts in the Eastern Province, followed by an all-clear.",
+     "why": "The Eastern Province and the capital were both targeted on the same day.",
+     "source_name": "Arab News",
+     "source_url": "https://www.arabnews.pk/saudi-arabia/houthi-drones-missiles-launched-toward-saudi-arabia-intercepted-coalition-says-3010316",
+     "keywords": [
+      "two drones",
+      "Riyadh region",
+      "Civil Defence phone alerts",
+      "Eastern Province"
+     ],
+     "note": "No coalition statement about 18 December was found when this briefing was written."
+    },
+    {
+     "title": "Ukraine hits Ryazan refinery; Russian attacks kill 12 in a day",
+     "date": "16–17 Dec",
+     "published": "2026-12-17T18:00",
+     "what": "Ukraine says it damaged two main processing units at one of Russia's largest refineries, in Ryazan. The local governor confirmed a massive drone attack, with five injured. Russian attacks killed 12 people and injured at least 73 across Ukraine over the past day. In Kharkiv, a man was pulled out alive after nearly 21 hours under rubble.",
+     "why": "The refinery also makes fuel used by the Russian military. Both sides keep hitting energy sites a week before the holiday truce.",
+     "source_name": "Kyiv Independent (Yahoo)",
+     "source_url": "https://www.yahoo.com/news/world/articles/ukraine-war-latest-ukraine-disrupts-200353914.html",
+     "keywords": [
+      "Ryazan",
+      "two main processing units",
+      "killed 12 people",
+      "nearly 21 hours under rubble"
+     ],
+     "note": "The refinery damage is Ukraine's claim. The governor mentioned only an industrial facility on fire."
+    },
+    {
+     "title": "Iran hits at least eight tankers in 24 hours, the most since the war began",
+     "date": "16–17 Dec",
+     "published": "2026-12-17T14:50",
+     "what": "Follow-up (first covered 18 Nov: tanker attacks in Hormuz). New: security sources told Reuters that at least eight tankers were hit across the region in one day, six of them carrying crude. The strikes ran from Basra to Fujairah and Hormuz. The Lilac, operated by a Saudi-linked company, sank off Djibouti with seven crew missing.",
+     "why": "Oil jumped, and tankers are now at risk far outside Hormuz. Every Gulf exporter's route is affected, including Saudi Arabia's.",
+     "source_name": "Reuters via Al-Monitor",
+     "source_url": "https://www.al-monitor.com/originals/2026/12/iran-hits-least-eight-oil-tankers-day-sources-say",
+     "keywords": [
+      "at least eight tankers",
+      "six of them carrying crude",
+      "The Lilac",
+      "seven crew missing"
+     ],
+     "note": "Maritime sources suspect the Houthis in the Lilac attack, and no one has claimed it. Missing crew is now seven, up from four reported yesterday. Brent prices for Thursday differ by source and time, from about $88.69 to $89.66."
+    },
+    {
+     "title": "Kremlin changes its mind on including the Black Sea in the holiday truce",
+     "date": "17 Dec",
+     "published": "2026-12-17T13:28",
+     "what": "Follow-up (first covered 13 Dec: holiday truces). New: spokesman Dmitry Peskov first said the Christmas and New Year truces would not cover the Black Sea. Hours later he said it would be included if Ukraine carries out no strikes there.",
+     "why": "The first truce is due on 24 December. Past truces were widely broken, so unclear terms raise the risk again.",
+     "source_name": "Kyiv Independent",
+     "source_url": "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/",
+     "keywords": [
+      "Dmitry Peskov",
+      "Black Sea",
+      "no strikes there",
+      "24 December"
+     ],
+     "note": "Truce dates differ. Trump said 24–26 December; Russia's statement lists 24–25 December, 31 December–1 January and 5–7 January."
+    },
+    {
+     "title": "EU releases another €3 billion for Ukraine",
+     "date": "17 Dec",
+     "published": "2026-12-17T12:34",
+     "what": "The European Commission approved the payment while President Zelensky was in Brussels. It comes from the Ukraine Facility, which pays Kyiv in return for reforms.",
+     "why": "It helps keep Ukraine's government running, and came a day after EU leaders backed the last steps to open membership talks.",
+     "source_name": "Kyiv Independent",
+     "source_url": "https://kyivindependent.com/eu-greenlights-3-billion-euros-for-ukraine-during-zelensky-visit-to-brussels/",
+     "keywords": [
+      "Ukraine Facility",
+      "in return for reforms",
+      "Zelensky was in Brussels"
+     ]
+    },
+    {
+     "title": "Heavy fighting around Taiz, Yemen; children among the casualties",
+     "date": "16–17 Dec",
+     "published": "2026-12-17T09:00",
+     "what": "Follow-up (first covered 12 Dec: fighting in Taiz). New: Yemen's government says it carried out 51 air strikes near Taiz and killed 163 Houthi fighters. Al Jazeera reports one child killed and 16 injured by Houthi artillery in the city. The Houthis report Saudi strikes on Hodeidah and Ras Isa ports.",
+     "why": "The UN envoy called for an immediate halt to the escalation. Taiz is now the main ground battle of the war next door.",
+     "source_name": "Tafs.uz",
+     "source_url": "https://tafs.uz/en/2026/12/17/yemens-army-reports-163-houthis-killed-in-a-day-un-calls-for-de-escalation",
+     "keywords": [
+      "51 air strikes",
+      "163 Houthi fighters",
+      "one child killed and 16 injured",
+      "immediate halt"
+     ],
+     "note": "The 163 figure is the government's own claim and came from a secondary source. The Houthis did not comment on it. The exact day of the artillery attack is not stated."
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [
+    {
+     "title": "Boeing's Starliner aims to fly again on 19 January",
+     "date": "17 Dec",
+     "published": "2026-12-17T23:00",
+     "what": "NASA set 19 January as the target date for Starliner's next launch. The spacecraft will fly to the International Space Station without a crew.",
+     "why": "Starliner has been trying to recover from earlier problems. A clean flight would give NASA a second American way to send crews, beside SpaceX.",
+     "source_name": "Space.com",
+     "source_url": "https://www.space.com/",
+     "keywords": [
+      "19 January",
+      "Starliner",
+      "without a crew",
+      "second American way"
+     ],
+     "note": "Read only as a summary on the Space.com front page. The date could still move."
+    },
+    {
+     "title": "Landslides in Peru's Andes kill at least 13",
+     "date": "Reported 17–18 Dec",
+     "published": "2026-12-17T22:30",
+     "what": "Heavy rain set off landslides in the Andes. Peru's civil defence agency reports at least 13 dead and 12 injured, seven of them seriously.",
+     "why": "The rains make further slides possible in steep mountain areas.",
+     "source_name": "The Standard (Hong Kong)",
+     "source_url": "https://www.thestandard.com.hk/news/article/351718/Morning-Recap-December-18-2026",
+     "keywords": [
+      "at least 13 dead",
+      "12 injured",
+      "Heavy rain"
+     ],
+     "note": "One source only. The exact day and the place are not stated there."
+    },
+    {
+     "title": "Stone tools in Oman show an early human migration that failed",
+     "date": "17 Dec (Science)",
+     "published": "2026-12-17T19:00",
+     "what": "Archaeologists dated Nubian Levallois stone tools in Dhofar, southern Oman, to between 109,000 and 95,000 years ago. The people came from Africa when Arabia was green and wet. They disappeared when the climate dried out.",
+     "why": "It suggests humans left Africa several times, and some groups died out. It also puts the Arabian Peninsula at the centre of the story.",
+     "source_name": "The National",
+     "source_url": "https://www.thenationalnews.com/news/gulf/2026/12/17/stone-tools-reveal-pioneer-humans-left-africa-for-oman-100000-years-ago/",
+     "keywords": [
+      "Dhofar, southern Oman",
+      "109,000 and 95,000 years ago",
+      "green and wet",
+      "several times"
+     ]
+    },
+    {
+     "title": "India coal mine blast: death toll rises to 33",
+     "date": "Blast 13 Dec · toll 17 Dec",
+     "published": "2026-12-17T18:17",
+     "what": "Rescuers found 15 more bodies in the Chinakuri mine in West Bengal. Nearly 30 miners are still missing underground, and toxic gas is slowing the search. Police arrested a third suspect.",
+     "why": "It could become India's deadliest coal mine disaster in decades. Survivors say warnings about gas were ignored.",
+     "source_name": "Al Jazeera",
+     "source_url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion",
+     "keywords": [
+      "Chinakuri mine",
+      "15 more bodies",
+      "Nearly 30 miners",
+      "toxic gas",
+      "warnings about gas were ignored"
+     ],
+     "note": "The number of missing varies between reports, because it is unclear how many people were underground."
+    },
+    {
+     "title": "Moderna and Merck's cancer vaccine passes an early test in bladder cancer",
+     "date": "17 Dec",
+     "published": "2026-12-17T12:18",
+     "what": "The personalised mRNA vaccine intismeran, given with the drug Keytruda, met its interim goal in a Phase 2 trial. About 210 patients at high risk of the cancer returning after surgery took part.",
+     "why": "It is the first encouraging Phase 2 sign for this vaccine beyond melanoma, a skin cancer. Each dose is built around the patient's own tumour.",
+     "source_name": "BioPharma Dive",
+     "source_url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+     "keywords": [
+      "mRNA vaccine",
+      "intismeran",
+      "interim goal",
+      "About 210 patients",
+      "beyond melanoma"
+     ],
+     "note": "The companies released no data. The final analysis is still to come."
+    },
+    {
+     "title": "UK plans to abolish the House of Lords",
+     "date": "Reported 16–17 Dec",
+     "published": "2026-12-16T22:00",
+     "what": "Prime Minister Andy Burnham plans to replace the unelected House of Lords with an elected Senate before 2030. The Conservatives called the plan constitutional vandalism.",
+     "why": "It would be a major change to how Britain makes laws.",
+     "source_name": "The Standard (Hong Kong)",
+     "source_url": "https://www.thestandard.com.hk/news/article/351718/Morning-Recap-December-18-2026",
+     "keywords": [
+      "Andy Burnham",
+      "elected Senate",
+      "before 2030"
+     ],
+     "note": "Read only in a news summary. The exact announcement day is not stated, and it still needs to become law."
+    }
+   ]
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [
+    {
+     "title": "Mice still carry part of the limb map that lets axolotls regrow legs",
+     "date": "17 Dec (Nature Communications)",
+     "published": "2026-12-17T15:00",
+     "what": "Whitehead Institute scientists compared gene activity in adult axolotl and mouse limbs. Many of the same genes mark the same positions in both animals. They also found a gene seen only in axolotls, and named it Proxima.",
+     "why": "Axolotls can regrow whole limbs and mammals cannot. The study hints that mammals did not lose every ingredient.",
+     "source_name": "Nature World News",
+     "source_url": "https://www.natureworldnews.com/articles/74607/20261217/mice-still-carry-some-limb-address-genes-that-help-axolotls-regrow-limbs.htm",
+     "keywords": [
+      "axolotl and mouse limbs",
+      "same genes mark the same positions",
+      "Proxima",
+      "regrow whole limbs"
+     ],
+     "note": "It does not show that mice can regrow limbs, and it is not a treatment."
+    },
+    {
+     "title": "Living fossil worms kept a 540-million-year-old genome layout",
+     "date": "16 Dec (Nature)",
+     "published": "2026-12-16T16:00",
+     "what": "Researchers read the genomes of two priapulid worms, small animals that live on the sea floor. Their genes are still arranged much like those of the ancestor of all moulting animals, about 540 million years ago.",
+     "why": "Moulting animals include insects, spiders and crabs. These worms give scientists a starting point to see how all of them changed.",
+     "source_name": "Phys.org",
+     "source_url": "https://phys.org/news/2026-12-evolutionary-machines-fossil-worms-genome.html",
+     "keywords": [
+      "two priapulid worms",
+      "540 million years ago",
+      "insects, spiders and crabs"
+     ],
+     "note": "The full article would not open. Details come from its summary."
+    },
+    {
+     "title": "Rainforest vultures eat almost anything, from tiny opossums to sperm whales",
+     "date": "December 2026 · reported 15 Dec",
+     "published": "2026-12-15T12:00",
+     "what": "Scientists swabbed 45 vultures in Costa Rica and Peru and found DNA from 86 animal species. The list includes monkeys, sloths, jaguars and whales that had probably washed up on beaches.",
+     "why": "One quick swab of a vulture could show which animals live in a forest. That is a cheap way to track wildlife.",
+     "source_name": "Mongabay",
+     "source_url": "https://news.mongabay.com/?p=339242",
+     "keywords": [
+      "45 vultures",
+      "86 animal species",
+      "One quick swab",
+      "track wildlife"
+     ],
+     "note": "The exact publication day in Biology Letters is not stated.",
+     "older": true
+    },
+    {
+     "title": "New short-armed dinosaur found in Mongolia",
+     "date": "14 Dec (PNAS)",
+     "published": "2026-12-14T20:00",
+     "what": "Vividavenatrix pandonyx is a new troodontid, a group of bird-like dinosaurs. It is known from a nearly complete skeleton without the skull, found in the Gobi region. It was large for its group and had unusually short arms.",
+     "why": "It adds to evidence that arms shrank as bodies grew in several groups of meat-eating dinosaurs, not only in T. rex.",
+     "source_name": "Species New to Science",
+     "source_url": "https://novataxa.blogspot.com/2026/12/vividavenatrix.html",
+     "keywords": [
+      "Vividavenatrix pandonyx",
+      "nearly complete skeleton",
+      "unusually short arms",
+      "arms shrank as bodies grew"
+     ],
+     "note": "The age is uncertain, and the summary gives no body length or weight.",
+     "older": true
+    }
+   ]
+  }
+ ],
+ "terms": {
+  "Quick write": "Claude's new dictation feature. You speak, and it types cleaned-up text into the app you are using.",
+  "Claude Conjectures": "Anthropic's open catalog of possible biology discoveries found by Claude. They still need testing in a lab.",
+  "Model 7": "The name used for Anthropic's next, unreleased AI model.",
+  "class action": "A lawsuit where one party sues on behalf of a large group with the same complaint.",
+  "Artificial Analysis index": "An independent score that combines several tests to compare how capable AI models are.",
+  "frontier models": "The most capable AI models available at a given time.",
+  "elliptic-curve encryption": "A common way to protect data and digital signatures, used by Bitcoin, websites and chat apps.",
+  "256-bit key": "A secret number with 256 binary digits. Guessing it directly is not possible with today's computers.",
+  "post-quantum cryptography": "New encryption designed to stay safe even against future quantum computers.",
+  "Preprint": "A research paper shared before other experts have checked it.",
+  "Megaspeed": "A Singapore company accused of helping Nvidia's restricted AI chips reach China.",
+  "entity list": "A US government blacklist. Selling US technology to a company on it needs a special licence.",
+  "GitHub tokens": "Digital passes that let programs access code on GitHub. Anyone who steals one can act as its owner.",
+  "workflows": "Automatic scripts that run when code changes, for example to test or publish it.",
+  "signing key": "A secret key that proves a software package really comes from its maker.",
+  "APT or RPM": "The two main systems for installing software on Linux. APT is used by Ubuntu and Debian, RPM by Red Hat and Fedora.",
+  "SQL injection": "An attack that slips database commands into a website's input to read or change its data.",
+  "zero-click attack": "A hack that works without the victim tapping a link or approving anything.",
+  "Candiru": "An Israeli company that sells spyware to governments. It has been on a US trade blacklist since 2021.",
+  "Citizen Lab": "A research group at the University of Toronto that investigates spyware and digital rights.",
+  "NemesIIS": "The nickname for CVE-2026-142748, a critical Microsoft IIS web-server flaw mass-exploited since 9 Dec.",
+  "IIS2Bleed": "The nickname for CVE-2026-145705, a Windows web-server flaw that leaks pieces of server memory.",
+  "n-day": "A flaw attacked after its fix is already out. Only systems that haven't installed the update are at risk.",
+  "zero-day": "A security flaw that attackers exploit before a fix exists, so even fully patched systems are exposed.",
+  "KEV": "CISA's list of flaws confirmed to be used in real attacks. US agencies must fix them by a set deadline.",
+  "CISA": "The US government agency responsible for cybersecurity.",
+  "machine keys": "Secret keys that ASP.NET sites use to trust their own data. An attacker who has them can forge it and take over.",
+  "IIS": "Microsoft's web server software, built into Windows Server.",
+  "Digital Services Act": "An EU law that makes large online platforms reduce harm to their users, or face big fines.",
+  "voice phishing": "Tricking people by phone call into giving away passwords or access.",
+  "ShinyHunters": "A criminal group known for stealing large databases and demanding money not to leak them.",
+  "Have I Been Pwned": "A free website that shows whether your email address appears in known data breaches.",
+  "TA393": "The name Proofpoint gives to a hack-for-hire spying group active in the Gulf.",
+  "EvilGinx": "A phishing tool that sits between you and the real login page and steals your logged-in session.",
+  "Drupal": "Free software used to build and run websites, popular with governments and universities.",
+  "JSON:API module": "The part of Drupal that lets other programs request a site's content.",
+  "Node.js": "Software that runs JavaScript on servers. Many web apps are built on it.",
+  "JSON": "A simple text format that apps use to exchange data.",
+  "FortiWeb": "Fortinet's web application firewall, a device that filters attacks before they reach a website.",
+  "TLS keys": "Secret keys that secure a website's encrypted (https) connections.",
+  "COPPA": "The US law that limits collecting data from children under 13 without a parent's consent.",
+  "FTC": "The US Federal Trade Commission, which protects consumers and competition.",
+  "kTLS": "A Linux feature that handles web encryption inside the kernel to make it faster.",
+  "root control": "Full power over a Linux system, with no limits.",
+  "Docker container": "An isolated box that runs one app. Escaping it means reaching the whole machine.",
+  "Email Security Gateway": "A device that scans a company's incoming email for spam and malware before delivery.",
+  "ballistic missiles": "Missiles that fly a high, arcing path, very fast on the way down. Hard to intercept, but launches are easy to detect.",
+  "Civil Defence": "The Saudi emergency service that warns the public of danger, including by phone alerts.",
+  "Ukraine Facility": "An EU fund that pays Ukraine in stages as it completes agreed reforms.",
+  "Brent": "The main world price for crude oil.",
+  "mRNA vaccine": "A vaccine that gives the body short instructions to make a target, so the immune system learns to attack it.",
+  "Keytruda": "A widely used cancer drug that helps the immune system attack tumours.",
+  "Phase 2 trial": "A mid-stage test in patients to see whether a treatment works, before larger final trials.",
+  "Nubian Levallois": "A way of shaping a stone so that one strike gives a sharp point of a planned shape. First known from the Nile Valley.",
+  "Starliner": "Boeing's spacecraft for carrying astronauts to the space station.",
+  "House of Lords": "The second chamber of the UK Parliament. Its members are not elected.",
+  "axolotl": "A Mexican salamander that can regrow lost legs and other body parts.",
+  "priapulid worms": "Simple sea-floor worms whose body shape has barely changed in over 500 million years.",
+  "moulting animals": "Animals that shed their outer skin or shell to grow, such as insects and crabs.",
+  "troodontid": "A family of small, bird-like, meat-eating dinosaurs with large eyes and brains."
+ },
+ "radar": [
+  {
+   "title": "Foxconn data:",
+   "text": "The WhiteArmor group threatened to publish 55 GB of stolen Foxconn data on 19 December unless it is paid $15 million. Foxconn confirmed the breach on 2 December."
+  },
+  {
+   "title": "Chips to China:",
+   "text": "Watch for a firm US decision on selling lower-end AI chips to China, and for the promised rule on tracking chip locations. Thursday's market rally depends partly on this."
+  }
+ ],
+ "sources": [
+  {
+   "name": "MacRumors — Claude can now type for you in almost any app, and translate",
+   "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/"
+  },
+  {
+   "name": "Anthropic — Anthropic opens Claude Conjectures: hundreds of AI-found bio",
+   "url": "https://www.anthropic.com/conjectures"
+  },
+  {
+   "name": "The Washington Post — Newsweek files a class-action copyright suit against OpenAI",
+   "url": "https://www.washingtonpost.com/business/2026/12/17/chatgpt-maker-openai-faces-new-class-action-lawsuit-filed-by-newsweek/"
+  },
+  {
+   "name": "Mistral AI — Mistral 5 Nano and Flash: new open-weight models built with",
+   "url": "https://mistral.ai/news/mistral-5/"
+  },
+  {
+   "name": "CNBC — Amazon and Microsoft join the White House AI safety accord",
+   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+  },
+  {
+   "name": "Data Center Dynamics — Musk denies a Reuters report that SpaceX is building an AI c",
+   "url": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/"
+  },
+  {
+   "name": "The Boston Globe — Four US states sue the big AI labs to pause high-risk models",
+   "url": "https://bostonglobe.com/2026/12/16/metro/ai-companies-safety-lawsuit-openai-antropic-meta-google"
+  },
+  {
+   "name": "The Decoder — Researcher uses GPT-6.3 Astra to design a new attack on elli",
+   "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/"
+  },
+  {
+   "name": "Virginia Business (Reuters) — US stocks jump as Nvidia gains 12%",
+   "url": "https://virginiabusiness.com/us-stocks-surge-as-nvidia-and-chip-stocks-lead-tech-rally/"
+  },
+  {
+   "name": "Al Jazeera — US Commerce Secretary questioned for three hours over Nvidia",
+   "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal"
+  },
+  {
+   "name": "BleepingComputer — Redis hacked: developer accounts hijacked, customer backups",
+   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+  },
+  {
+   "name": "SecurityWeek — PHP fixes 15 flaws, five of them critical",
+   "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/"
+  },
+  {
+   "name": "The Hacker News — WeChat flaw let spyware run from an unaccepted friend reques",
+   "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+  },
+  {
+   "name": "SecurityWeek — US Justice Department breach: eight database backups reporte",
+   "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+  },
+  {
+   "name": "SecurityWeek — IIS2Bleed: Microsoft confirms attacks on Windows web servers",
+   "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+  },
+  {
+   "name": "Euronews — EU fines TikTok a record €1.91 billion over addictive design",
+   "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+  },
+  {
+   "name": "SecurityWeek — Abbott starts notifying patients; breach may affect 14.5 mil",
+   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
+  },
+  {
+   "name": "The Hacker News — Hack-for-hire group phishes Saudi and UAE government and ene",
+   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+  },
+  {
+   "name": "The Hacker News — Drupal patches a critical flaw already being attacked",
+   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+  },
+  {
+   "name": "The Hacker News — Critical Node.js 26 flaw lets bad JSON crash servers",
+   "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+  },
+  {
+   "name": "The Hacker News — FortiWeb attacks: hidden admin accounts survive the patch",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+  },
+  {
+   "name": "The Hacker News — Google to pay a record $1 billion over Gemini and children's",
+   "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+  },
+  {
+   "name": "The Hacker News — Dirty Wrap: Linux bug gives ordinary users full root control",
+   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+  },
+  {
+   "name": "Barracuda — Barracuda email gateways hacked through a new zero-day",
+   "url": "https://trust.barracuda.com/security/cve-2026-151754"
+  },
+  {
+   "name": "Arab News — Saudi and UK defence ministers meet in London",
+   "url": "https://www.arabnews.com/saudi-arabia/saudi-and-uk-defense-ministers-discuss-regional-security-in-london-talks-3016855"
+  },
+  {
+   "name": "Al Jazeera — Israeli shell kills four UN peacekeepers in Syria",
+   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed"
+  },
+  {
+   "name": "Arab News — Two Houthi drones shot down on the way to Riyadh",
+   "url": "https://www.arabnews.pk/saudi-arabia/houthi-drones-missiles-launched-toward-saudi-arabia-intercepted-coalition-says-3010316"
+  },
+  {
+   "name": "Kyiv Independent (Yahoo) — Ukraine hits Ryazan refinery; Russian attacks kill 12 in a d",
+   "url": "https://www.yahoo.com/news/world/articles/ukraine-war-latest-ukraine-disrupts-200353914.html"
+  },
+  {
+   "name": "Reuters via Al-Monitor — Iran hits at least eight tankers in 24 hours, the most since",
+   "url": "https://www.al-monitor.com/originals/2026/12/iran-hits-least-eight-oil-tankers-day-sources-say"
+  },
+  {
+   "name": "Kyiv Independent — Kremlin changes its mind on including the Black Sea in the h",
+   "url": "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/"
+  },
+  {
+   "name": "Kyiv Independent — EU releases another €3 billion for Ukraine",
+   "url": "https://kyivindependent.com/eu-greenlights-3-billion-euros-for-ukraine-during-zelensky-visit-to-brussels/"
+  },
+  {
+   "name": "Tafs.uz — Heavy fighting around Taiz, Yemen; children among the casual",
+   "url": "https://tafs.uz/en/2026/12/17/yemens-army-reports-163-houthis-killed-in-a-day-un-calls-for-de-escalation"
+  },
+  {
+   "name": "Space.com — Boeing's Starliner aims to fly again on 19 January",
+   "url": "https://www.space.com/"
+  },
+  {
+   "name": "The Standard (Hong Kong) — Landslides in Peru's Andes kill at least 13",
+   "url": "https://www.thestandard.com.hk/news/article/351718/Morning-Recap-December-18-2026"
+  },
+  {
+   "name": "The National — Stone tools in Oman show an early human migration that faile",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/stone-tools-reveal-pioneer-humans-left-africa-for-oman-100000-years-ago/"
+  },
+  {
+   "name": "Al Jazeera — India coal mine blast: death toll rises to 33",
+   "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
+  },
+  {
+   "name": "BioPharma Dive — Moderna and Merck's cancer vaccine passes an early test in b",
+   "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/"
+  },
+  {
+   "name": "Nature World News — Mice still carry part of the limb map that lets axolotls reg",
+   "url": "https://www.natureworldnews.com/articles/74607/20261217/mice-still-carry-some-limb-address-genes-that-help-axolotls-regrow-limbs.htm"
+  },
+  {
+   "name": "Phys.org — Living fossil worms kept a 540-million-year-old genome layou",
+   "url": "https://phys.org/news/2026-12-evolutionary-machines-fossil-worms-genome.html"
+  },
+  {
+   "name": "Mongabay — Rainforest vultures eat almost anything, from tiny opossums",
+   "url": "https://news.mongabay.com/?p=339242"
+  },
+  {
+   "name": "Species New to Science — New short-armed dinosaur found in Mongolia",
+   "url": "https://novataxa.blogspot.com/2026/12/vividavenatrix.html"
+  },
+  {
+   "name": "Latent Space — Claude Conjectures and Model 7",
+   "url": "https://latent.space/p/ainews-claude-conjectures/"
+  },
+  {
+   "name": "TheStreet — States sue Anthropic",
+   "url": "https://www.thestreet.com/technology/anthropic-lawsuit-wants-freeze-on-ai-artificial-intelligence-bigger-risk-than-fine"
+  },
+  {
+   "name": "CellCog — Mistral 5 licence",
+   "url": "https://cellcog.ai/blog/mistral-5-flash-nano/"
+  },
+  {
+   "name": "MLQ — Elliptic-curve preprint",
+   "url": "https://mlq.ai/news/tsinghua-researcher-says-gpt-63-astra-found-a-new-elliptic-curve-attack/"
+  },
+  {
+   "name": "PolitiFact — Lutnick claim",
+   "url": "https://politifact.com/factchecks/2026/dec/17/howard-lutnick/nvidia-chips-export-controls-entity-no-sell-list/"
+  },
+  {
+   "name": "Benzinga — Nvidia and China chips",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64265499/stock-market-today-nvidia-trump-china-chips-sp500-best-day"
+  },
+  {
+   "name": "BleepingComputer — IIS2Bleed",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+  },
+  {
+   "name": "The Next Web — TikTok fine",
+   "url": "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design"
+  },
+  {
+   "name": "Cybersecurity News — Barracuda zero-day",
+   "url": "https://cybersecuritynews.com/barracuda-email-security-0-day/"
+  },
+  {
+   "name": "AP via News4Jax — Mideast round-up",
+   "url": "https://www.news4jax.com/news/world/2026/12/17/saudi-arabia-intercepts-2-ballistic-missiles-fired-by-houthi-rebels-and-other-mideast-news/"
+  },
+  {
+   "name": "Yemen Window — Eastern Province alert (Arabic)",
+   "url": "https://www.yemen-window.com/news/230040"
+  },
+  {
+   "name": "Archynewsy — Brent price",
+   "url": "https://www.archynewsy.com/middle-east-tanker-attacks-drive-brent-crude-to-89-66/"
+  },
+  {
+   "name": "Kyiv Independent — 12 killed, 73 injured",
+   "url": "https://kyivindependent.com/russian-attacks-kill-12-injure-73-across-ukraine-over-past-day-as-moscow-continues-targeting-energy-sector/"
+  },
+  {
+   "name": "Al Jazeera — Taiz live blog",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage"
+  },
+  {
+   "name": "US News (Reuters) — India mine",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-16/india-coal-mine-rescue-hampered-by-toxic-gas-18-dead-dozens-still-missing"
+  },
+  {
+   "name": "BleepingComputer — Foxconn breach",
+   "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+  }
+ ]
+}

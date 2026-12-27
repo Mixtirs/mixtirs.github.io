@@ -1,0 +1,601 @@
+{
+ "date": "2026-12-24",
+ "date_label": "Thursday, 24 December 2026",
+ "window": "Last 24–48 hours (22–24 Dec)",
+ "summary": "A Houthi ballistic missile fired at eastern Saudi Arabia was shot down early today, and the Houthis claim hits on Riyadh and Yanbu energy sites. Iran claims six more tankers hit mines near Hormuz. In Ukraine, a holiday truce began after a heavy Russian strike. In tech, Anthropic says AI now leads about half of its own research work, and China is weighing a rare-earth ban if Trump signs the US chip bill.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Epoch: laptop-sized open models reach frontier level about 11 months later",
+     "date": "23 Dec",
+     "published": "2026-12-23T03",
+     "what": "Epoch AI says open-weight models under 40B parameters match the top frontier score on its Epoch Capabilities Index about 11 months after it is set. On coding and STEM tests the gap is only 5 to 7 months. On factual recall it is about 28 months, because small models hold less knowledge.",
+     "why": "Strong AI you can run on your own laptop keeps arriving faster, which matters for privacy and cost.",
+     "note": "Read through the AI Weekly summary. The Epoch page itself was not opened. The summary also gives the gap as 6.3 months in Jan 2024 and 16.2 months in Dec 2026, which does not fit neatly with the 11-month headline.",
+     "source_name": "Epoch AI (via AI Weekly)",
+     "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "keywords": [
+      "under 40B parameters",
+      "about 11 months",
+      "5 to 7 months",
+      "about 28 months"
+     ]
+    },
+    {
+     "title": "China weighs a rare-earth export ban if Trump signs the US chip bill",
+     "date": "Reported 23 Dec",
+     "published": "2026-12-23T02",
+     "what": "Follow-up (first covered 21 Dec: Senate passed the S.6088 chip export bill; House passed it 331–0 the same day). New: Reuters reports, citing two sources, that China is weighing broad rare-earth export curbs, up to an outright ban, if the bill becomes law. Another option would cover foreign chipmaking tools that contain Chinese rare earths. Trump declined to say on 22 Dec whether he will sign. Chip-design software stocks fell on 22 Dec: Synopsys -10.68% and Cadence -13.86%.",
+     "why": "Rare earths are needed for chips, electric cars, phones and weapons. A ban would hit factories worldwide.",
+     "note": "These are options under discussion, not a decision. The current US–China rare-earth truce reportedly ends 10 Jan 2027.",
+     "source_name": "Startup Fortune (citing Reuters)",
+     "source_url": "https://startupfortune.com/china-weighs-a-broad-rare-earth-export-ban-if-trump-signs-the-chip-bill/",
+     "keywords": [
+      "rare-earth export curbs",
+      "outright ban",
+      "Synopsys -10.68%",
+      "Cadence -13.86%"
+     ]
+    },
+    {
+     "title": "Authors say Meta seeded 82 TiB of pirated books from AWS servers",
+     "date": "Court filings · reported 23 Dec",
+     "published": "2026-12-23T01",
+     "what": "In the authors' copyright case against Meta (plaintiffs include Richard Kadrey), new filings claim about 2,000 AWS servers ran torrent software for 21 months, from Oct 2022 to Jun 2024. They allegedly downloaded about 333 TiB from Anna's Archive and LibGen and shared about 82 TiB back to others. Meta's reply is due 12 Jan, with a hearing on 25 Feb.",
+     "why": "Uploading (seeding) pirated files is harder to defend as fair use than only downloading them for AI training.",
+     "note": "These are the plaintiffs' allegations, not findings. Filing date not stated. Based on a Tom's Hardware report summarised by AI Weekly.",
+     "source_name": "Tom's Hardware",
+     "source_url": "https://tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+     "keywords": [
+      "about 2,000 AWS servers",
+      "21 months",
+      "about 333 TiB",
+      "about 82 TiB"
+     ]
+    },
+    {
+     "title": "OpenAI puts GPT-6.3 Astra into ChatGPT for Financial Services",
+     "date": "22 Dec",
+     "published": "2026-12-22T18",
+     "what": "OpenAI updated its banking and investing product. It now runs on GPT-6.3 Astra and adds LSEG consensus estimates, Grata private-company data, company screeners, email integration and an AWS Bedrock option. OpenAI says the model scored 50.9% on 56 internal investment-banking tasks, against 46.8% for Claude Fable 5.2, at about 70% lower cost.",
+     "why": "OpenAI is pushing hard against Anthropic for paying business customers in finance.",
+     "note": "The benchmark is OpenAI's own and not independently checked. Could not open OpenAI's post directly; details come from AI Weekly and Emergent. Pricing not stated.",
+     "source_name": "OpenAI (via AI Weekly)",
+     "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
+     "keywords": [
+      "GPT-6.3 Astra",
+      "50.9%",
+      "46.8% for Claude Fable 5.2",
+      "about 70% lower cost"
+     ]
+    },
+    {
+     "title": "Anthropic's OSS Scanner: 85,077 bug reports sent, 21,337 fixed",
+     "date": "Data to 15 Dec · published 22 Dec",
+     "published": "2026-12-22T17",
+     "what": "Anthropic shared early results for OSS Scanner, its free Claude-based tool that finds security bugs in open-source projects. Since its 8 Oct launch, 594 projects joined and it sent 85,077 reports. Maintainers fixed 21,337 of them (25%). Of 12,253 high or critical reports, 4,378 were fixed (36%). Reports that came with a Claude-written fix were about 40% more likely to be fixed within two weeks.",
+     "why": "AI finds bugs much faster than volunteers can fix them. Three in four reports are still open.",
+     "note": "All figures are Anthropic's own. Anthropic says outside reviewers found 99 of 100 sampled high/critical findings met the bar for a real vulnerability. Anthropic's post was not opened; figures match across Wired-based coverage.",
+     "source_name": "Unite.AI",
+     "source_url": "https://www.unite.ai/anthropic-reports-oss-scanner-patch-gains-and-automation-limits/",
+     "keywords": [
+      "594 projects",
+      "85,077 reports",
+      "21,337 of them (25%)",
+      "4,378 were fixed (36%)",
+      "about 40% more likely"
+     ]
+    },
+    {
+     "title": "Anthropic: AI now leads about half of its own research work",
+     "date": "21 Dec (updated 22 Dec)",
+     "published": "2026-12-21T18",
+     "what": "An Anthropic research post says 51% of its internal AI research and development work reached \"Automation Level 4\" by late November, up from under 1% in February. Internal agents wrote 96.4% of merged code changes on 30 Nov. The median researcher's daily spend on AI agents rose from about $197 in January to about $23,000 in November.",
+     "why": "It is a rare inside look at how fast AI is speeding up the building of AI itself, which is the core worry behind Anthropic's recent safety moves.",
+     "note": "Anthropic calls the numbers preliminary. Spend is measured at API list prices; the authors give a 60x to 350x range depending on how unreleased models are priced. No work is at full autonomy (Level 5).",
+     "source_name": "Anthropic",
+     "source_url": "https://www.anthropic.com/research/ai-changing-ai-research",
+     "keywords": [
+      "51%",
+      "Automation Level 4",
+      "96.4% of merged code changes",
+      "about $23,000"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "ServiceNow AI Platform zero-day added to CISA's exploited list",
+     "date": "KEV 22 Dec · reported 23 Dec",
+     "published": "2026-12-23T04",
+     "what": "Follow-up (first covered 19 Dec: CVE-2026-138442 sandbox escape, exploitation statements conflicted). New: ServiceNow now confirms \"limited exploitation\" before its fix, so this was a zero-day. CISA added it to KEV on 22 Dec and gave federal agencies until Friday. SC Media rates it CVSS 9.3. An unauthenticated attacker can break out of the script sandbox and run code.",
+     "why": "ServiceNow runs IT, HR and help-desk work at many large firms. Self-hosted customers must update now.",
+     "note": "SC Media says an Apple flaw was added to KEV at the same time; its CVE was not shown on the page opened. ServiceNow has not said when exploitation began.",
+     "source_name": "BleepingComputer",
+     "source_url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+     "keywords": [
+      "CVE-2026-138442",
+      "limited exploitation",
+      "zero-day",
+      "CVSS 9.3",
+      "sandbox"
+     ]
+    },
+    {
+     "title": "ScyllaDB Cloud breach: attacker came back with credentials that were deleted but never revoked",
+     "date": "Intrusion 16–18 Dec · details reported 23 Dec",
+     "published": "2026-12-23T03",
+     "what": "ScyllaDB says an attacker used an SSRF flaw in an internal Jenkins status tool to steal the Jenkins admin token. That unlocked database passwords, AWS role keys and login-provider keys, and later the production control plane. Data in 11 customer clusters was accessed. The attacker returned because the cloud services still accepted keys that had only been deleted from Jenkins.",
+     "why": "Deleting a stolen key is not enough. It must be revoked at the service that issued it.",
+     "note": "Based on secondary coverage; ScyllaDB's own notice was not found. ScyllaDB says no data was changed or deleted and self-managed deployments look unaffected. Customers should check logs for 16–18 Dec.",
+     "source_name": "The Daily Tech Feed",
+     "source_url": "https://thedailytechfeed.com/scylla-cloud-breach-attacker-reused-deleted-credentials-via-unrevoked-aws-roles/",
+     "keywords": [
+      "SSRF flaw",
+      "Jenkins admin token",
+      "control plane",
+      "11 customer clusters",
+      "revoked"
+     ]
+    },
+    {
+     "title": "SAP in talks to buy AI planning startup Pigment for about $3B",
+     "date": "22 Dec",
+     "published": "2026-12-22T19",
+     "what": "SAP is in exclusive talks to buy Paris-based Pigment for about $3 billion, about 30% above its October valuation. The deal could close in the first half of 2027. It would be SAP's biggest purchase since Qualtrics in 2019.",
+     "why": "SAP runs core finance systems for many Saudi firms, including Aramco and SABIC. This adds AI planning to that stack.",
+     "note": "One named source on the price. CNBC's headline says SAP \"agrees to acquire\", while other reports say exclusive talks. Could not open CNBC.",
+     "source_name": "CNBC (via AI Weekly)",
+     "source_url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+     "keywords": [
+      "exclusive talks",
+      "about $3 billion",
+      "first half of 2027",
+      "Qualtrics"
+     ]
+    },
+    {
+     "title": "25,000 Kaiser nurses held a 48-hour strike over AI in patient care",
+     "date": "21–23 Dec",
+     "published": "2026-12-22T12",
+     "what": "About 25,000 nurses and nurse practitioners at 22 Kaiser Permanente sites in California struck from 7 a.m. Monday to 7 a.m. Wednesday. Their union wants contract rules on AI: being told when AI helps with care, protection from blame for AI errors, and the right to refuse tools they find unsafe. Kaiser called the strike unnecessary and kept hospitals open.",
+     "why": "It is one of the largest strikes so far about AI at work, and it is in health care.",
+     "source_name": "CBS San Francisco",
+     "source_url": "https://www.cbsnews.com/sanfrancisco/news/25000-kaiser-nurses-california-strike-ai/",
+     "keywords": [
+      "About 25,000 nurses",
+      "22 Kaiser Permanente sites",
+      "7 a.m. Monday",
+      "refuse tools"
+     ]
+    },
+    {
+     "title": "Trellix HX security appliances hit by a zero-day",
+     "date": "Exploitation verified 5 Dec · advisory 14–16 Dec · reported 23 Dec",
+     "published": "2026-12-16T12",
+     "older": true,
+     "what": "Trellix confirmed attackers used a zero-day to take control of internet-facing HX endpoint-security appliances. Three critical flaws are fixed: CVE-2026-13403 (remote command execution without login), CVE-2026-107105 (file upload) and CVE-2026-107101 (information leak). Fixes come as Security Content 999.108 or later, with extra hotfix steps for HX-DMZ boxes.",
+     "why": "A hacked security appliance can blind defenders and reach every endpoint it manages.",
+     "note": "Trellix does not say which CVE attackers used. CVSS scores not given on the page opened. If compromised, Trellix says to rotate keys and redeploy agents.",
+     "source_name": "GBHackers",
+     "source_url": "https://gbhackers.com/trellix-hx-zero-day-vulnerability/",
+     "keywords": [
+      "zero-day",
+      "CVE-2026-13403",
+      "CVE-2026-107105",
+      "CVE-2026-107101",
+      "999.108"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthi ballistic missile at eastern Saudi Arabia shot down; Houthis claim Riyadh and Yanbu energy hits",
+     "date": "23–24 Dec",
+     "published": "2026-12-24T05",
+     "what": "Early on 24 Dec the coalition said it destroyed a ballistic missile fired toward eastern Saudi Arabia. Falling debris hurt no one. On 23 Dec air defences downed a cruise missile and a drone heading to the western region, and drones heading to the Riyadh region. The Houthis claim strikes on a power station and a refinery in Riyadh and a distillation tower at the Yanbu refinery, which they say caught fire.",
+     "why": "The Eastern Province, including the Dammam area, was targeted again overnight.",
+     "note": "Counts differ: Saudi Gazette says one missile and four drones in total; Al Arabiya says a cruise missile and two drones on 23 Dec. Saudi authorities have not confirmed any damage, and the Houthis did not say when the attacks took place. Interception location not given.",
+     "source_name": "Saudi Gazette",
+     "source_url": "https://saudigazette.com.sa/article/667187/saudi-arabia/coalition-intercepts-houthi-ballistic-missile-four-drones-launched-toward-saudi-arabia",
+     "keywords": [
+      "ballistic missile",
+      "eastern Saudi Arabia",
+      "cruise missile",
+      "Yanbu refinery",
+      "Riyadh"
+     ]
+    },
+    {
+     "title": "Ukraine: holiday truce begins after a heavy Russian strike",
+     "date": "22–23 Dec",
+     "published": "2026-12-23T21",
+     "what": "Follow-up (first covered 13 Dec: holiday truces backed by Trump and Zelensky; 24–26 Dec truce announced 14 Dec). New: before the truce, Russia fired about 30 ballistic missiles, more than 140 drones, cruise missiles and glide bombs, Zelensky said. Energy, water and bridges in Kyiv were hit, and the Red Cross office in Kyiv caught fire. Canada summoned Russia's ambassador after a drone damaged a building used by its diplomats. The first 48-hour truce began at 21:01 GMT on 23 Dec and runs until late on 25 Dec.",
+     "why": "The truce is a test of whether US-brokered pauses can hold.",
+     "note": "Death tolls differ: Euronews reports at least 12 and, in another version, at least 19 across Ukraine. Kyiv figures range from 2 dead/18 injured (Bloomberg) to 4 dead/14 injured (Tafs).",
+     "source_name": "Euronews",
+     "source_url": "https://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building",
+     "keywords": [
+      "about 30 ballistic missiles",
+      "more than 140 drones",
+      "Red Cross office",
+      "21:01 GMT",
+      "48-hour truce"
+     ]
+    },
+    {
+     "title": "Yemen: Sanaa market hit, Houthis advance at Taiz",
+     "date": "22–23 Dec",
+     "published": "2026-12-23T18",
+     "what": "An airstrike set the Noor Al-Asimah clothing market in Sanaa on fire on 23 Dec. The Houthis claim 156 Saudi airstrikes and dozens of casualties. In Taiz, Houthi fighters reportedly seized the al-Arous area atop Jabal Sabr. Houthi attacks wounded 14 civilians there, including six children. About one million people are trapped in the city, the UN says.",
+     "why": "The war in Yemen is getting much deadlier: ACLED counts at least 13,000 dead in 2026, up from 3,000 last year.",
+     "note": "Casualties at the market were not given. The Yemeni government's claim of 649 Houthi fighters \"neutralised\" could not be verified. UNHCR counts over 400,000 people displaced since early August.",
+     "source_name": "Al Jazeera",
+     "source_url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+     "keywords": [
+      "Noor Al-Asimah",
+      "156 Saudi airstrikes",
+      "Jabal Sabr",
+      "about one million people",
+      "at least 13,000 dead"
+     ]
+    },
+    {
+     "title": "Iran claims six tankers hit mines near Hormuz; US disabled the cargo ship Ken G",
+     "date": "22–23 Dec",
+     "published": "2026-12-23T12",
+     "what": "Follow-up (first covered 23 Dec: CENTCOM disabled a blockade runner in the Gulf of Oman). New: Iran's army says six tankers hit sea mines and caught fire east of Hormuz since the night of 22 Dec, saying they switched off their tracking systems. The IRGC separately claims three tankers exploded and that it shot down a US MQM-170 drone. CENTCOM named the disabled ship as the Panama-flagged M/V Ken G. It says it has turned back 175 ships and disabled eight since July. Brent fell 2% to $92.06 on 23 Dec.",
+     "why": "Iran keeps claiming mine hits on ships that defy its rules, which keeps Gulf oil exports and prices on edge.",
+     "note": "CENTCOM and UKMTO did not comment on the mine claims. Iran gave no ship names, flags or casualties. An AFP review of about 200 attacks earlier found no confirmed mine strikes.",
+     "source_name": "Euronews",
+     "source_url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
+     "keywords": [
+      "six tankers",
+      "sea mines",
+      "MQM-170",
+      "Ken G",
+      "$92.06"
+     ]
+    },
+    {
+     "title": "Saudi Arabia sends SAR224 million in budget support to Yemen's government",
+     "date": "23 Dec",
+     "published": "2026-12-23T12",
+     "what": "Saudi Arabia, through its development program for Yemen, gave a new payment of more than SAR224 million (about $60 million) to Yemen's government budget, mainly for public-sector salaries.",
+     "why": "It helps keep the Saudi-backed government paying its staff while the war with the Houthis intensifies.",
+     "note": "Saudi Arabia has made similar payments of about this size several times this year.",
+     "source_name": "Saudi Press Agency",
+     "source_url": "https://www.spa.gov.sa/en",
+     "keywords": [
+      "SAR224 million",
+      "about $60 million",
+      "public-sector salaries"
+     ]
+    },
+    {
+     "title": "Lebanon protests grow; Israeli strikes kill 3 in Gaza",
+     "date": "22–23 Dec",
+     "published": "2026-12-23T11",
+     "what": "Hezbollah supporters blocked roads in and around Beirut with burning tyres, and a large Christmas tree in central Beirut was set on fire. Lebanon also opened its second international airport, at Qlayaat, with a first flight to Cairo. In Gaza, Israeli strikes on Maghazi, Nuseirat and Zawaida killed at least three people.",
+     "why": "Unrest in Lebanon is rising while Gaza's ceasefire stays fragile.",
+     "note": "Hezbollah denies setting the tree on fire. The UN chief says babies in Gaza are dying of cold in flooded tents.",
+     "source_name": "Washington Post (AP)",
+     "source_url": "https://www.washingtonpost.com/business/2026/12/23/mideast-lebanon-hezbollah-israel-23-december-2026/5129356c-feab-11f1-80de-af242cb53285_story.html",
+     "keywords": [
+      "blocked roads",
+      "Christmas tree",
+      "Qlayaat",
+      "at least three people"
+     ]
+    },
+    {
+     "title": "Iran vows revenge after Iraq drone strike and a deadly blast near Tehran",
+     "date": "20–22 Dec",
+     "published": "2026-12-22T22",
+     "what": "Follow-up (first covered 22 Dec: US drone strike on the Baghdad–Basra highway). New: a car blast in Safadasht, about 30 miles west of Tehran, killed chemistry researcher Reza Shahrabi Farahani and his driver. Three sources say he led Iran's chemical weapons project. The IRGC and officials threatened retaliation, and Iraqi lawmakers demanded an inquiry into the strike on Iraqi soil.",
+     "why": "Two targeted killings in two days raise the risk of Iranian strikes on US bases in Gulf states.",
+     "note": "The blast was on \"Sunday\", likely 20 Dec, but no exact date was given. Iran says the four killed in Iraq were pilgrims; US officials say three were IRGC officers.",
+     "source_name": "Fox News",
+     "source_url": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc",
+     "keywords": [
+      "Safadasht",
+      "Reza Shahrabi Farahani",
+      "chemical weapons project",
+      "Iraqi lawmakers"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [
+    {
+     "title": "Nepal flood toll rises to 4,568 as missing people are declared dead",
+     "date": "Flood 26 Aug · toll 24 Dec",
+     "published": "2026-12-24T04",
+     "what": "Nepal declared at least 541 more missing people dead, including 38 foreigners. That raises the toll from August's flood on the China border to 4,568. The flood started when a glacier collapsed on 26 Aug and sent mud and water onto villages.",
+     "why": "It is Nepal's worst disaster since the 2015 earthquake.",
+     "note": "Could not open Reuters directly; figures from two Reuters copies.",
+     "source_name": "New Straits Times (Reuters)",
+     "source_url": "https://www.nst.com.my/world/world/2026/12/1605311/nepal-flood-death-toll-reaches-4568-hundreds-missing-declared-dead",
+     "keywords": [
+      "at least 541",
+      "38 foreigners",
+      "4,568",
+      "glacier collapsed"
+     ]
+    },
+    {
+     "title": "Peru landslide that buried buses kills at least 34",
+     "date": "Landslide 21 Dec · toll 23 Dec",
+     "published": "2026-12-23T12",
+     "what": "A mudslide hit the Interoceanic Highway in San Gabán, Puno, around 11 p.m. on 21 Dec. It swept two long-distance buses and other vehicles toward a river. The toll rose from 23 to at least 34, and some vehicles are still buried. It is the second deadly landslide in Peru in two weeks.",
+     "why": "Peru is being battered by rain from the strongest El Niño on record.",
+     "note": "Injury counts differ widely (38 to more than 100). The Reuters page could not be opened; the 34 toll comes from its headline and snippet.",
+     "source_name": "U.S. News (Reuters)",
+     "source_url": "https://www.usnews.com/news/world/articles/2026-12-23/death-toll-from-landslide-in-southern-peru-climbs-to-34",
+     "keywords": [
+      "San Gabán",
+      "two long-distance buses",
+      "at least 34",
+      "El Niño"
+     ]
+    },
+    {
+     "title": "CDC: a more serious mpox strain is now spreading inside the US",
+     "date": "21 Dec",
+     "published": "2026-12-21T18",
+     "what": "The CDC issued a health alert saying clade Ib mpox is overtaking the older clade IIb strain in the US. More than 360 confirmed clade Ib cases have been reported in 31 states and Puerto Rico since Nov 2024, most since June. Most new cases in November had no travel history, which means local spread.",
+     "why": "Clade I has been linked to more severe illness, though no US deaths are reported. The two-dose Jynneos vaccine is advised for people at higher risk.",
+     "note": "CDC says it has not yet determined whether clade Ib causes more severe illness here.",
+     "source_name": "CDC Health Alert Network",
+     "source_url": "https://www.cdc.gov/han/php/notices/han00535.html",
+     "keywords": [
+      "clade Ib",
+      "More than 360",
+      "31 states",
+      "local spread"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [
+    {
+     "title": "Bird flu tracking: elephant seals unlikely to carry H5N1 between islands",
+     "date": "Reported 23 Dec",
+     "published": "2026-12-23T18",
+     "what": "Scientists reused two decades of tracking data from 791 southern elephant seals tagged on Marion, Kerguelen and Macquarie islands. They found only one possible meeting at sea between seals from different colonies. So the seals are fairly unlikely to spread H5N1 bird flu between colonies; migratory birds are the more likely carriers.",
+     "why": "Macquarie Island is a key breeding site that researchers want to protect from the virus.",
+     "note": "Study date not stated; published in Movement Ecology. It is unknown how long infected seals stay contagious.",
+     "source_name": "Yahoo News",
+     "source_url": "https://www.yahoo.com/news/science/articles/tagged-791-elephant-seals-learn-154500174.html",
+     "keywords": [
+      "791 southern elephant seals",
+      "only one possible meeting",
+      "H5N1",
+      "migratory birds"
+     ]
+    },
+    {
+     "title": "New cascade frog and bent-toed gecko described from Southeast Asia",
+     "date": "21–22 Dec",
+     "published": "2026-12-22T12",
+     "what": "Odorrana champa, a new cascade frog, was described from Khanh Hoa Province on the eastern edge of Vietnam's Langbian Plateau, at about 500–650 m. Separately, Cyrtodactylus exantrus, a cave-linked bent-toed gecko from around the Gulf of Thailand, was described in ZooKeys.",
+     "why": "Southeast Asia's forests and limestone caves still hide many unknown vertebrates.",
+     "note": "Seen through the Species New to Science blog; the gecko's exact locality was not shown.",
+     "source_name": "Species New to Science",
+     "source_url": "https://novataxa.blogspot.com/",
+     "keywords": [
+      "Odorrana champa",
+      "Langbian Plateau",
+      "Cyrtodactylus exantrus",
+      "ZooKeys"
+     ]
+    },
+    {
+     "title": "300,000-year-old DNA from Germany rewrites elephant, cattle and deer family trees",
+     "date": "21 Dec",
+     "published": "2026-12-21T16",
+     "what": "Researchers recovered mitochondrial DNA from animals at Schöningen, Germany, a famous 300,000-year-old hunting site. A straight-tusked elephant's line was much older in Europe than known. Three aurochs pushed the shared ancestor of wild and domestic cattle back to about 440,000 years ago. It is also the first ancient DNA from a European roe deer.",
+     "why": "It shows old bones can still give DNA from deep in the Ice Age, helping trace how today's animals came to be.",
+     "source_name": "Sci.News",
+     "source_url": "https://sci.news/genetics/schoningen-animal-mtdna-15286.html",
+     "keywords": [
+      "mitochondrial DNA",
+      "Schöningen",
+      "straight-tusked elephant",
+      "about 440,000 years ago",
+      "roe deer"
+     ]
+    },
+    {
+     "title": "Orphaned elephant calf returned to her family in Kenya",
+     "date": "Reported 23 Dec (rescue date not stated)",
+     "published": "2026-12-12T08",
+     "older": true,
+     "what": "In Samburu National Reserve, a 4-month-old calf whose mother Sylvia died wandered into a tourist camp. Colorado State University researchers and Save the Elephants brought her back to her herd. Her aunt Markle then began nursing her.",
+     "why": "It shows how strong elephant family bonds are, which matters for protecting their migration routes.",
+     "note": "The rescue date is not given. ScienceDaily dates the page 23 Dec, but its web address suggests the release came out around 12 Dec.",
+     "source_name": "ScienceDaily",
+     "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
+     "keywords": [
+      "Samburu National Reserve",
+      "4-month-old calf",
+      "Save the Elephants",
+      "Markle"
+     ]
+    }
+   ]
+  }
+ ],
+ "terms": {
+  "Epoch Capabilities Index": "A single score from the research group Epoch AI that combines many tests to compare how capable AI models are over time.",
+  "Automation Level 4": "Anthropic's scale for how much AI does the work: at Level 4, AI leads most tasks from start to finish and people mainly supervise and approve. Level 5 would be fully autonomous.",
+  "OSS Scanner": "Anthropic's free tool that uses Claude to find security bugs in open-source projects and send maintainers reports, often with a suggested fix.",
+  "rare-earth export curbs": "Limits on selling rare earths, a group of 17 metals used in magnets for motors, phones, chips and weapons. China produces most of the world's supply.",
+  "seeded": "In torrent file sharing, seeding means uploading pieces of a file to other users, not just downloading it.",
+  "TiB": "Tebibyte, about 1.1 trillion bytes. 82 TiB is roughly the size of tens of millions of e-books.",
+  "Anna's Archive": "A large shadow-library website that collects pirated books and papers.",
+  "KEV": "CISA's Known Exploited Vulnerabilities list: flaws that attackers are confirmed to be using. US federal agencies must fix them by a deadline.",
+  "zero-day": "A security flaw that attackers exploit before a fix exists, so even fully patched systems are exposed.",
+  "sandbox": "A locked-down area where code runs with limited permissions. A sandbox escape lets that code break out and act on the whole system.",
+  "SSRF flaw": "Server-Side Request Forgery: a bug that tricks a server into making requests for the attacker, often to internal systems that should not be reachable.",
+  "Jenkins admin token": "A secret key giving full control of Jenkins, a popular tool that automatically builds and deploys software.",
+  "control plane": "The management layer of a cloud service that creates, configures and controls all the customer systems.",
+  "revoked": "Cancelled at the service that issued it, so the key or password stops working everywhere.",
+  "ballistic missile": "A missile that flies a high, arcing path and comes down very fast. Hard to intercept, but launches are easy to detect.",
+  "cruise missile": "A guided missile that flies low like a small jet plane, so radar sees it late.",
+  "MQM-170": "A small, low-cost US target drone, often used for training or as a decoy.",
+  "ACLED": "Armed Conflict Location & Event Data, an independent group that counts violent events and deaths in conflicts worldwide.",
+  "48-hour truce": "A short, agreed pause in fighting, here the first of three planned holiday ceasefires in Ukraine.",
+  "clade Ib": "A newer branch of the mpox virus that began spreading in Central Africa in 2023. Clade I strains have been linked to more severe illness than clade II.",
+  "El Niño": "A natural warming of the Pacific Ocean that shifts weather worldwide, bringing heavy rain to Peru and Ecuador.",
+  "H5N1": "The bird flu virus that has spread to many mammals, including seals and sea lions, killing large numbers.",
+  "mitochondrial DNA": "A small piece of DNA passed down only from mothers. It is often used to trace family lines in ancient animals.",
+  "straight-tusked elephant": "A huge extinct elephant that lived in Europe and Asia during the Ice Age, larger than today's African elephants.",
+  "aurochs": "The wild ancestor of today's cattle. It was large and long-horned and went extinct in 1627."
+ },
+ "radar": [
+  {
+   "title": "ISS spacewalk today:",
+   "text": "Anil Menon and Joshua Kutryk are due outside at 7 a.m. EST (15:00 Riyadh) to replace the failed Loop B cooling pump."
+  },
+  {
+   "title": "Chip bill and rare earths:",
+   "text": "Watch whether Trump signs or vetoes S.6088, and whether China announces rare-earth curbs before the 10 Jan truce expiry."
+  },
+  {
+   "title": "Ukraine truce:",
+   "text": "The first 48-hour pause ends late on 25 Dec. Watch for violations and Russian strikes after it ends."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Anthropic — AI changing AI research",
+   "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+  },
+  {
+   "name": "Unite.AI — OSS Scanner results",
+   "url": "https://www.unite.ai/anthropic-reports-oss-scanner-patch-gains-and-automation-limits/"
+  },
+  {
+   "name": "AI Weekly — 23 Dec edition",
+   "url": "https://aiweekly.co/ai-news-today/edition/2026-12-23"
+  },
+  {
+   "name": "Startup Fortune — China rare-earth ban (Reuters)",
+   "url": "https://startupfortune.com/china-weighs-a-broad-rare-earth-export-ban-if-trump-signs-the-chip-bill/"
+  },
+  {
+   "name": "Tom's Hardware — Meta piracy filings",
+   "url": "https://tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months"
+  },
+  {
+   "name": "Epoch AI — laptop open models",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+  },
+  {
+   "name": "BleepingComputer — ServiceNow zero-day",
+   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+  },
+  {
+   "name": "SC Media — ServiceNow KEV",
+   "url": "https://www.scworld.com/news/critical-servicenow-bug-added-to-cisa-list-of-exploited-vulnerabilities"
+  },
+  {
+   "name": "GBHackers — Trellix HX zero-day",
+   "url": "https://gbhackers.com/trellix-hx-zero-day-vulnerability/"
+  },
+  {
+   "name": "The Daily Tech Feed — ScyllaDB breach",
+   "url": "https://thedailytechfeed.com/scylla-cloud-breach-attacker-reused-deleted-credentials-via-unrevoked-aws-roles/"
+  },
+  {
+   "name": "CBS San Francisco — Kaiser nurses strike",
+   "url": "https://www.cbsnews.com/sanfrancisco/news/25000-kaiser-nurses-california-strike-ai/"
+  },
+  {
+   "name": "Saudi Gazette — missile and drones intercepted",
+   "url": "https://saudigazette.com.sa/article/667187/saudi-arabia/coalition-intercepts-houthi-ballistic-missile-four-drones-launched-toward-saudi-arabia"
+  },
+  {
+   "name": "Al Arabiya — 23 Dec interceptions",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/saudi-air-defenses-intercept-houthi-cruise-missile-two-drones"
+  },
+  {
+   "name": "Al Jazeera — Houthi energy claims, Sanaa, Taiz",
+   "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+  },
+  {
+   "name": "Euronews — IRGC tanker claims, Ken G",
+   "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+  },
+  {
+   "name": "Euronews — Ukraine truce, Canada",
+   "url": "https://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building"
+  },
+  {
+   "name": "Bloomberg — strike before truce",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/russia-hits-ukraine-with-massive-strike-ahead-of-trump-brokered-truce"
+  },
+  {
+   "name": "Fox News — Iran revenge, Tehran blast",
+   "url": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc"
+  },
+  {
+   "name": "Washington Post (AP) — Beirut, Gaza",
+   "url": "https://www.washingtonpost.com/business/2026/12/23/mideast-lebanon-hezbollah-israel-23-december-2026/5129356c-feab-11f1-80de-af242cb53285_story.html"
+  },
+  {
+   "name": "Saudi Press Agency",
+   "url": "https://www.spa.gov.sa/en"
+  },
+  {
+   "name": "New Straits Times (Reuters) — Nepal toll",
+   "url": "https://www.nst.com.my/world/world/2026/12/1605311/nepal-flood-death-toll-reaches-4568-hundreds-missing-declared-dead"
+  },
+  {
+   "name": "U.S. News (Reuters) — Peru landslide",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-23/death-toll-from-landslide-in-southern-peru-climbs-to-34"
+  },
+  {
+   "name": "CDC HAN — clade Ib mpox",
+   "url": "https://www.cdc.gov/han/php/notices/han00535.html"
+  },
+  {
+   "name": "Yahoo News — elephant seals and H5N1",
+   "url": "https://www.yahoo.com/news/science/articles/tagged-791-elephant-seals-learn-154500174.html"
+  },
+  {
+   "name": "Species New to Science",
+   "url": "https://novataxa.blogspot.com/"
+  },
+  {
+   "name": "Sci.News — Schöningen DNA",
+   "url": "https://sci.news/genetics/schoningen-animal-mtdna-15286.html"
+  },
+  {
+   "name": "ScienceDaily — elephant calf",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm"
+  },
+  {
+   "name": "NASA — ISS spacewalks",
+   "url": "https://nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module"
+  }
+ ]
+}

@@ -1,0 +1,665 @@
+{
+ "date": "2026-12-17",
+ "date_label": "Thursday, 17 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "Houthi missiles were fired at the Eastern Province early today and a strike on Jazan cut power. Tanker attacks have spread from Basra to Djibouti, with Brent back near $88. In tech, Google launched Gemini Titanium, its cyber model, and firewall and database flaws are being exploited.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Google launches Gemini Titanium, a cyber-defence model for vetted partners only",
+     "date": "16 Dec",
+     "published": "2026-12-16T16",
+     "what": "Google DeepMind's dedicated cybersecurity model is available only through a new, more tightly vetted tier called Fairwind Beacon. It costs $6/$30 per 1M tokens. Google reports 92.2% on SEC-bench Pro and 140 previously unknown Chromium bugs, and says five outside teams found 100+ zero-days in 48 hours.",
+     "why": "This is Google's answer to Mythos-class cyber models. Access is gated, and Google says API access will widen over time.",
+     "note": "All benchmarks and bug counts are Google's own and have not been checked independently.",
+     "source_name": "Google blog",
+     "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "keywords": [
+      "Fairwind Beacon",
+      "$6/$30 per 1M tokens",
+      "92.2% on SEC-bench Pro",
+      "140 previously unknown Chromium bugs",
+      "100+ zero-days in 48 hours"
+     ]
+    },
+    {
+     "title": "Anthropic launches \"Sign in with Claude\" (beta)",
+     "date": "16 Dec",
+     "published": "2026-12-16T15",
+     "what": "Users can sign up for and log in to 20+ plugins with their Claude account, including Airtable, Zapier, Vercel and Supabase. Developers can add it via Claude Console. It covers login only, with no credits or usage from the user's plan.",
+     "why": "OpenAI's version lets apps spend users' plan usage; Anthropic's does not.",
+     "source_name": "The Next Web",
+     "source_url": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps",
+     "keywords": [
+      "Claude account",
+      "20+ plugins",
+      "login only"
+     ]
+    },
+    {
+     "title": "Anthropic admits some paying Claude users were wrongly banned",
+     "date": "15–16 Dec",
+     "published": "2026-12-16T12",
+     "what": "Paying users reported sudden account suspensions. Lydia Hallie of the Claude Code team said on X that a tighter crackdown hit some legitimate accounts by mistake. The crackdown targets account farms, distillation, cyberattacks and ban evasion. She advised appealing from the banned account rather than creating a new one.",
+     "why": "If your account is suspended, appeal it. Don't open a new account, because that counts as ban evasion.",
+     "note": "Secondary source only (BeInCrypto via Yahoo). Anthropic has not said how many accounts were affected.",
+     "source_name": "Yahoo Finance / BeInCrypto",
+     "source_url": "https://finance.yahoo.com/technology/ai/articles/anthropic-faces-backlash-claude-users-234835121.html",
+     "keywords": [
+      "account suspensions",
+      "Lydia Hallie",
+      "appealing from the banned account"
+     ]
+    },
+    {
+     "title": "Anthropic proposes seven principles for laws putting independent evaluators inside AI labs",
+     "date": "15 Dec",
+     "published": "2026-12-15T12",
+     "what": "Anthropic asks for laws in 2027 that would put \"independent verification organizations\" inside AI labs. They would get the same access as internal safety staff, publish findings, and give governments the power to seek fines or court orders on catastrophic risk. The rules would cover models trained above 10^25 FLOPs. A METR team is already embedded at Anthropic.",
+     "why": "This is the most concrete version yet of the embedded-evaluator idea in Amodei's pacing plan.",
+     "note": "Could not open the anthropic.com post directly. Details match across several secondary write-ups (Unite.AI, Data Phoenix).",
+     "source_name": "Unite.AI",
+     "source_url": "https://www.unite.ai/anthropic-urges-laws-requiring-embedded-independent-ai-evaluators/",
+     "keywords": [
+      "laws in 2027",
+      "independent verification organizations",
+      "fines or court orders",
+      "10^25 FLOPs"
+     ]
+    },
+    {
+     "title": "OpenAI claims an unreleased model proved Beal's conjecture",
+     "date": "Posted 15 Dec",
+     "published": "2026-12-15T07",
+     "what": "Follow-up (first covered 15 Dec: OpenAI's 12 math manuscripts). New: a 45-page paper, \"Beal's conjecture and primes of order three\", plus a Lean proof (a computer-checked proof), posted to OpenAI's GitHub. Beal's conjecture has been open since 1993 and carries a $1M prize. OpenAI says it also gives a new proof of Fermat's Last Theorem.",
+     "why": "If it holds, this would be the biggest maths result yet claimed for AI.",
+     "note": "Not peer-reviewed, and outside mathematicians have not confirmed it. OpenAI's own notes say the Lean proof uses a different argument from the paper.",
+     "source_name": "Unite.AI",
+     "source_url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
+     "keywords": [
+      "Beal's conjecture",
+      "Lean proof",
+      "$1M prize",
+      "Fermat's Last Theorem"
+     ]
+    },
+    {
+     "title": "Nvidia releases Nemotron 3.5 Decision, an open 8B model for agent choices",
+     "date": "15 Dec",
+     "published": "2026-12-15T11",
+     "what": "This open-weights model doesn't write text. It scores a fixed list of options, for example which tool to use, how to route a request, or whether something is safe. Nvidia reports about 18 ms per decision on one RTX PRO 6000, and it scored 66 on Artificial Analysis's Decision Index. It is meant to be fine-tuned on your own data.",
+     "why": "It lets cheap, fast small models handle routine agent steps, leaving the expensive models for hard cases.",
+     "note": "Licence not stated in the coverage reviewed. Latency figures are Nvidia's own.",
+     "source_name": "The New Stack",
+     "source_url": "https://thenewstack.io/nvidia-nemotron-decision-model/",
+     "keywords": [
+      "open-weights model",
+      "18 ms per decision",
+      "fine-tuned on your own data"
+     ]
+    },
+    {
+     "title": "Goodfire raises $200M at a $2.1B valuation for interpretability research",
+     "date": "15 Dec",
+     "published": "2026-12-15T10",
+     "what": "NEA led the Series C. The valuation is up from $1.25B in February. Goodfire plans to spend $10M+ fully reverse-engineering an open Qwen model, which it calls a \"Human Genome Project for AI\".",
+     "why": "Funding for understanding how models work inside is growing fast as safety pressure rises.",
+     "note": "Based on a Semafor exclusive. Goodfire's own post was not reviewed.",
+     "source_name": "The Next Web",
+     "source_url": "https://thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability",
+     "keywords": [
+      "Series C",
+      "$1.25B in February",
+      "reverse-engineering an open Qwen model"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "NemesIIS: US Justice Department breached through ARTEX-driven attack",
+     "date": "Disclosed 16 Dec",
+     "published": "2026-12-16T20",
+     "what": "Follow-up (first covered 10 Dec: NemesIIS patched 8 Dec, exploited from 9 Dec, so n-day). New: the DOJ confirms a breach of a legacy emergency-notification system that was being retired. Attacker logs point to access to staff phone numbers and text messages. Gambit Security found the breach through ARTEX logs the attackers exposed by mistake. Reuters puts the victims at about 80 US government entities, including NASA, the Department of Energy and the US Patent and Trademark Office.",
+     "why": "The NemesIIS campaign has now reached federal law-enforcement data.",
+     "note": "Victim counts differ: Reuters about 80, SOCRadar 96 organisations, Infrawatch 81 servers. Breach date not stated.",
+     "source_name": "BleepingComputer",
+     "source_url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+     "keywords": [
+      "emergency-notification system",
+      "staff phone numbers and text messages",
+      "ARTEX logs",
+      "about 80 US government entities"
+     ]
+    },
+    {
+     "title": "Cisco ASA/FTD VPN remote-code-execution flaw rated CVSS 10 is being exploited",
+     "date": "Disclosed 15 Dec",
+     "published": "2026-12-16T09",
+     "what": "CVE-2026-131524 lets an unauthenticated attacker run code as root through the VPN web server. Cisco learned of exploitation in November, and the bug is now in CISA KEV. There is no workaround, and some release trains must migrate to get a fix. Four lower-severity SSL VPN login flaws were also disclosed.",
+     "why": "Remote-access VPN gateways are a main way into enterprise networks.",
+     "note": "The fix shipped quietly in a 16 Sep hardening release, so exploitation came after the patch (n-day). The KEV deadline is given only as \"Saturday\".",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+     "keywords": [
+      "CVE-2026-131524",
+      "run code as root",
+      "CISA KEV",
+      "no workaround"
+     ]
+    },
+    {
+     "title": "FortiWeb path traversal flaw (CVE-2026-142383) exploited",
+     "date": "15–16 Dec",
+     "published": "2026-12-16T14",
+     "what": "The CVSS 9.8 flaw was patched on 9 Dec, and a public proof-of-concept followed about four days later. Lava's honeypot was attacked within two hours on 15 Dec. Attackers planted admin accounts, stole TLS keys and stored credentials, then moved into internal systems.",
+     "why": "Patching does not remove admin accounts that were already planted. Check for rogue admins, rotate stored credentials and reissue certificates.",
+     "note": "Exploited after the patch (n-day). The article does not list fixed versions.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+     "keywords": [
+      "CVSS 9.8",
+      "patched on 9 Dec",
+      "admin accounts",
+      "TLS keys"
+     ]
+    },
+    {
+     "title": "Max-severity SAP NetWeaver SAML bypass (CVE-2026-120017) under attack",
+     "date": "Week of 7 Dec · reported 16 Dec",
+     "published": "2026-12-16T11",
+     "what": "SAML assertions are not signature-checked in NetWeaver AS ABAP. Onapsis saw automated attacks with forged logons aimed at the SAP* and DDIC accounts. SAP patched it on its November patch day.",
+     "why": "It gives full ERP compromise without credentials. Exploitation began about a month after the patch (n-day).",
+     "note": "No CVSS number or SAP Note is given in this article (the CSA briefing cites SAP Note 3849308). Onapsis reports no successful logons. KEV status not stated.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+     "keywords": [
+      "SAML assertions",
+      "forged logons",
+      "SAP* and DDIC accounts",
+      "November patch day"
+     ]
+    },
+    {
+     "title": "MetLife and Allstate disclose cyber incidents to the SEC",
+     "date": "Detected 18 Nov · filed 15 Dec",
+     "published": "2026-12-16T10",
+     "what": "MetLife says data in its US group-benefits portals was exposed. Allstate says the activity is believed to be AI-driven and caused nationwide outages from 23 Nov. These follow Athene's breach (first covered 15 Dec).",
+     "why": "This is a cluster of US insurer intrusions starting the same day.",
+     "note": "Neither company says how many people were affected or what data was taken. Allstate does not explain the AI role.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+     "keywords": [
+      "group-benefits portals",
+      "AI-driven",
+      "nationwide outages"
+     ]
+    },
+    {
+     "title": "OnlyOffice Workspace zero-day (CVE-2026-142119) added to CISA KEV",
+     "date": "Exploited Oct · KEV 15 Dec",
+     "published": "2026-12-16T09",
+     "what": "A CVSS 9.8 ViewState validation flaw in versions 1.0–12.8.0 running on Mono (Linux). Barricade Cyber found it during a live intrusion in October. The fix is 12.9.0, released 18 Nov. Federal agencies must patch by 18 Dec.",
+     "why": "Zero-day: it was exploited before a patch existed. Self-hosted OnlyOffice servers should update now.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+     "keywords": [
+      "CVSS 9.8",
+      "October",
+      "12.9.0",
+      "patch by 18 Dec"
+     ]
+    },
+    {
+     "title": "Oracle December patch update fixes 24-year-old \"Oracle24Shell\" database bug",
+     "date": "15 Dec",
+     "published": "2026-12-16T08",
+     "what": "305 patches in total. CVE-2026-127507 (CVSS 9.8) is an unauthenticated flaw in how Oracle Database's XML DB parses Authorization headers, and it can lead to remote code execution. It has been present since Database 9.2.",
+     "why": "Many enterprise databases are affected. Exploits tend to follow quickly once patches are public.",
+     "note": "There is no known exploitation in the wild, but Tenable flags an unverified exploit on GitHub. CVE counts differ: SecurityWeek says 797, Tenable 281.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+     "keywords": [
+      "305 patches",
+      "CVE-2026-127507",
+      "remote code execution",
+      "Database 9.2"
+     ]
+    },
+    {
+     "title": "Cyera raises $1B at a $20B valuation",
+     "date": "16 Dec",
+     "published": "2026-12-16T07",
+     "what": "Series H led by Cyberstarts, with Blackstone, Sequoia, Goldman and others joining. Cyera has raised $2.4B this year alone. The money goes to products, acquisitions and AI-agent data security.",
+     "why": "It's one of the most valuable private cybersecurity companies, showing investor demand for AI-era data security.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+     "keywords": [
+      "Series H",
+      "$2.4B this year",
+      "AI-agent data security"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthis hit Jazan power plant; missiles fired at Riyadh and the Eastern Province",
+     "date": "16–17 Dec",
+     "published": "2026-12-17T06",
+     "what": "A cruise missile fired at Riyadh was intercepted on 16 Dec. A Houthi projectile hit a power plant in Jazan the same day with no injuries, and the coalition warned it would respond. Early on 17 Dec, two ballistic missiles fired toward the Eastern Province were downed.",
+     "why": "The Eastern Province, including the Dammam area, is being targeted again.",
+     "note": "The Houthis separately claim a Saudi strike in Dhaleh killed 15, including 9 children. AFP could not verify this. Interception sites in the Eastern Province were not given.",
+     "source_name": "The National",
+     "source_url": "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf/",
+     "keywords": [
+      "cruise missile",
+      "Jazan",
+      "two ballistic missiles",
+      "Eastern Province"
+     ]
+    },
+    {
+     "title": "Tanker attacks spread from Basra to Djibouti; IRGC declares a \"new phase\" in Hormuz",
+     "date": "16 Dec",
+     "published": "2026-12-16T21",
+     "what": "UKMTO reports one tanker set on fire 96 nm east of Ras Al Khafji. Drones hit two SOMO-contracted tankers near Basra. Another tanker sank after a projectile hit it 33 nm northeast of Djibouti, with 4 crew missing. The IRGC says four tankers are burning in Hormuz. An Iranian army think-tank head threatened pre-emptive strikes on US ships. Brent was $88.02 (+2.1%) on 17 Dec, about 5.5% up over two days.",
+     "why": "The attacks now reach the waters off Saudi Arabia's own coast and the Red Sea route, not just Hormuz.",
+     "note": "Nobody has claimed the Khafji, Basra or Djibouti attacks. The IRGC's four-tanker claim is unverified (Reuters). Saudi Arabia has not commented.",
+     "source_name": "Gulf News live",
+     "source_url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
+     "keywords": [
+      "96 nm east of Ras Al Khafji",
+      "sank",
+      "4 crew missing",
+      "Brent was $88.02"
+     ]
+    },
+    {
+     "title": "Ukraine: second day of POW swap, Kharkiv hit in daylight, Perm plant struck",
+     "date": "16 Dec",
+     "published": "2026-12-16T20",
+     "what": "Follow-up (first covered 16 Dec: swap stage one, 500 each). New: 502 more came home on 16 Dec, 1,002 in total. Kushner and Witkoff met both sides on the Belarus border. Daytime missiles and drones on Kharkiv killed 3–4 and injured 23. Ukraine hit a gunpowder plant in Perm Krai, where the governor reports 1 dead.",
+     "why": "Attacks continue during the humanitarian steps, ahead of the holiday truces.",
+     "note": "Figures differ within Kyiv Independent reporting: Kharkiv deaths 3 vs 4, Perm injuries 5 vs 7.",
+     "source_name": "Kyiv Independent",
+     "source_url": "https://kyivindependent.com/news-archive/",
+     "keywords": [
+      "502 more",
+      "1,002 in total",
+      "Kharkiv",
+      "Perm Krai"
+     ]
+    },
+    {
+     "title": "Jazan strike cuts power; Saudi strikes reported across Yemen",
+     "date": "16–17 Dec",
+     "published": "2026-12-17T07",
+     "what": "Follow-up (first covered 17 Dec, morning edition: projectile hit the Jazan plant). New: the Energy Ministry says a limited number of customers lost power, and most have been reconnected. Houthi media then reported strikes on Sanaa (Bani Al Harith), Ras Isa oil port and a gas facility in Taiz.",
+     "why": "Houthi strikes are now affecting civilian power in southern Saudi Arabia.",
+     "note": "The Yemen strike reports come only from Houthi-affiliated media, with no casualty details. Saudi Arabia has not confirmed them.",
+     "source_name": "The National",
+     "source_url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
+     "keywords": [
+      "limited number of customers",
+      "Sanaa",
+      "Ras Isa oil port",
+      "Taiz"
+     ]
+    },
+    {
+     "title": "Iran names Saudi Arabia among Gulf states it says took part in US \"aggression\"",
+     "date": "16–17 Dec",
+     "published": "2026-12-16T20",
+     "what": "Foreign Ministry spokesman Baghaei named Kuwait, Bahrain, Saudi Arabia, the UAE and Jordan and said they would be held to account. President Pezeshkian said Iran is open to talks but \"will never bow\". US Treasury Secretary Bessent called the Islamic Republic \"dead\".",
+     "why": "Iran's language toward Riyadh is hardening while Houthi attacks continue.",
+     "source_name": "Middle East Eye",
+     "source_url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-accuses-gulf-countries-aiding-war",
+     "keywords": [
+      "Saudi Arabia",
+      "\"will never bow\"",
+      "\"dead\""
+     ]
+    },
+    {
+     "title": "EU leaders agree to open Ukraine's and Moldova's final accession clusters",
+     "date": "16 Dec",
+     "published": "2026-12-17T03",
+     "what": "Hungary's PM Péter Magyar dropped the veto, so leaders backed opening the last two negotiation clusters, Green Agenda and Agriculture/Cohesion, by year-end. Formal approval is expected within days.",
+     "why": "All six negotiation areas would then be open, the biggest step in Ukraine's EU bid since talks began.",
+     "source_name": "Kyiv Independent",
+     "source_url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/",
+     "keywords": [
+      "Péter Magyar",
+      "last two negotiation clusters",
+      "by year-end"
+     ]
+    },
+    {
+     "title": "Canada's spy chief links Toronto synagogue and US consulate shootings to Iran",
+     "date": "16 Dec",
+     "published": "2026-12-16T18",
+     "what": "CSIS director Dan Rogers said the drive-by shootings \"bear the hallmarks of Iranian tradecraft\". He also said CSIS had stopped an individual tied to suspected lethal operations for Iran's intelligence ministry.",
+     "why": "It suggests the Iran conflict is spilling into Western countries through hired criminal networks.",
+     "note": "Rogers stopped short of formal attribution, and the investigation continues.",
+     "source_name": "CTV News",
+     "source_url": "https://www.ctvnews.ca/politics/article/head-of-canadas-spy-agency-links-iran-to-attacks-on-jewish-community-shooting-at-us-consulate/",
+     "keywords": [
+      "\"bear the hallmarks of Iranian tradecraft\"",
+      "lethal operations"
+     ]
+    },
+    {
+     "title": "Syria and Saudi Arabia to start joint military training",
+     "date": "16–17 Dec",
+     "published": "2026-12-17T00",
+     "what": "Syria's Defence Ministry announced reciprocal training programmes with Saudi Arabia under the defence pact signed in November.",
+     "why": "It comes two weeks after four Syrian soldiers were killed at a Saudi naval base (first covered 4 Dec).",
+     "note": "Programme start dates and size not given.",
+     "source_name": "Syrian Observer / Enab Baladi",
+     "source_url": "https://syrianobserver.com/2026/12/17",
+     "keywords": [
+      "reciprocal training programmes",
+      "defence pact signed in November"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [
+    {
+     "title": "Congo's Ebola (Bundibugyo) outbreak passes 6,600 deaths",
+     "date": "Data to 14 Dec · CDC update 16 Dec",
+     "published": "2026-12-16T12",
+     "what": "CDC counts 13,377 confirmed cases and 6,682 confirmed deaths, mostly in DR Congo across eight provinces. The outbreak was declared in May. There is no approved vaccine or treatment for this strain.",
+     "why": "It's the DRC's worst-ever Ebola outbreak, with a fatality rate near 50%.",
+     "note": "Totals differ by source: the Saudi Press Agency reports 6,678 deaths, and ECDC 6,445 (as of 8 Dec).",
+     "source_name": "CDC",
+     "source_url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+     "keywords": [
+      "13,377 confirmed cases",
+      "6,682 confirmed deaths",
+      "no approved vaccine"
+     ]
+    },
+    {
+     "title": "Life-chemistry building block confirmed on Saturn's moon Titan",
+     "date": "15 Dec",
+     "published": "2026-12-15T12",
+     "what": "ALMA telescopes made the first definitive detection of methanimine, a precursor to the amino acid glycine and the DNA base adenine, in Titan's atmosphere at about 0.1–1 parts per billion.",
+     "why": "Titan has the ingredients for life-related chemistry without life. NASA's Dragonfly probe lands in the 2030s.",
+     "note": "Neither glycine nor adenine has been detected on Titan.",
+     "source_name": "Sci.News",
+     "source_url": "https://www.sci.news/astronomy/alma-methanimine-titan-15265.html",
+     "keywords": [
+      "methanimine",
+      "glycine",
+      "adenine",
+      "Dragonfly"
+     ]
+    },
+    {
+     "title": "Intact 3,500-year-old tomb of a governor found near Hatshepsut's temple, Luxor",
+     "date": "Announced ~12–15 Dec",
+     "published": "2026-12-13",
+     "older": true,
+     "what": "Zahi Hawass's mission found the sealed tomb of Teti Nefer, a 17th-Dynasty governor, with his feather-patterned coffin and four canopic jars.",
+     "why": "Intact tombs from the Hyksos-war era are rare.",
+     "note": "The age is reported as 3,500 or 3,600 years, and the name spelled Titi Nefer, Teti Nefer or Tetinefer, depending on source. The exact announcement date was not confirmed.",
+     "source_name": "Archaeology Magazine",
+     "source_url": "https://archaeology.org/news/2026/12/15/local-governors-tomb-uncovered-in-egypt/",
+     "keywords": [
+      "Teti Nefer",
+      "17th-Dynasty",
+      "four canopic jars"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [
+    {
+     "title": "New Caledonia gains more than one new alien animal species a month",
+     "date": "16 Dec",
+     "published": "2026-12-16T12",
+     "what": "A French-led study in NeoBiota traced alien animals in New Caledonia since 1889. Most arrived by accident, and the arrival rate keeps accelerating.",
+     "why": "New Caledonia is a biodiversity hotspot. The pace makes the UN target of halving introductions by 2030 hard to meet.",
+     "note": "Could not open the full article (site error). Species totals are not shown here.",
+     "source_name": "Phys.org",
+     "source_url": "https://phys.org/news/2026-12-alien-animal-species-caledonia-month.html",
+     "keywords": [
+      "alien animals",
+      "1889",
+      "accelerating"
+     ]
+    },
+    {
+     "title": "Dinosaur tooth wear shows feeding at different heights",
+     "date": "16 Dec",
+     "published": "2026-12-16T10",
+     "what": "Microwear on Late Jurassic teeth from Portugal shows iguanodontians fed near the ground. Different sauropod groups split the vegetation from low shrubs to the treetops.",
+     "why": "Sharing out heights let giant plant-eaters live together with less competition.",
+     "source_name": "Phys.org",
+     "source_url": "https://phys.org/news/2026-12-treetops-forest-floors-fossil-teeth.html",
+     "keywords": [
+      "Microwear",
+      "near the ground",
+      "treetops"
+     ]
+    },
+    {
+     "title": "Humpback whales use their huge flippers as radiators",
+     "date": "~10 Dec",
+     "published": "2026-12-10",
+     "older": true,
+     "what": "A University of Hawaiʻi model based on about 6,000 drone images estimates humpbacks lose up to 80% of their heat through their flippers and flukes. Without them, they would overheat while calving off Hawaiʻi.",
+     "why": "It explains how 40-tonne whales can breed in tropical water.",
+     "note": "Heat loss is modelled, not measured directly on whales.",
+     "source_name": "Nautilus",
+     "source_url": "https://nautil.us/how-humpback-whale-fins-act-like-radiators-1287504/",
+     "keywords": [
+      "up to 80% of their heat",
+      "flippers and flukes",
+      "overheat"
+     ]
+    }
+   ]
+  }
+ ],
+ "radar": [
+  {
+   "title": "Hormuz:",
+   "text": "Watch whether the IRGC's \"new phase\" and the threat of pre-emptive strikes on US ships lead to direct clashes with US Navy escorts."
+  },
+  {
+   "title": "EU clusters:",
+   "text": "Formal Council approval to open Ukraine's last two clusters is expected within days."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Google — Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "name": "The Next Web — Sign in with Claude",
+   "url": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps"
+  },
+  {
+   "name": "Yahoo Finance / BeInCrypto — Claude bans",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-faces-backlash-claude-users-234835121.html"
+  },
+  {
+   "name": "Unite.AI — embedded evaluators",
+   "url": "https://www.unite.ai/anthropic-urges-laws-requiring-embedded-independent-ai-evaluators/"
+  },
+  {
+   "name": "BleepingComputer — DOJ breach",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+  },
+  {
+   "name": "The Hacker News — Cisco ASA/FTD",
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+  },
+  {
+   "name": "SecurityWeek — FortiWeb",
+   "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+  },
+  {
+   "name": "SecurityWeek — SAP NetWeaver",
+   "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+  },
+  {
+   "name": "SecurityWeek — insurers",
+   "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
+  },
+  {
+   "name": "The National — oil & tankers",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf/"
+  },
+  {
+   "name": "Gulf News — live, 16–17 Dec",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
+  },
+  {
+   "name": "The Peninsula — Riyadh cruise missile",
+   "url": "http://thepeninsulaqatar.com/article/16/12/2026/saudi-arabia-intercepts-cruise-missile-launched-towards-riyadh"
+  },
+  {
+   "name": "Syrian Observer — Syria–Saudi training",
+   "url": "https://syrianobserver.com/2026/12/17"
+  },
+  {
+   "name": "Kyiv Independent — news feed",
+   "url": "https://kyivindependent.com/news-archive/"
+  },
+  {
+   "name": "Unite.AI — OpenAI Beal proof",
+   "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/"
+  },
+  {
+   "name": "The New Stack — Nemotron 3.5 Decision",
+   "url": "https://thenewstack.io/nvidia-nemotron-decision-model/"
+  },
+  {
+   "name": "The Next Web — Goodfire",
+   "url": "https://thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability"
+  },
+  {
+   "name": "SecurityWeek — OnlyOffice",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/"
+  },
+  {
+   "name": "SecurityWeek — Oracle CSPU",
+   "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/"
+  },
+  {
+   "name": "SecurityWeek — Cyera",
+   "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/"
+  },
+  {
+   "name": "The National — Jazan power",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/"
+  },
+  {
+   "name": "Middle East Eye — Baghaei",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-accuses-gulf-countries-aiding-war"
+  },
+  {
+   "name": "Gulf News — live, 17 Dec",
+   "url": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-houthi-missile-as-drone-attacks-hit-tankers-off-iraq-1.500786798"
+  },
+  {
+   "name": "Kyiv Independent — EU clusters",
+   "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/"
+  },
+  {
+   "name": "Euronews — EU clusters",
+   "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+  },
+  {
+   "name": "CTV News — CSIS on Iran",
+   "url": "https://www.ctvnews.ca/politics/article/head-of-canadas-spy-agency-links-iran-to-attacks-on-jewish-community-shooting-at-us-consulate/"
+  },
+  {
+   "name": "CDC — Ebola situation",
+   "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
+  },
+  {
+   "name": "Sci.News — Titan methanimine",
+   "url": "https://www.sci.news/astronomy/alma-methanimine-titan-15265.html"
+  },
+  {
+   "name": "Archaeology Magazine — Luxor tomb",
+   "url": "https://archaeology.org/news/2026/12/15/local-governors-tomb-uncovered-in-egypt/"
+  },
+  {
+   "name": "Phys.org — New Caledonia aliens",
+   "url": "https://phys.org/news/2026-12-alien-animal-species-caledonia-month.html"
+  },
+  {
+   "name": "Phys.org — dinosaur teeth",
+   "url": "https://phys.org/news/2026-12-treetops-forest-floors-fossil-teeth.html"
+  },
+  {
+   "name": "Nautilus — humpback flippers",
+   "url": "https://nautil.us/how-humpback-whale-fins-act-like-radiators-1287504/"
+  }
+ ],
+ "terms": {
+  "zero-day": "A security flaw that attackers exploit before a fix exists, so even fully patched systems are exposed.",
+  "n-day": "A flaw attacked after its fix is already out. Only systems that haven't installed the update are at risk.",
+  "CISA KEV": "CISA's Known Exploited Vulnerabilities list: flaws confirmed to be under attack. US federal agencies must patch them by a set deadline.",
+  "CISA": "The US Cybersecurity and Infrastructure Security Agency, which warns about attacks and sets patch deadlines for federal agencies.",
+  "Fairwind Beacon": "Google's most tightly vetted access tier for its cyber-defence AI models, open only to approved defenders.",
+  "SEC-bench Pro": "A test of how well an AI model finds real security bugs in real software.",
+  "Chromium": "The open-source code behind Chrome, Edge, Brave and other browsers.",
+  "Mythos-class": "Anthropic's most capable model tier, known for very strong hacking-related abilities, so access is restricted.",
+  "independent verification organizations": "Outside safety testers (IVOs) that would work inside AI labs and report what they find, rather than the labs grading themselves.",
+  "FLOPs": "Floating-point operations: a count of the maths a computer does. 10^25 FLOPs of training marks only the very largest AI models.",
+  "Lean proof": "A proof written in the Lean language so a computer checks every step, rather than relying on human reviewers.",
+  "Beal's conjecture": "A 1993 number puzzle: if A^x + B^y = C^z with whole numbers and all powers above 2, then A, B and C must share a prime factor. It has a $1M prize.",
+  "Fermat's Last Theorem": "The famous claim that x^n + y^n = z^n has no whole-number answers when n is above 2. Proved by Andrew Wiles in 1994.",
+  "interpretability": "Research into what actually happens inside an AI model, so its behaviour can be understood and checked.",
+  "Series C": "A company's third major round of investor funding, usually to scale up.",
+  "NemesIIS": "The nickname for CVE-2026-142748, a critical Microsoft IIS web-server flaw mass-exploited since 9 Dec.",
+  "ARTEX": "An AI-powered hacking framework, built for penetration testing, that attackers now use to automate break-ins.",
+  "VPN": "Virtual Private Network: an encrypted tunnel remote workers use to reach a company's internal network.",
+  "root": "Full administrator control of a system: the attacker can do anything.",
+  "path traversal": "A bug where tricking a file path (for example with ../) lets an attacker reach files or functions outside the allowed area.",
+  "TLS keys": "The secret keys that let a website prove who it is and encrypt traffic. With them, attackers can impersonate the site or read its traffic.",
+  "proof-of-concept": "Public code that shows a flaw really works. It often turns into a ready-made attack tool within days.",
+  "remote code execution": "An attacker can run their own commands on the target over the network: usually the worst kind of flaw.",
+  "ViewState": "An ASP.NET feature that keeps a web page's state in the browser. If the server doesn't validate it, attackers can slip in code.",
+  "Mono": "Open-source software that lets .NET apps run on Linux.",
+  "UKMTO": "UK Maritime Trade Operations: the Royal Navy centre that logs attacks and threats to ships in the Gulf and Red Sea.",
+  "Brent": "The main global benchmark price for crude oil.",
+  "ballistic missiles": "Missiles that fly a high, arcing path, very fast on the way down. Hard to intercept, but launches are easy to detect.",
+  "cruise missile": "A guided missile that flies low like a small jet plane, so radar sees it late.",
+  "negotiation clusters": "The six groups of topics a country must negotiate to join the EU. All six must be opened before talks can finish.",
+  "CSIS": "The Canadian Security Intelligence Service, Canada's domestic spy agency.",
+  "Bundibugyo": "One of the Ebola virus species. Unlike the common Zaire strain, it has no approved vaccine or treatment.",
+  "methanimine": "A small carbon-nitrogen molecule (CH2NH). It is a stepping stone toward amino acids and DNA building blocks.",
+  "glycine": "The simplest amino acid, one of the building blocks of proteins.",
+  "adenine": "One of the four letters (bases) of DNA and RNA.",
+  "canopic jars": "Jars in which ancient Egyptians stored a mummy's embalmed organs.",
+  "alien animals": "Species living outside their native range, usually brought by people, often by accident in cargo or soil.",
+  "Microwear": "Microscopic scratches and pits on teeth that reveal what an animal ate.",
+  "sauropod": "The giant long-necked plant-eating dinosaurs, such as Brachiosaurus.",
+  "iguanodontians": "Plant-eating dinosaurs that walked on two or four legs and fed close to the ground.",
+  "flukes": "The two flat lobes of a whale's tail."
+ }
+}

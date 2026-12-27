@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-12",
+ "date_label": "Saturday, 12 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "Anthropic raised its own catastrophic-risk ratings because of its unreleased \"Model 7\" and pushed next-model pretraining to January. In the Gulf, two Houthi ballistic missiles fired at Riyadh were intercepted after evacuation warnings. Iran said ships calling at Israeli ports will be barred from Hormuz for 24 months.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Claude \"Explore\" opens a workplace artifact directory (beta)",
+     "date": "11 Dec",
+     "what": "On Team and Enterprise plans, companies can run an internal page where staff find, share and customise Claude-built apps (dashboards, trackers, calculators). Access is permission-scoped. A public section shows artifacts from Anthropic and selected creators.",
+     "why": "It turns Claude artifacts into internal tools that can be shared across a company.",
+     "note": "Taken from a secondary report (Yahoo Finance). I did not open Anthropic's own announcement.",
+     "source_url": "https://finance.yahoo.com/news/anthropic-rolls-claude-explore-workplace-085107515.html",
+     "source_name": "Yahoo Finance",
+     "published": "2026-12-12T99",
+     "keywords": []
+    },
+    {
+     "title": "House vote stalls China AI-chip export curbs",
+     "date": "10 Dec",
+     "what": "The House voted 197–224 against the rule for the FY2027 NDAA, with 14 Republicans voting no. That stalls the bundled MATCH, AI Overwatch and Chip Security Acts, which cover chips, chipmaking tools and remote compute.",
+     "why": "Chip-tracking and tool controls aimed at China may now slip into 2027. China's Commerce Ministry has threatened countermeasures if they pass.",
+     "note": "The vote was procedural, not on the bill itself. Some outlets misreport the tally as 224–197, and one calls the day Wednesday instead of Thursday.",
+     "source_url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+     "source_name": "CNBC",
+     "published": "2026-12-12T98",
+     "keywords": [
+      "FY2027 NDAA",
+      "AI Overwatch",
+      "Chip Security Acts"
+     ]
+    },
+    {
+     "title": "Anthropic raises its catastrophic-risk ratings over \"Model 7\"",
+     "date": "10 Dec",
+     "what": "In updates to its August Risk Report, Anthropic raised misalignment risk from \"very low\" to \"low\" and automated AI R&D risk from \"low\" to \"uncertain\". It cited the capability jump in its unreleased internal Model 7. Pretraining of the next frontier model is held until January, and a 14-day wait before using new models for capabilities research is being trialled.",
+     "why": "A frontier lab is publicly saying it can no longer confidently rate AI-accelerated R&D risk as low.",
+     "note": "Anthropic says the change is not tied to any internal incident. Al Jazeera reports a delay of \"at least six weeks\" and 100+ staff moved to safety work, but the staff move is not on Anthropic's page.",
+     "source_url": "https://www.anthropic.com/news/risk-report-updates",
+     "source_name": "Anthropic",
+     "published": "2026-12-12T97",
+     "keywords": [
+      "\"very low\"",
+      "\"low\"",
+      "\"uncertain\""
+     ]
+    },
+    {
+     "title": "Time reportedly names Dario Amodei 2026 Person of the Year",
+     "date": "10 Dec",
+     "what": "Per newsletter reports, Time called the Anthropic CEO a \"reluctant businessman\" at the centre of the AI race. It put his net worth near $28B after the IPO.",
+     "why": "This marks Anthropic's move from a safety-focused lab to the most visible company in AI this year.",
+     "note": "Could not find Time's own page. The claim comes only from secondary digests (AI Weekly, GitHub AI Daily Digest), and searches mostly return Time's 2025 \"Architects of AI\" pick. Treat as unconfirmed.",
+     "source_url": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+     "source_name": "AI Weekly",
+     "published": "2026-12-12T96",
+     "keywords": [
+      "\"reluctant businessman\"",
+      "$28B"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Ryanair: ~500,000 passengers exposed via payment provider APEXX",
+     "date": "Confirmed 11 Dec",
+     "what": "Names, contact details and booking references were exposed in APEXX's systems. No payment data was taken. APEXX has paused payment processing for Ryanair.",
+     "why": "This is another third-party breach. Expect phishing aimed at those bookings.",
+     "note": "When the breach happened is not stated.",
+     "source_url": "https://cybersecuritynews.com/ryanair-confirms-data-breach/",
+     "source_name": "Cybersecurity News",
+     "published": "2026-12-12T99",
+     "keywords": []
+    },
+    {
+     "title": "Deloitte confirms breach of US employee payroll data",
+     "date": "Confirmed 11 Dec",
+     "what": "An unauthorised party accessed internal data tied to US payroll records. Deloitte says client systems were not affected.",
+     "why": "Big-4 HR data is valuable for targeted fraud.",
+     "note": "The number affected is undisclosed. Deloitte says it found affected data in November but gives no intrusion date.",
+     "source_url": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
+     "source_name": "Cybersecurity News",
+     "published": "2026-12-12T98",
+     "keywords": []
+    },
+    {
+     "title": "China-nexus \"Plume Castle\" used a SharePoint zero-day and a NetScaler bootkit",
+     "date": "Reported 11 Dec",
+     "what": "Google GTIG/Mandiant say the group (ex-UNC6851, Microsoft's Storm-2562) exploited SharePoint CVE-2026-56164 about two months before the patch. It also planted FLASHHILL, a NetScaler bootkit that survives firmware upgrades, using SMOKEHILL to restore it. Targets were telecom and aerospace firms in North America and Europe.",
+     "why": "A firmware upgrade no longer proves a NetScaler is clean. Perimeter appliances need integrity checks.",
+     "note": "Exact exploitation and patch dates and the GTIG report date are not stated in the article.",
+     "source_url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+     "source_name": "The Hacker News",
+     "published": "2026-12-12T97",
+     "keywords": [
+      "Microsoft's Storm-2562",
+      "CVE-2026-56164",
+      "North America"
+     ]
+    },
+    {
+     "title": "AI agent exploited a Power BI Report Server zero-day, Zscaler says",
+     "date": "Sep–Nov · reported 9–10 Dec",
+     "what": "A Chinese-speaking actor who already had admin credentials ran the Cairn framework (Claude Code harness, DeepSeek-Flash-Cyber model). The agent leaked the ASP.NET machine key and used it to get code execution. More than 50 organisations were targeted, mostly in Taiwan and Southeast Asia.",
+     "why": "This is another case of autonomous agents turning a foothold into RCE. On-prem report servers need a key rotation and review.",
+     "note": "No CVE or fix exists yet, and Microsoft has not confirmed the flaw. Report date is Wednesday 9 Dec per VentureBeat but 10 Dec per Wisevoter.",
+     "source_url": "https://venturebeat.com/security/an-ai-agent-exploited-a-power-bi-report-server-zero-day-zscaler-says-and-microsoft-hasnt-confirmed-a-fix",
+     "source_name": "VentureBeat",
+     "published": "2026-12-12T96",
+     "keywords": [
+      "Claude Code",
+      "50 organisations",
+      "Southeast Asia"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Two Houthi ballistic missiles at Riyadh intercepted after evacuation warnings",
+     "date": "11–12 Dec",
+     "what": "Just after midnight, coalition spokesman al-Malki said both missiles were destroyed. A drone over the western region was also downed. Earlier, Houthi spokesman Saree had told people to evacuate Riyadh's financial district and called Jeddah a \"legitimate target\".",
+     "why": "The threats keep focusing on Riyadh's business core and the Red Sea ports.",
+     "note": "No damage was reported. The Houthi leader's claim of 2,472 missiles and drones launched at Saudi Arabia is unverified.",
+     "source_url": "https://www.malaymail.com/news/world/2026/12/12/saudi-led-coalition-shoots-down-two-houthi-missiles-targeting-riyadh/246894",
+     "source_name": "Malay Mail (AFP)",
+     "published": "2026-12-12T99",
+     "keywords": [
+      "\"legitimate target\"",
+      "Red Sea"
+     ]
+    },
+    {
+     "title": "Saudi strikes kill 50+ in Yemen, Houthi media say",
+     "date": "11 Dec",
+     "what": "Houthi media report a Saada correctional facility hit (41 dead), a Sanaa oil company (7) and Hodeidah (5). Separately, more than 100 were killed in fighting outside Taiz.",
+     "why": "This is one of the deadliest single days of the air campaign and raises the risk of Houthi retaliation.",
+     "note": "Casualty figures come from the Houthi health ministry and are not independently confirmed. Saudi Arabia does not comment on strikes.",
+     "source_url": "https://www.malaymail.com/news/world/2026/12/12/saudi-led-coalition-shoots-down-two-houthi-missiles-targeting-riyadh/246894",
+     "source_name": "Malay Mail (AFP)",
+     "published": "2026-12-12T98",
+     "keywords": [
+      "41 dead"
+     ]
+    },
+    {
+     "title": "Ukraine: 16 ballistic missiles in an hour, Kyiv bridge hit, car bomb in Kyiv",
+     "date": "10–11 Dec",
+     "what": "Zelensky says Russia fired 28 missiles and 150+ drones at 12 regions. Kyiv's Southern Bridge and power sites were hit, and a Kherson thermal plant caught fire. Police say a car explosion in central Kyiv killed 4.",
+     "why": "Russia is attacking bridges and the power grid in midwinter, while Ukraine says it is short of interceptors.",
+     "note": "Tolls differ: Reuters says 6 killed overnight, the Washington Times at least 13, and Al Jazeera's updated headline says 32 including two Zaporizhzhia bus attacks (25+). I could not open the bus details.",
+     "source_url": "https://www.usnews.com/news/world/articles/2026-12-11/russian-strikes-kill-six-in-ukraine-hit-a-kyiv-bridge",
+     "source_name": "Reuters via US News",
+     "published": "2026-12-12T97",
+     "keywords": [
+      "28 missiles",
+      "150+ drones"
+     ]
+    },
+    {
+     "title": "Iran: ships calling at Israeli ports barred from Hormuz for 24 months",
+     "date": "11 Dec",
+     "what": "Iran's Gulf Strait Authority says vessels calling at Israeli ports from 1 Jan 2027 will be barred, as will ships linked to Israel by origin, ownership or charter. Separately, CENTCOM says it has redirected about 170 ships under the blockade. UKMTO counted 161 Hormuz transits in its weekly overview.",
+     "why": "The 24-month horizon points to a long fight over shipping. Insurers and charterers will need to screen their port histories.",
+     "note": "The IRGC's claims of a tanker mine fire and a third captured US underwater drone are unverified. Transit counts differ by source: MarineTraffic 118/week, UKMTO 161, UANI 138 in 96h (US-facilitated).",
+     "source_url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+     "source_name": "Al Jazeera",
+     "published": "2026-12-12T96",
+     "keywords": [
+      "Gulf Strait Authority",
+      "170 ships"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Riyadh & Jeddah",
+   "text": "Watch for follow-up Houthi launches after the evacuation warnings and the high Saada death toll."
+  },
+  {
+   "title": "NDAA rewrite",
+   "text": "House leaders may re-run the rule vote. Whether the chip curbs survive decides Nvidia's China exposure in 2027."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Anthropic — Risk Report updates",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+   "name": "Al Jazeera — Anthropic risk",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+  },
+  {
+   "name": "CNBC — NDAA chip bills",
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+  },
+  {
+   "name": "Yahoo Finance — Claude Explore",
+   "url": "https://finance.yahoo.com/news/anthropic-rolls-claude-explore-workplace-085107515.html"
+  },
+  {
+   "name": "AI Weekly — 11 Dec",
+   "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11"
+  },
+  {
+   "name": "The Hacker News — Plume Castle",
+   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+  },
+  {
+   "name": "VentureBeat — Power BI zero-day",
+   "url": "https://venturebeat.com/security/an-ai-agent-exploited-a-power-bi-report-server-zero-day-zscaler-says-and-microsoft-hasnt-confirmed-a-fix"
+  },
+  {
+   "name": "Cybersecurity News — Ryanair",
+   "url": "https://cybersecuritynews.com/ryanair-confirms-data-breach/"
+  },
+  {
+   "name": "Cybersecurity News — Deloitte",
+   "url": "https://cybersecuritynews.com/deloitte-confirms-data-breach/"
+  },
+  {
+   "name": "Malay Mail (AFP) — Riyadh missiles",
+   "url": "https://www.malaymail.com/news/world/2026/12/12/saudi-led-coalition-shoots-down-two-houthi-missiles-targeting-riyadh/246894"
+  },
+  {
+   "name": "Al Jazeera — Hormuz ban",
+   "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+  },
+  {
+   "name": "Gulf News — CENTCOM 170 ships",
+   "url": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736"
+  },
+  {
+   "name": "US News (Reuters) — Ukraine",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-11/russian-strikes-kill-six-in-ukraine-hit-a-kyiv-bridge"
+  },
+  {
+   "name": "Al Jazeera — Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
+  }
+ ],
+ "terms": {
+  "pretraining": "The first and most expensive stage of building a language model, when it learns general knowledge from huge amounts of text.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy office that collects and shares reports of attacks on ships.",
+  "Taiz": "A large city in south-west Yemen, held by the recognised government and surrounded by the Houthis.",
+  "Model 7": "The name used for Anthropic's next, unreleased AI model."
+ }
+}

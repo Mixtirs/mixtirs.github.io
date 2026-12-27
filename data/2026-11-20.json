@@ -1,0 +1,273 @@
+{
+ "date": "2026-11-20",
+ "date_label": "Friday, 20 November 2026",
+ "window": "Last 24–48 hours (18–20 Nov)",
+ "summary": "A Houthi missile damaged a tower in Riyadh's King Abdullah Financial District, the first confirmed damage there. Overnight, Russia launched a mass missile attack on Ukraine after Putin vowed revenge for the Crimean Bridge strikes. In AI, Anthropic's ANT stock opened about 34% above its IPO price, and Google released Gemini 4 Neon.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic (ANT) first trading day: opened at $111.50",
+     "date": "19 Nov",
+     "what": "ANT began trading on Nasdaq at $111.50, against an $83 IPO price, peaked at $114.99, then fell back to about $97–101 during the session.",
+     "why": "Public markets value the company well above the IPO price. This sets a benchmark for OpenAI and other AI IPOs.",
+     "note": "The trading figures come from a model summary of the later part of Kiplinger's live blog, not from verbatim text. The closing price was not stated, and the ~+17% figure is derived. Kiplinger's market-cap figures are internally inconsistent ($1.3T vs >$1.4T). Bloomberg's page was blocked.",
+     "source_url": "https://www.kiplinger.com/investing/live/anthropic-ipo-updates-and-commentary",
+     "source_name": "Kiplinger live blog",
+     "published": "2026-11-20T99",
+     "keywords": [
+      "$111.50",
+      "$83",
+      "$114.99",
+      "$97–101"
+     ]
+    },
+    {
+     "title": "Google launches Gemini 4 Neon",
+     "date": "18 Nov",
+     "what": "A new Gemini model priced at $3/$15 per 1M tokens with a 1M-token context window, available in the Gemini API, the Gemini app and Antigravity. Google reports about the same coding scores as Opus 5.5 (FrontierCode 46.2% vs 47.3%) and leads on AutomationBench (56.3%).",
+     "why": "It is 25% cheaper than Opus 5.5 at near-frontier quality, which adds to price pressure on the top models.",
+     "note": "The benchmarks are mostly Google-reported. VentureBeat's table ranks Neon first on the Artificial Analysis index, but its text says Neon placed third. The Google blog post (primary source) was not opened. Open-weight status: none, API only.",
+     "source_url": "https://venturebeat.com/technology/google-launches-gemini-4-neon-with-opus-5-5-level-coding-performance-at-25-lower-api-token-prices",
+     "source_name": "VentureBeat",
+     "published": "2026-11-20T98",
+     "keywords": [
+      "$3/$15",
+      "1M",
+      "46.2%",
+      "47.3%",
+      "56.3%"
+     ]
+    },
+    {
+     "title": "Anthropic released Claude Fable 5.2 and Mythos 5.2",
+     "older": true,
+     "date": "9 Nov",
+     "what": "Both models are priced at $8/$40 per 1M tokens, 20% less than 5.1. Mythos 5.2 is limited to vetted cyber and biomedical organizations. Anthropic also added Claude Meetings, Whiteboards, Sheets and Data tools to Enterprise.",
+     "why": "These are Anthropic's current frontier models. Fable 5.2 scored 41.3% on the Remote Labor Index, against 21.25% for Opus 5.5.",
+     "note": "All details come from secondary reporting (AFP/Kuwait Times, AI Business, OpenTools), not checked on anthropic.com. The '30% faster' claim appears only in AFP. No AI release was found for 19–20 Nov, so this older item fills in.",
+     "source_url": "https://aibusiness.com/generative-ai/anthropic-launches-new-ai-models",
+     "source_name": "AI Business",
+     "published": "2026-11-20T97",
+     "keywords": [
+      "$8/$40",
+      "1M",
+      "20%",
+      "41.3%",
+      "21.25%"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Infoblox confirms data breach via a SharePoint migration vendor",
+     "date": "Date not stated",
+     "what": "Company and customer data was exposed through a third-party SharePoint migration vendor. Reports cite leaked NIOS configuration snapshots.",
+     "why": "NIOS configurations reveal DNS and DHCP network layouts, which are useful for planning targeted attacks on Infoblox customers.",
+     "note": "The event and disclosure dates were not given. This is secondary reporting only (TechRadar via CSA), and Infoblox's own statement was not opened.",
+     "source_url": "https://techradar.com/pro/security/infoblox-confirms-company-and-customer-data-exposed-in-sharepoint-breach",
+     "source_name": "TechRadar",
+     "published": "2026-11-20T99",
+     "keywords": []
+    },
+    {
+     "title": "DPRK 'Trigram' campaign impersonates ~50 AI and Web3 brands",
+     "date": "Date not stated",
+     "what": "Fake job offers and conference invites use ClickFix to trick AI and crypto developers into running the OverLord infostealer.",
+     "why": "Developers at AI companies are now a direct target for credential and wallet theft.",
+     "note": "The campaign dates were not given, and the article was not opened directly (seen via the CSA briefing).",
+     "source_url": "https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html",
+     "source_name": "The Hacker News",
+     "published": "2026-11-20T98",
+     "keywords": []
+    },
+    {
+     "title": "Puppet Server RCE (CVE-2026-115731) added to CISA KEV",
+     "date": "17 Nov",
+     "what": "A report-deserialization flaw lets any host with a signed agent certificate run code on Puppet Server, and it is being actively exploited. The fix is in Puppet Enterprise 2023.8.13, 2025.12.1 and 2026.0.1.",
+     "why": "Puppet controls configuration across entire fleets, so one compromised agent can lead to a compromise of the whole infrastructure.",
+     "note": "Sourced from a DEFCON Level alert via the CSA briefing. The CISA and Perforce primary pages were not opened.",
+     "source_url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261119/",
+     "source_name": "CSA CISO Briefing 19 Nov",
+     "published": "2026-11-20T97",
+     "keywords": [
+      "Puppet Server",
+      "Puppet Enterprise 2023.8"
+     ]
+    },
+    {
+     "title": "Google GTIG finds 'exploit_agent', a patch-to-exploit AI pipeline",
+     "date": "16 Nov",
+     "what": "GTIG recovered a multi-agent framework from an exposed staging server. It diffs patches, writes exploits and runs them without a human in the loop. GTIG also names CAIRN, PentAGI, CyberStrikeAI and HexStrike AI as frameworks seen in live intrusions.",
+     "why": "This is concrete evidence of attackers automating the patch-to-exploit gap, which is the reason disclosure windows are shrinking.",
+     "note": "GTIG reported no success rates, and the operator called it a pilot, so the 'fully autonomous' framing is unconfirmed. Seen via the CSA summary; the GTIG blog was not opened.",
+     "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+     "source_name": "Google Cloud Threat Intelligence",
+     "published": "2026-11-20T96",
+     "keywords": [
+      "HexStrike AI"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Russia launches mass missile attack on Ukraine after Putin vows revenge",
+     "date": "20 Nov (overnight)",
+     "what": "Explosions hit Kyiv around 01:25 local time, with ballistic missiles and Tu-160 bombers involved. Putin had promised retaliation 'far more painful' than the Crimean Bridge strikes, which halted rail traffic again on 19 Nov. The attack came hours after Putin, Trump and Xi signed a 'declaration of peace' in Shenzhen.",
+     "why": "Escalation is happening alongside the US-led talks in Berlin with Zelensky.",
+     "note": "This is a developing story. No missile or drone counts or casualty figures were available at publication.",
+     "source_url": "https://kyivindependent.com/russia-launches-mass-missile-attack-against-ukraine-after-putin-vows-revenge/",
+     "source_name": "Kyiv Independent",
+     "published": "2026-11-20T99",
+     "keywords": [
+      "Crimean Bridge"
+     ]
+    },
+    {
+     "title": "Trump alleges Iranian chemical/biological weapons interest but is 'not rushing'",
+     "date": "18–19 Nov",
+     "what": "Speaking in Shenzhen, Trump said there are 'indications' Iran is looking at chemical and biological weapons, and that 'we wipe them out' if it attacks. He later said he may wait until after the new year to decide. Separately, a projectile hit a tanker near Khasab on 18 Nov (UKMTO). The IEA calls Hormuz 'the largest threat to energy security in history.'",
+     "why": "It sets out a new justification for escalation, but the near-term signal is a pause.",
+     "note": "ABC's sources say the intelligence is unverified. Iran called the allegations 'fraudulent.' The IRGC claims 2 more tankers hit mines on 19 Nov; UKMTO has not confirmed this. No Brent price was found in the sources.",
+     "source_url": "https://abcnews.com/International/live-updates/iran-live-updates-tanker-attacked-strait-hormuz-ukmto/?id=138171071",
+     "source_name": "ABC News live",
+     "published": "2026-11-20T98",
+     "keywords": []
+    },
+    {
+     "title": "Houthi missile damages a tower in Riyadh's financial district",
+     "date": "19 Nov",
+     "what": "Saudi civil defence said a King Abdullah Financial District tower was hit, damaging several floors and nearby buildings, with no injuries. AFP says the 80-floor building houses the sovereign wealth fund's headquarters. The coalition also intercepted 4 ballistic missiles aimed at the south and destroyed a launchpad.",
+     "why": "This is the first confirmed damage to Riyadh's economic core. Reuters reports Saudi Arabia is preparing for the Yemen war to last into 2027.",
+     "note": "The Houthis claim hits on King Khalid Airport as well; Saudi Arabia confirms only the tower. Sources disagree on whether the missile was ballistic or cruise. The PIF link is inferred from 'sovereign wealth fund' (The National says PIF directly).",
+     "source_url": "https://www.cbsnews.com/live-updates/iran-war-us-gulf-retaliation-strikes-strait-of-hormuz/",
+     "source_name": "CBS News live",
+     "published": "2026-11-20T97",
+     "keywords": [
+      "King Abdullah Financial District",
+      "4 ballistic missiles",
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "title": "Yemen's Presidential Leadership Council designates Houthis a terrorist group",
+     "date": "19 Nov",
+     "what": "Yemen's government formally designated the Houthis as terrorists. WHO counts 2,260 dead and 10,519 wounded in Yemen since August, and more than 330,000 people have been displaced.",
+     "why": "The designation closes off negotiation channels and signals a long war.",
+     "note": "The Houthis claim a Saudi strike in Al-Mukha killed or wounded 19 people; Saudi Arabia has not confirmed this.",
+     "source_url": "https://www.aljazeera.com/news/2026/11/19/saudi-led-coalition-intercepts-houthi-missiles-targeting-riyadh-and-south",
+     "source_name": "Al Jazeera",
+     "published": "2026-11-20T96",
+     "keywords": [
+      "2,260 dead",
+      "10,519 wounded",
+      "330,000 people"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Saudi response",
+   "text": "Watch for coalition retaliation on Sanaa after the KAFD hit, and for any Saudi market or PIF statement."
+  },
+  {
+   "title": "Shenzhen declaration",
+   "text": "Watch whether the Putin–Trump–Xi 'declaration of peace' holds up after tonight's strikes, and what comes out of the Berlin talks."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Kiplinger — Anthropic IPO live",
+   "url": "https://www.kiplinger.com/investing/live/anthropic-ipo-updates-and-commentary"
+  },
+  {
+   "name": "VentureBeat — Gemini 4 Neon",
+   "url": "https://venturebeat.com/technology/google-launches-gemini-4-neon-with-opus-5-5-level-coding-performance-at-25-lower-api-token-prices"
+  },
+  {
+   "name": "AI Business — Fable/Mythos 5.2",
+   "url": "https://aibusiness.com/generative-ai/anthropic-launches-new-ai-models"
+  },
+  {
+   "name": "Kuwait Times (AFP) — Anthropic models",
+   "url": "https://kuwaittimes.com/article/53372/business/anthropic-reveals-new-models-ahead-of-wall-st-debut/"
+  },
+  {
+   "name": "CSA CISO Daily Briefing, 19 Nov",
+   "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261119/"
+  },
+  {
+   "name": "Google GTIG",
+   "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
+  },
+  {
+   "name": "TechRadar — Infoblox",
+   "url": "https://techradar.com/pro/security/infoblox-confirms-company-and-customer-data-exposed-in-sharepoint-breach"
+  },
+  {
+   "name": "The Hacker News — Trigram",
+   "url": "https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html"
+  },
+  {
+   "name": "CBS News — Iran war live",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-gulf-retaliation-strikes-strait-of-hormuz/"
+  },
+  {
+   "name": "ABC News — Iran live",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-tanker-attacked-strait-hormuz-ukmto/?id=138171071"
+  },
+  {
+   "name": "Al Jazeera — Riyadh/Houthis",
+   "url": "https://www.aljazeera.com/news/2026/11/19/saudi-led-coalition-intercepts-houthi-missiles-targeting-riyadh-and-south"
+  },
+  {
+   "name": "The National — live, 19 Nov",
+   "url": "https://www.thenationalnews.com/news/mena/2026/11/19/live-iran-war-saudi-riyadh-attack-houthis/"
+  },
+  {
+   "name": "Kyiv Independent — mass missile attack",
+   "url": "https://kyivindependent.com/russia-launches-mass-missile-attack-against-ukraine-after-putin-vows-revenge/"
+  },
+  {
+   "name": "AP/WSLS — Kerch Bridge",
+   "url": "https://www.wsls.com/news/world/2026/11/19/a-third-ukrainian-strike-in-4-days-halts-rail-traffic-on-russias-kerch-bridge"
+  }
+ ],
+ "terms": {
+  "CISA": "The US government agency responsible for cybersecurity.",
+  "ballistic missiles": "Missiles that fly a high, arcing path, very fast on the way down. Hard to intercept, but launches are easy to detect.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy office that collects and shares reports of attacks on ships.",
+  "Brent": "The main world price for crude oil.",
+  "ClickFix": "A scam page that shows a fake error or check and tells you to paste a command, which installs malware.",
+  "Khasab": "A port town in Oman on the Musandam peninsula, next to the Strait of Hormuz.",
+  "Artificial Analysis index": "An independent score that combines several tests to compare how capable AI models are.",
+  "frontier models": "The most capable AI models available at a given time.",
+  "Civil Defence": "The Saudi emergency service that warns the public of danger, including by phone alerts."
+ }
+}

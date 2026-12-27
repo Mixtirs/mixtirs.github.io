@@ -1,0 +1,244 @@
+{
+ "date": "2026-11-15",
+ "date_label": "Sunday, 15 November 2026",
+ "window": "Last 24–48 hours",
+ "summary": "The Houthi campaign against Saudi Arabia has grown from a security problem into an economic one. Major airlines have pushed their Saudi suspensions out by weeks or months, and the US Embassy issued a new security alert on Nov 13.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Google: Gemini 4 Hydrogen",
+     "date": "Date not stated in this briefing",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Google released an agentic model for research, coding and working across codebases, with four reasoning levels. Google says it finishes tasks 2.5× faster than Gemini 3.8 Flash. It's rolling out in Search first, then the API, AI Studio and Antigravity.",
+     "why": "Google is now competing directly on agent speed and cost. The speed figure comes from Google and hasn't been checked independently.",
+     "published": "2026-11-15T99",
+     "keywords": [
+      "Gemini 3.8 Flash",
+      "AI Studio"
+     ]
+    },
+    {
+     "title": "Anthropic: Claude Meetings beta in Google Meet",
+     "date": "Date not stated in this briefing",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Claude can join a Meet call as a visible participant. Afterwards it produces notes, action items, a transcript and whatever it drafted during the call. It's for Team and Enterprise plans. Documents and whiteboards it creates are free until Feb 10, 2027. Organizations using zero data retention, the HIPAA-ready setup or customer-managed keys can't use it yet.",
+     "why": "Anthropic is moving into territory held by Otter, Granola and Fireflies, and it's integrating with those same tools.",
+     "published": "2026-11-15T98",
+     "keywords": []
+    },
+    {
+     "title": "Open weights: Thinking Machines Inkling 2 Small",
+     "date": "Date not stated in this briefing",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "The model has 594B parameters, 17B of them active per token (a mixture-of-experts design). It's released under Apache 2.0 and runs on vLLM, SGLang and Unsloth.",
+     "why": "It's a strong, permissively licensed alternative to Chinese open-weight models.",
+     "published": "2026-11-15T97",
+     "keywords": [
+      "594B parameters",
+      "17B"
+     ]
+    },
+    {
+     "title": "llama.cpp reaches v1.0, and the SGLang Consortium forms",
+     "date": "Date not stated in this briefing",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "llama.cpp committed to a stable API and ABI. NVIDIA, AMD, Intel, Google, Meta and others formed a consortium around the SGLang inference software.",
+     "why": "Local and open-source inference is now mature enough for production use.",
+     "published": "2026-11-15T96",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "North Korea's \"FaceStealer\" deepfake meetings",
+     "date": "Date not stated in this briefing",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "The FBI and the Justice Department tied the BlueNoroff group to more than $400M in crypto theft. Attackers use hijacked accounts to send meeting invites on look-alike domains, show deepfaked webcam footage, then trick victims into running a fake \"audio fix.\"",
+     "why": "An unexpected meeting invite is now a real attack route. Treat any \"fix your audio\" prompt as hostile.",
+     "published": "2026-11-15T99",
+     "keywords": [
+      "$400M",
+      "\"audio fix.\"",
+      "\"fix your audio\""
+     ]
+    },
+    {
+     "title": "SignDrop, an unpatched Windows CLFS zero-day",
+     "date": "Date not stated in this briefing",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "A public exploit lets a standard user gain SYSTEM access and possibly disable endpoint protection (EDR). November's updates don't fix it.",
+     "why": "There's no patch to install yet, so watch your monitoring closely.",
+     "published": "2026-11-15T98",
+     "keywords": []
+    },
+    {
+     "title": "AMD SEV-SNP flaws: Mior (CVE-2026-0462) and Skyfall (CVE-2026-40671)",
+     "date": "Date not stated in this briefing",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Researchers at ETH Zurich and Google broke AMD's protections for confidential virtual machines. Fixes arrive Nov–Dec, but only through OEM BIOS updates.",
+     "why": "Cloud customers can't apply these fixes themselves and have to wait for their providers.",
+     "published": "2026-11-15T97",
+     "keywords": [
+      "ETH Zurich",
+      "OEM BIOS"
+     ]
+    },
+    {
+     "title": "Microsoft 365 global outage (MO1550821)",
+     "date": "Date not stated in this briefing",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "A capacity failure in Exchange Online spread to Outlook, Teams, Copilot and Defender XDR, and recovery took more than 24 hours. Microsoft found no sign of an attack.",
+     "why": "One provider failing can take security tooling down along with email and chat.",
+     "published": "2026-11-15T96",
+     "keywords": [
+      "Exchange Online",
+      "Defender XDR",
+      "24 hours"
+     ]
+    },
+    {
+     "title": "LangChain raises $300M at a $3B valuation",
+     "date": "Date not stated in this briefing",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "CapitalG led the Series C round.",
+     "why": "Investors are still paying for agent tooling.",
+     "published": "2026-11-15T95",
+     "keywords": [
+      "Series C"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthi strikes on Saudi Arabia continue",
+     "date": "Date not stated in this briefing",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Missiles have targeted Riyadh, Abqaiq and the Eastern Province, and falling debris damaged an Aramco building in Riyadh. An Oct 10 strike on Riyadh airport killed 13 people.",
+     "why": "This is the most serious direct threat to Saudi infrastructure since 2019.",
+     "published": "2026-11-15T99",
+     "keywords": [
+      "Eastern Province",
+      "13 people"
+     ]
+    },
+    {
+     "title": "Saudi air travel is badly disrupted",
+     "date": "Date not stated in this briefing",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "KLM has suspended flights until Dec 27, British Airways until Jan 11, 2027, and IndiGo and Akasa until Nov 30. Riyadh airport is only partly open, with some flights moved to Qassim. Jeddah and Dammam are operating with delays.",
+     "why": "This hurts Vision 2030's tourism and aviation goals. If you're travelling, confirm each flight directly with the airline.",
+     "published": "2026-11-15T98",
+     "keywords": [
+      "British Airways",
+      "Vision 2030's"
+     ]
+    },
+    {
+     "title": "New US Embassy security alert",
+     "date": "Nov 13",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Non-emergency US staff have been under ordered departure since Oct 23. The alert warns that filming impact sites or air-defence activity can lead to arrest.",
+     "why": "It's practical guidance for anyone living in or visiting Saudi Arabia.",
+     "published": "2026-11-15T97",
+     "keywords": [
+      "Saudi Arabia"
+     ]
+    },
+    {
+     "title": "War in Yemen",
+     "date": "Date not stated in this briefing",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "The 2022 truce collapsed in July. Since then, the UN counts more than 1,600 dead and about 300,000 displaced, and government forces are trying to retake Sanaa.",
+     "why": "No mediation effort has been reported.",
+     "published": "2026-11-15T96",
+     "keywords": [
+      "1,600 dead"
+     ]
+    },
+    {
+     "title": "Ukraine–Russia",
+     "date": "Date not stated in this briefing",
+     "note": "The original briefing for this day listed its sources for the whole day, not per story: see All sources below.",
+     "what": "Zelenskyy says US negotiators in Abu Dhabi asked whether Ukraine would withdraw from Donbas in exchange for NATO membership. He says there's no formal offer and Ukraine won't withdraw.",
+     "why": "It's the first time NATO membership has come up in the talks. The only concrete progress so far is prisoner exchanges.",
+     "published": "2026-11-15T95",
+     "keywords": [
+      "Abu Dhabi"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Saudi airspace",
+   "text": "Watch for airlines bringing reopening dates forward or pushing them back. That will show how much confidence they have in Saudi air defences."
+  },
+  {
+   "title": "Ukraine talks",
+   "text": "European representatives are expected to join the next round, which could change the Donbas-for-NATO question."
+  }
+ ],
+ "sources": [
+  {
+   "name": "US Embassy alert",
+   "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-november-13-2026/"
+  },
+  {
+   "name": "Al Jazeera – Riyadh attack",
+   "url": "https://www.aljazeera.com/news/2026/11/8/saudi-arabia-intercepts-houthi-missiles-targeting-riyadh-eastern-province"
+  },
+  {
+   "name": "Greek City Times – flight suspensions",
+   "url": "https://greekcitytimes.com/2026/11/13/houthi-attacks-saudi-flight-suspensions-extended"
+  },
+  {
+   "name": "Al Jazeera – Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/11/14/three-killed-in-russia-as-ukraine-claims-us-floated-nato-membership-option"
+  },
+  {
+   "name": "Dataconomy – Claude Meetings",
+   "url": "https://dataconomy.com/2026/11/13/anthropic-brings-claude-meetings-to-google-meet-in-beta"
+  },
+  {
+   "name": "AI Agent Store",
+   "url": "https://aiagentstore.ai/ai-agent-news/this-week"
+  },
+  {
+   "name": "Rio Rundown",
+   "url": "https://riorundown.substack.com/p/ai-news-nov-14-2026-local-ai-ecosystem"
+  },
+  {
+   "name": "CSA CISO Briefing",
+   "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261114/"
+  }
+ ],
+ "terms": {
+  "NATO": "A defence alliance of 32 countries, mostly in Europe and North America. An attack on one is treated as an attack on all.",
+  "Series C": "A company's third major round of investor funding, usually to scale up.",
+  "virtual machine": "A pretend computer running inside a real one. Companies run many on a single powerful server."
+ }
+}

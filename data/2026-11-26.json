@@ -1,0 +1,278 @@
+{
+ "date": "2026-11-26",
+ "date_label": "Thursday, 26 November 2026",
+ "window": "Last 24–48 hours",
+ "summary": "The Houthis have declared Saudi Arabia's Red Sea ports, including Jeddah, to be targets. They hit Jazan port and sent drones at Ras Tanura, and the coalition struck Hodeidah port. In cyber, a Drupal installer flaw found by Anthropic's scanner is being exploited, and CISA's patch deadline is tomorrow.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "PrismML releases Ternary Bonsai 2.5 27B (open weights)",
+     "date": "25 Nov",
+     "what": "This is a version of Qwen3.8-27B with ternary weights. It fits in 5.9 GB instead of about 54 GB and is released under Apache 2.0 on Hugging Face. PrismML reports 75.6% on SWE-bench Verified (up from 60.8%), against 80.6% for the full Qwen model.",
+     "why": "A near-frontier coding agent can now run on a laptop or phone.",
+     "note": "The benchmark figures come from The Decoder's report. The PrismML release page was not opened.",
+     "source_url": "https://the-decoder.com/prismml-squeezes-an-agent-based-coding-model-with-27-billion-parameters-into-5-9-gb/",
+     "source_name": "The Decoder",
+     "published": "2026-11-26T99",
+     "keywords": [
+      "27B",
+      "5.9 GB",
+      "54 GB",
+      "75.6%",
+      "60.8%"
+     ]
+    },
+    {
+     "title": "Anthropic marks MCP's second anniversary: Tasks GA, Skills over MCP beta",
+     "date": "24 Nov",
+     "what": "MCP SDK downloads top 700M a month and Claude has more than 10,000 connectors. Tasks and Elicitation are now generally available, and Skills over MCP is in public beta. File uploads to MCP servers are listed as coming soon.",
+     "why": "MCP is becoming the standard layer for long-running autonomous agents.",
+     "source_url": "https://the-decoder.com/anthropic-tops-700-million-monthly-mcp-sdk-downloads-and-expands-the-protocol-for-more-autonomous-ai-agents/",
+     "source_name": "The Decoder",
+     "published": "2026-11-26T98",
+     "keywords": [
+      "700M"
+     ]
+    },
+    {
+     "title": "Claude artifacts can now be installed as desktop apps",
+     "date": "24 Nov",
+     "what": "A beta 'Install as App' option turns artifacts into Mac and Windows apps with notifications and a menu-bar item. It is on by default for Team plans, while Enterprise admins must enable it. Each app's requests use monthly credits.",
+     "why": "Anthropic is pushing Claude from a chat window into a platform for building apps.",
+     "source_url": "https://siliconangle.com/2026/11/24/anthropic-is-trying-to-kill-traditional-desktop-apps-with-claude-generated-desktop-apps/",
+     "source_name": "SiliconANGLE",
+     "published": "2026-11-26T97",
+     "keywords": []
+    },
+    {
+     "title": "OpenAI preprint claims matrix-multiplication exponent of 9/4",
+     "date": "24 Nov",
+     "what": "OpenAI posted a preprint claiming an exponent ω = 9/4 for matrix multiplication.",
+     "why": "If it holds up, this would be a landmark AI-assisted maths result, following Anthropic's recent proof claims.",
+     "note": "Only digest coverage was available (The Neuron). The preprint was not opened, and the result is not independently validated.",
+     "source_url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/",
+     "source_name": "The Neuron",
+     "published": "2026-11-26T96",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Drupal installer RCE CVE-2026-132165 exploited; found by Anthropic's scanner",
+     "date": "Exploited from 19 Nov · KEV 24 Nov",
+     "what": "The flaw is in install.php (SA-core-2026-017). It is fixed in Drupal 10.6.22, 11.3.22 and 11.4.13, and end-of-life branches get no patch. Drupal says exploitation began on 19 Nov. CISA has set 27 Nov as the federal deadline.",
+     "why": "This is an unauthenticated takeover of a widely used CMS. Patch the site, or block /core/install.php.",
+     "note": "SecurityWeek says no public attack details exist beyond Drupal's advisory. CVSS 9.8 (THN) and Drupal's 20/25 score are on different scales.",
+     "source_url": "https://www.helpnetsecurity.com/2026/11/25/drupal-installer-rce-cve-2026-132165-exploited/",
+     "source_name": "Help Net Security",
+     "published": "2026-11-26T99",
+     "keywords": [
+      "Drupal 10.6"
+     ]
+    },
+    {
+     "title": "Palo Alto patches 'Fragnesia' root flaw used in firewall attacks",
+     "date": "24 Nov",
+     "what": "CVE-2026-46300, a Linux kernel flaw, was chained after PHP2Shell (CVE-2026-109618) to get root on PAN-OS. The attacks were AI-assisted and compromised 25 servers.",
+     "why": "Any PAN-OS management interface exposed to the internet needs the new hotfix builds.",
+     "source_url": "https://www.securityweek.com/palo-alto-networks-patches-fragnesia-flaw-used-to-root-firewalls/",
+     "source_name": "SecurityWeek",
+     "published": "2026-11-26T98",
+     "keywords": [
+      "CVE-2026-46300",
+      "CVE-2026-109618",
+      "25 servers"
+     ]
+    },
+    {
+     "title": "US Treasury's FinCEN discloses intrusion",
+     "date": "Disclosed 24 Nov",
+     "what": "FinCEN reported unauthorized access to a limited subset of its systems and took some systems offline. BSA filing deadlines have been extended to 30 Dec.",
+     "why": "A financial-intelligence agency that holds sensitive suspicious-activity data has been breached.",
+     "note": "The attacker, the method and the scope have not been disclosed.",
+     "source_url": "https://thehackernews.com/",
+     "source_name": "The Hacker News",
+     "published": "2026-11-26T97",
+     "keywords": []
+    },
+    {
+     "title": "Hex.pm RCE hit six production servers",
+     "date": "23 Nov",
+     "what": "A CVSS 10.0 bug that had existed since 2016 in the Elixir/Erlang package registry was exploited. It was patched within about 15 minutes. No packages were altered, all sessions were revoked and the signing keys were rotated.",
+     "why": "Another attack on the package supply chain. Exposure of account data has not been ruled out.",
+     "note": "No CVE was given in the text that was read.",
+     "source_url": "https://thehackernews.com/",
+     "source_name": "The Hacker News",
+     "published": "2026-11-26T96",
+     "keywords": [
+      "CVSS 10.0",
+      "15 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthis declare Saudi Red Sea ports targets; Jazan hit, Jeddah drone downed",
+     "date": "25 Nov",
+     "what": "Saree said Jeddah and all Saudi Red Sea ports are targets and told shippers to leave. A projectile caused minor damage at Jazan port. A drone near Jeddah Islamic Port and two ballistic missiles fired at Riyadh were intercepted.",
+     "why": "Saudi Arabia's Red Sea export bypass is now directly threatened.",
+     "note": "The Houthis claim damage at Jeddah. The coalition reports only an interception.",
+     "source_url": "https://www.aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate",
+     "source_name": "Al Jazeera",
+     "published": "2026-11-26T99",
+     "keywords": [
+      "Saudi Red Sea",
+      "Jeddah Islamic Port",
+      "Arabia's Red Sea"
+     ]
+    },
+    {
+     "title": "Ukraine hits Samara refineries and Savasleyka airbase; Poland plans no-fly zone",
+     "date": "24–25 Nov",
+     "what": "Ukraine claims hits on MiG-31s and Su-34s and on two Samara refineries. Russia says it downed more than 145 drones and one person was killed. Putin says retaliation is 'inevitable', and Poland plans a no-fly zone on its border.",
+     "why": "The energy war is escalating while Trump presses for a deal by January.",
+     "note": "The aircraft and refinery claims come from Ukraine and from AI-written aggregators, and are not independently confirmed.",
+     "source_url": "https://conflict-tracker.com/conflicts/russia-ukraine",
+     "source_name": "Conflict Tracker",
+     "published": "2026-11-26T98",
+     "keywords": [
+      "145 drones"
+     ]
+    },
+    {
+     "title": "Ras Tanura targeted; coalition strikes Hodeidah port",
+     "date": "25 Nov",
+     "what": "The coalition downed four drones over Ras Tanura, where fragments fell and there were no casualties. It struck Hodeidah port, which handles about 90% of Yemen's imports, plus targets in Saada and Amran.",
+     "why": "Both sides are now hitting each other's key energy and trade infrastructure.",
+     "note": "The Houthis say the refinery caught fire, which is not confirmed. Strike counts conflict: 654 (Yemeni government) vs 105 (Houthis).",
+     "source_url": "https://gulfnews.com/world/mena/middle-east-conflict-trump-says-iran-war-funded-through-january-amid-saudi-yemen-escalation-1.500759977",
+     "source_name": "Gulf News",
+     "published": "2026-11-26T97",
+     "keywords": [
+      "Ras Tanura",
+      "90%"
+     ]
+    },
+    {
+     "title": "Hormuz: 3 ships struck; Trump says war 'funded' through January",
+     "date": "23–25 Nov",
+     "what": "UKMTO says projectiles struck three vessels, and all crews are safe. Iran says one or more tankers hit mines. Trump says the war is funded until late January and that regime change was never a goal. At the UN, Iran alleged that US AI targeting used Maven and Claude.",
+     "why": "Shipping risk in Hormuz continues, with no exit in sight before the new year.",
+     "note": "Iranian claims of mine hits range from one tanker to 'several', and none are confirmed. The AI-targeting claim is Iran's alone.",
+     "source_url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648",
+     "source_name": "ABC News",
+     "published": "2026-11-26T96",
+     "keywords": [
+      "US AI"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Jeddah",
+   "text": "Watch whether shipping lines pull out of Saudi Red Sea ports after the Houthi warning."
+  },
+  {
+   "title": "Drupal",
+   "text": "The CISA deadline is 27 Nov, so expect mass-exploitation reports."
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Decoder — PrismML Bonsai 2.5",
+   "url": "https://the-decoder.com/prismml-squeezes-an-agent-based-coding-model-with-27-billion-parameters-into-5-9-gb/"
+  },
+  {
+   "name": "The Decoder — MCP anniversary",
+   "url": "https://the-decoder.com/anthropic-tops-700-million-monthly-mcp-sdk-downloads-and-expands-the-protocol-for-more-autonomous-ai-agents/"
+  },
+  {
+   "name": "SiliconANGLE — Claude desktop apps",
+   "url": "https://siliconangle.com/2026/11/24/anthropic-is-trying-to-kill-traditional-desktop-apps-with-claude-generated-desktop-apps/"
+  },
+  {
+   "name": "The Neuron — 25 Nov digest",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/"
+  },
+  {
+   "name": "Help Net Security — Drupal",
+   "url": "https://www.helpnetsecurity.com/2026/11/25/drupal-installer-rce-cve-2026-132165-exploited/"
+  },
+  {
+   "name": "SecurityWeek — Drupal",
+   "url": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/"
+  },
+  {
+   "name": "SecurityWeek — Fragnesia",
+   "url": "https://www.securityweek.com/palo-alto-networks-patches-fragnesia-flaw-used-to-root-firewalls/"
+  },
+  {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/"
+  },
+  {
+   "name": "Al Jazeera — Red Sea ports",
+   "url": "https://www.aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate"
+  },
+  {
+   "name": "Gulf News — live",
+   "url": "https://gulfnews.com/world/mena/middle-east-conflict-trump-says-iran-war-funded-through-january-amid-saudi-yemen-escalation-1.500759977"
+  },
+  {
+   "name": "The National — live",
+   "url": "https://www.thenationalnews.com/news/mena/2026/11/25/live-iran-war-saudi-arabia-hodeidah-port/"
+  },
+  {
+   "name": "ABC News — Iran live",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+  },
+  {
+   "name": "CBS News — Iran war",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-military-ai-weapons-oil/"
+  },
+  {
+   "name": "Conflict Tracker — Russia–Ukraine",
+   "url": "https://conflict-tracker.com/conflicts/russia-ukraine"
+  },
+  {
+   "name": "The Boston Report — 25 Nov",
+   "url": "https://thebostonreport.com/2026/11/25/evening-briefing-november-25-2026"
+  }
+ ],
+ "terms": {
+  "CISA": "The US government agency responsible for cybersecurity.",
+  "ballistic missiles": "Missiles that fly a high, arcing path, very fast on the way down. Hard to intercept, but launches are easy to detect.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "holds": "A senator can place a \"hold\" to delay a decision, such as an arms sale, while asking questions.",
+  "root": "Full administrator control of a system: the attacker can do anything.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy office that collects and shares reports of attacks on ships.",
+  "Preprint": "A research paper shared before other experts have checked it.",
+  "signing key": "A secret key that proves a software package really comes from its maker.",
+  "Drupal": "Free software used to build and run websites, popular with governments and universities."
+ }
+}

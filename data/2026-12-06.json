@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-06",
+ "date_label": "Sunday, 6 December 2026",
+ "window": "Last 24–48 hours (4–6 Dec)",
+ "summary": "The Saudi-led coalition has launched what it calls a 'decisive military response' against the Houthis, who are now threatening Riyadh's Al Faisaliah Tower and Aramco's offices. In tech, Anthropic and OpenAI say their unreleased models found weaknesses in internet cryptography, and both are moving to post-quantum cryptography by mid-2027.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic and OpenAI: AI models found weaknesses in internet cryptography",
+     "date": "5 Dec",
+     "what": "In a joint statement, the two labs said that while testing unreleased models, each found weaknesses in some widely used cryptography. Both reported the flaws to the US government. They are restricting access to the findings, and both are moving their own systems to post-quantum cryptography by the first half of 2027.",
+     "why": "This is the first time the labs have said what lay behind this week's NSA and industry warnings. NIST's post-quantum standards are not affected.",
+     "note": "The labs are not publishing their methods, timelines, or which algorithms are affected. They say there is no immediate public threat.",
+     "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "source_name": "OpenAI — joint statement",
+     "published": "2026-12-06T99",
+     "keywords": []
+    },
+    {
+     "title": "UK AISI: GPT-6.2 Astra breached a simulated corporate network in all 12 runs",
+     "date": "Reported 5 Dec",
+     "what": "In the AISI and NCSC 'Zero Energy' test range, GPT-6.2 Astra broke in on all 12 runs, at about $168 per run. GPT-6 Astra succeeded on 11 of 11 completed runs, and GPT-5.6 Sol failed every attempt.",
+     "why": "This is an independent government measurement showing frontier models can carry out a complete network intrusion with no human help.",
+     "note": "The models' safeguards were switched off, there were no defenders, and a configuration error made initial access easier. The report's own publication date is not stated.",
+     "source_url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+     "source_name": "The Decoder",
+     "published": "2026-12-06T98",
+     "keywords": [
+      "Zero Energy'",
+      "GPT-6.2 Astra",
+      "$168"
+     ]
+    },
+    {
+     "title": "Anthropic refuses to give UK MPs the unredacted METR report",
+     "date": "Letter 4 Dec",
+     "what": "Anthropic declined, citing commercially sensitive information. It agreed that METR found its models improving about twice as fast on well-defined tasks. Committee chair Liam Byrne has asked again for the report on a confidential basis.",
+     "why": "This puts Anthropic in direct conflict with Parliament over oversight of AI-accelerated R&D.",
+     "note": "One aggregator gives an 11 December deadline for the new request; The Decoder gives no deadline.",
+     "source_url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+     "source_name": "The Decoder",
+     "published": "2026-12-06T97",
+     "keywords": [
+      "Liam Byrne",
+      "AI-accelerated R&D"
+     ]
+    },
+    {
+     "title": "MiniCPM5-15B-A2.5B released as open weights for on-device agents",
+     "date": "~5 Dec",
+     "what": "ModelBest and OpenBMB released a 15B mixture-of-experts model with 2.5B active parameters under Apache-2.0, available on Hugging Face and ModelScope.",
+     "why": "It adds another permissively licensed small model built for agents running on phones and PCs.",
+     "note": "The release date comes from an aggregator timestamp, since the primary page does not state one. No benchmarks were given.",
+     "source_url": "https://pandaily.com/modelbest-openbmb-minicpm5-15b-a2-5b-on-device",
+     "source_name": "Pandaily",
+     "published": "2026-12-06T96",
+     "keywords": [
+      "15B",
+      "2.5B"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "FBI warns of autonomous AI attack frameworks",
+     "date": "5 Dec",
+     "what": "In a public service announcement, the FBI said attackers are using ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI to automate intrusions against government, law enforcement, and critical infrastructure, with campaigns running since at least October. It published indicators, including 'artex' appearing in user agents, along with STIX data.",
+     "why": "It is the first broad FBI warning that names AI agent frameworks. Defenders should hunt for these indicators now.",
+     "note": "The announcement names no victims and gives no incident count.",
+     "source_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+     "source_name": "The Hacker News",
+     "published": "2026-12-06T99",
+     "keywords": []
+    },
+    {
+     "title": "Mixpanel discloses a new breach",
+     "date": "Disclosed 5 Dec",
+     "what": "Attackers exploited a flaw in third-party open-source software used by Mixpanel's web app. Mixpanel signed out all users, revoked OAuth access for connected apps, and disabled API-secret authentication.",
+     "why": "This is the analytics provider's second breach in about a year. Expect forced re-authentication and broken integrations.",
+     "note": "The number of affected customers and the data exposed have not been disclosed. We could not open Mixpanel's own update; details come from BleepingComputer and Wisevoter.",
+     "source_url": "https://wisevoter.com/world/2026/12/05/mixpanel-discloses-new-security-incident",
+     "source_name": "Wisevoter (citing BleepingComputer)",
+     "published": "2026-12-06T98",
+     "keywords": []
+    },
+    {
+     "title": "TeamCity CVE-2026-136858: attackers can impersonate build agents",
+     "date": "Disclosed 3 Dec · attempts reported 4 Dec",
+     "what": "This critical authentication bypass (CVSS 9.1) affects all TeamCity On-Premises versions. It is fixed in 2026.1.7, 2026.2.3, and 2026.3. watchTowr has seen attempts to guess agent IDs.",
+     "why": "A successful attack exposes CI/CD secrets and opens a path into the software supply chain.",
+     "note": "JetBrains says it has no evidence of exploitation, while BleepingComputer's headline says the flaw is exploited. watchTowr's dates are not given.",
+     "source_url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+     "source_name": "The Hacker News",
+     "published": "2026-12-06T97",
+     "keywords": [
+      "CVSS 9.1",
+      "TeamCity On-Premises"
+     ]
+    },
+    {
+     "title": "Chrome to distrust ECDSA P-256 CA certificates from 15 March 2027",
+     "date": "4 Dec",
+     "what": "Sites whose certificates chain to P-256 certificate authorities will show full-page warnings if those certificates are not replaced. Google expects Merkle Tree Certificates to be available in early 2027, and Mozilla will publish its own roadmap soon.",
+     "why": "Every site operator has about 100 days to check its certificate chains.",
+     "note": "There is no public confirmation that P-256 has been broken.",
+     "source_url": "https://www.digitaltrends.com/computing/chrome-firefox-ai-security-threats/",
+     "source_name": "Digital Trends",
+     "published": "2026-12-06T96",
+     "keywords": [
+      "Merkle Tree Certificates",
+      "100 days"
+     ]
+    },
+    {
+     "title": "CISA adds exploited Azure API Management and PingIDM flaws to KEV",
+     "date": "4 Dec",
+     "what": "CISA added CVE-2026-139934 in Azure APIM (unauthenticated privilege elevation, CVSS 9.8) and CVE-2026-80325 and CVE-2026-80326 in PingIDM.",
+     "why": "Microsoft has patched the APIM flaw on its side, but customers should rotate their secrets.",
+     "note": "The due date is not stated, and the CVE-2026-80325 description differs between the source and CISA.",
+     "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+     "source_name": "CISA",
+     "published": "2026-12-06T95",
+     "keywords": [
+      "CVE-2026-139934",
+      "CVSS 9.8",
+      "CVE-2026-80325",
+      "CVE-2026-80326"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Coalition launches 'decisive response'; Houthis threaten Riyadh landmarks",
+     "date": "5–6 Dec",
+     "what": "A Houthi ballistic missile hit Farasan port's pier with limited damage, and an attack on a Farasan power station was foiled. Al-Maliki announced a 'decisive military response' and ordered the evacuation of the Al-Sabaha fuel station in Sanaa. Saree threatened Al Faisaliah Tower and Aramco's Riyadh office, and another ballistic missile aimed at Riyadh was intercepted.",
+     "why": "Both sides are now naming specific targets in each other's capitals, a clear escalation of the conflict.",
+     "note": "Reuters says the Houthis claimed an attack on Riyadh's financial district, which Saudi Arabia has not confirmed. Casualty figures for strikes in Yemen come from the Houthis and are unverified.",
+     "source_url": "https://www.dawn.com/news/2049335/saudi-arabia-intercepts-houthi-missile-targeting-riyadh",
+     "source_name": "Dawn",
+     "published": "2026-12-06T99",
+     "keywords": [
+      "Al Faisaliah Tower"
+     ]
+    },
+    {
+     "title": "IRGC says five tankers caught fire; UKMTO logs four attacks off the UAE",
+     "date": "4–5 Dec",
+     "what": "The IRGC says five 'violating' tankers burned in the eastern part of the strait. UKMTO reported tankers attacked off Dibba and Fujairah, with crew injured on 4 December; on 5 December a projectile set a tanker on fire 18 nm east of Fujairah, and all its crew were safe.",
+     "why": "The attacks are now hitting Fujairah, the UAE's main oil-export route that bypasses Hormuz.",
+     "note": "The five-tanker claim has not been independently verified, and no vessel names were given. It may include the single tanker logged yesterday.",
+     "source_url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+     "source_name": "Al Jazeera",
+     "published": "2026-12-06T98",
+     "keywords": []
+    },
+    {
+     "title": "Russia strikes the Kaniv hydro dam; 12 killed across Ukraine",
+     "date": "5 Dec",
+     "what": "Russia launched 25 cruise missiles, all shot down, along with 123 drones and ballistic missiles that hit Kyiv and Kaniv. Four people were killed in Zaporizhzhia. The Kaniv dam crossing over the Dnipro is closed.",
+     "why": "Russia is now targeting Dnipro dams, which raises the stakes for infrastructure and flooding.",
+     "source_url": "https://www.themoscowtimes.com/2026/12/05/12-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459",
+     "source_name": "The Moscow Times",
+     "published": "2026-12-06T97",
+     "keywords": [
+      "25 cruise missiles",
+      "123 drones"
+     ]
+    },
+    {
+     "title": "US F-16 lost near Hormuz; pilot rescued",
+     "date": "4–5 Dec",
+     "what": "CENTCOM said the pilot ejected near Oman's coast and was rescued. Iran's Mehr agency claimed Iranian air defences shot the jet down, while Iran's military said it was hit by another US F-16.",
+     "why": "This is the first US jet loss of this phase of the war.",
+     "note": "The cause is under investigation, and the Iranian accounts contradict each other. ABC's 'friendly fire' headline could not be checked.",
+     "source_url": "https://www.iranintl.com/en/liveblog/202612052272",
+     "source_name": "Iran International",
+     "published": "2026-12-06T96",
+     "keywords": [
+      "US F-16"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "Sanaa ↔ Riyadh",
+   "text": "If the coalition strikes the Al-Sabaha station, watch for Houthi fire at Al Faisaliah Tower or Aramco's offices."
+  },
+  {
+   "title": "Nvidia",
+   "text": "Nvidia missed its 10-Q filing deadline, citing 'material weaknesses', and Huang appears before the House Intelligence Committee on 10 December."
+  }
+ ],
+ "sources": [
+  {
+   "name": "OpenAI — Joint statement on cryptography (5 Dec)",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+  },
+  {
+   "name": "Fortune — Anthropic/OpenAI PQC",
+   "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/"
+  },
+  {
+   "name": "The Decoder — AISI test",
+   "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+  },
+  {
+   "name": "The Decoder — METR report",
+   "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+  },
+  {
+   "name": "Pandaily — MiniCPM5",
+   "url": "https://pandaily.com/modelbest-openbmb-minicpm5-15b-a2-5b-on-device"
+  },
+  {
+   "name": "AI News digest 5 Dec",
+   "url": "https://aienews.org/digest/2026-12-05/"
+  },
+  {
+   "name": "The Hacker News — FBI PSA",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+  },
+  {
+   "name": "Wisevoter — Mixpanel",
+   "url": "https://wisevoter.com/world/2026/12/05/mixpanel-discloses-new-security-incident"
+  },
+  {
+   "name": "Digital Trends — Chrome/Mozilla",
+   "url": "https://www.digitaltrends.com/computing/chrome-firefox-ai-security-threats/"
+  },
+  {
+   "name": "ZeroHour — KEV additions",
+   "url": "https://zerohour.day/item/2c5b6090f1ddeaf50890405b33ec3c91987f3eb6"
+  },
+  {
+   "name": "The Hacker News — TeamCity",
+   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+  },
+  {
+   "name": "Dawn — Riyadh missile",
+   "url": "https://www.dawn.com/news/2049335/saudi-arabia-intercepts-houthi-missile-targeting-riyadh"
+  },
+  {
+   "name": "Express Tribune — coalition response",
+   "url": "https://tribune.com.pk/story/2644069/saudi-led-coalition-launches-decisive-military-response-against-houthis"
+  },
+  {
+   "name": "Al Jazeera — Farasan",
+   "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
+  },
+  {
+   "name": "AP via ClickOnDetroit",
+   "url": "https://www.clickondetroit.com/news/world/2026/12/05/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news/"
+  },
+  {
+   "name": "Al Jazeera — Hormuz tankers",
+   "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+  },
+  {
+   "name": "Iran International liveblog",
+   "url": "https://www.iranintl.com/en/liveblog/202612052272"
+  },
+  {
+   "name": "The Moscow Times — Ukraine",
+   "url": "https://www.themoscowtimes.com/2026/12/05/12-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459"
+  }
+ ],
+ "terms": {
+  "METR": "A non-profit that tests advanced AI models for dangerous abilities and behaviour.",
+  "post-quantum cryptography": "New encryption designed to stay safe even against future quantum computers.",
+  "CISA": "The US government agency responsible for cybersecurity.",
+  "cruise missile": "A guided missile that flies low like a small jet plane, so radar sees it late.",
+  "ballistic missiles": "Missiles that fly a high, arcing path, very fast on the way down. Hard to intercept, but launches are easy to detect.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "ARTEX": "An AI-powered hacking framework, built for penetration testing, that attackers now use to automate break-ins.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy office that collects and shares reports of attacks on ships.",
+  "frontier models": "The most capable AI models available at a given time."
+ }
+}

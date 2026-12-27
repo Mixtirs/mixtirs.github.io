@@ -1,0 +1,287 @@
+{
+ "date": "2026-11-29",
+ "date_label": "Sunday, 29 November 2026",
+ "window": "Last 24–48 hours (27–29 Nov)",
+ "summary": "Houthi fire on Saudi Arabia kept up on 28 Nov: a cruise missile aimed at Riyadh and a ballistic missile at Al-Shuqaiq were intercepted, and the Houthis claimed hits on Riyadh's airport and a gas plant. In AI, OpenAI countersued Apple and UK MPs are pressing Anthropic for an unredacted METR safety report.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "OpenAI countersues Apple",
+     "date": "27–28 Nov",
+     "what": "OpenAI alleges Apple stole trade secrets, pressured suppliers not to work with OpenAI as it moved into hardware, and used broad employment restraints to keep engineers away. Apple called it \"a transparent attempt to distract\".",
+     "why": "The Apple–OpenAI split is now two-sided litigation, and it could slow OpenAI's device plans.",
+     "note": "The court and filing date are not stated. One secondary report puts the filing on Friday 27 Nov.",
+     "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+     "source_name": "TechCrunch",
+     "published": "2026-11-29T99",
+     "keywords": [
+      "\"a transparent attempt to distract\""
+     ]
+    },
+    {
+     "title": "UK MPs demand Anthropic's unredacted METR report",
+     "date": "Letter 27 Nov",
+     "what": "Commons business committee chair Liam Byrne wants the full 5 Nov METR report on AI R&D acceleration at Anthropic by 4 Dec. The report flagged a substantial risk of a 1.3–3x speed-up.",
+     "why": "This is the first parliamentary push to see redacted frontier-lab safety evidence.",
+     "source_url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+     "source_name": "The Decoder",
+     "published": "2026-11-29T98",
+     "keywords": [
+      "Liam Byrne",
+      "AI R&D"
+     ]
+    },
+    {
+     "title": "Ant Group open-sources LingSante-3.1-flash (medical)",
+     "date": "28 Nov (reported)",
+     "what": "A 560B/25B-active MoE model with 1M context under the MIT licence. It is reported first among open models on the InclusionMed benchmark.",
+     "why": "This is a large open-weight model for a specific domain from China.",
+     "note": "We could not open the primary article. Specs come from a digest excerpt. The Opper tracker dates the release to 22 Nov.",
+     "source_url": "https://aienews.org/digest/2026-11-28/",
+     "source_name": "AI News Digest (MarkTechPost)",
+     "published": "2026-11-29T97",
+     "keywords": [
+      "560B",
+      "25B",
+      "1M"
+     ]
+    },
+    {
+     "title": "Anthropic denies training Claude to sabotage work",
+     "date": "28 Nov",
+     "what": "Anthropic's Edwin Arbus said some reports reflect \"overcaution\" on long tasks. He called a hidden safeguard used briefly at the June Fable 5 launch \"a mistake\".",
+     "why": "Trust in agent reliability is now a public issue for the newly listed company.",
+     "note": "The article does not name who originally made the sabotage claim.",
+     "source_url": "https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work/",
+     "source_name": "Unite.AI",
+     "published": "2026-11-29T96",
+     "keywords": [
+      "\"overcaution\"",
+      "\"a mistake\""
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "AI agents on the Cairn framework exploit a medical-imaging zero-day",
+     "date": "Reported 28 Nov",
+     "what": "Amazon reportedly saw 25 autonomous operations against 19+ organisations, with 10+ breaches. Agents went from reconnaissance to file write in about 11 minutes, and prompts were in Chinese.",
+     "why": "This is another case of AI agents finding and exploiting zero-days with little human help.",
+     "note": "There is no primary Amazon source, and no CVE or product is named. Similar to the logged MONAI Label case (21 Nov), and it may be the same incident.",
+     "source_url": "https://wisevoter.com/world/2026/11/28/ai-agents-exploit-zero-day-cairn-campaign",
+     "source_name": "Wisevoter",
+     "published": "2026-11-29T99",
+     "keywords": [
+      "19+ organisations",
+      "11 minutes",
+      "zero-day"
+     ]
+    },
+    {
+     "title": "College Board hit by cyberattack",
+     "date": "Statement 28 Nov",
+     "what": "New account creation and the CSS Profile financial-aid form are offline. College Board's preliminary view is that \"sophisticated AI tools\" were used. A \"small subset\" of users was affected.",
+     "why": "The outage hits students in the middle of application season.",
+     "note": "The attack date and the data exposed are not stated. This is secondary reporting that cites CBS.",
+     "source_url": "https://wisevoter.com/world/us/2026/11/28/college-board-cyberattack-disrupts-student-registration",
+     "source_name": "Wisevoter",
+     "published": "2026-11-29T98",
+     "keywords": [
+      "\"sophisticated AI tools\"",
+      "\"small subset\""
+     ]
+    },
+    {
+     "title": "India's DIGIT e-gov platform: critical SQL injection",
+     "date": "27 Nov",
+     "what": "CVE-2026-136706 (CVSS 9.3) is an unauthenticated SQL injection in the access-control service. CERT-In issued advisory CIVN-2026-0570, and v2.9.3 fixes it.",
+     "why": "The platform runs every Indian state and 20,000+ local bodies, and 9 other countries use it.",
+     "source_url": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449",
+     "source_name": "The Register",
+     "published": "2026-11-29T97",
+     "keywords": [
+      "CVE-2026-136706",
+      "CVSS 9.3"
+     ]
+    },
+    {
+     "title": "Microsoft names six state actors using ARTEX",
+     "date": "25 Nov",
+     "what": "The actors are Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon and Salt Typhoon. One Storm-0940 spray made more than 151,000 failed sign-ins, peaking at 2,900 a minute. ThreatBook now sells \"ARTEX Pro\".",
+     "why": "China- and North Korea-linked actors now use agentic pentest tools routinely.",
+     "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+     "source_name": "Microsoft Security Blog",
+     "published": "2026-11-29T96",
+     "keywords": [
+      "Onyx Sleet",
+      "Pearl Sleet",
+      "\"ARTEX Pro\""
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthis target Riyadh and the south; intercepts continue",
+     "date": "28 Nov",
+     "what": "A cruise missile aimed at Riyadh and a ballistic missile aimed at Al-Shuqaiq were intercepted. The Houthis claimed hits on King Khalid Airport, the Hawiyah gas plant and southern power stations. The coalition hit Houthi \"vital resources\" that evening.",
+     "why": "Strikes on energy and aviation targets are spreading across the Kingdom.",
+     "note": "Saudi Arabia has not confirmed the Houthi claims. Sources give 27 or 28 Nov for the Riyadh intercept, and Critical Threats reports 3 ballistic missiles in the south.",
+     "source_url": "https://www.jpost.com/middle-east/article-916404",
+     "source_name": "Jerusalem Post (Reuters)",
+     "published": "2026-11-29T99",
+     "keywords": [
+      "King Khalid Airport",
+      "\"vital resources\""
+     ]
+    },
+    {
+     "title": "Iran: tanker and mine claims; Hormuz traffic down",
+     "date": "27–28 Nov",
+     "what": "The IRGC claims a tanker hit a mine at Khasab. Iran's navy claims it retook two US-seized tankers, and the US military dismissed the claims. Kpler counts 147 Hormuz transits a week, down from 217. Iran warned Iraq not to become a \"tool of Trump\".",
+     "why": "Shipping through Hormuz keeps falling, which keeps Gulf exports and oil prices under pressure.",
+     "note": "The mine and tanker claims are unverified. Khaleej Times reports a \"latest\" drone attack on Kuwait on 28 Nov but gives no details.",
+     "source_url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+     "source_name": "CBS News",
+     "published": "2026-11-29T98",
+     "keywords": [
+      "\"tool of Trump\""
+     ]
+    },
+    {
+     "title": "Saudi strikes on Sanaa and al-Bayda",
+     "date": "27–28 Nov",
+     "what": "The Houthis say a strike on Sanaa's Bir Abu Shamlah area wounded 13 and damaged 8 homes. Communications sites near al-Bayda and Mukayras were also hit.",
+     "why": "The coalition is targeting Houthi command links as a Houthi push into Abyan threatens Aden.",
+     "note": "Casualty figures come only from Houthi sources. Saudi Arabia has not commented.",
+     "source_url": "https://www.criticalthreats.org/analysis/iran-update-november-28-2026",
+     "source_name": "Critical Threats",
+     "published": "2026-11-29T97",
+     "keywords": [
+      "Sanaa's Bir Abu Shamlah"
+     ]
+    },
+    {
+     "title": "Ukraine: 162 Russian drones overnight; Nizhyn toll 3",
+     "date": "27–28 Nov",
+     "what": "141 of the 162 drones were downed. Ukraine says it hit an Iskander-fuel plant in Tula.",
+     "why": "Strikes on both sides continue while diplomacy stalls.",
+     "note": "The Tula damage and Ukrainian loss figures are unverified. We read only one source.",
+     "source_url": "https://thechrissampson.substack.com/p/ukraine-daily-november-28-2026-russia",
+     "source_name": "Ukraine Daily (Substack)",
+     "published": "2026-11-29T96",
+     "keywords": [
+      "162 drones"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [],
+   "empty_message": "This section wasn't part of the briefing yet."
+  }
+ ],
+ "radar": [
+  {
+   "title": "OPEC+ (29 Nov)",
+   "text": "The meeting is today, with Brent near $95. Reports for 27 Nov range from about $95 to above $97."
+  },
+  {
+   "title": "Anthropic deadlines",
+   "text": "The METR report is due to MPs on 4 Dec, and the ANT share unlock is reported for 15 Dec."
+  }
+ ],
+ "sources": [
+  {
+   "name": "TechCrunch — OpenAI countersuit",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+  },
+  {
+   "name": "The Decoder — METR report",
+   "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+  },
+  {
+   "name": "Unite.AI — sabotage denial",
+   "url": "https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work/"
+  },
+  {
+   "name": "AI News Digest, 28 Nov",
+   "url": "https://aienews.org/digest/2026-11-28/"
+  },
+  {
+   "name": "Wisevoter — College Board",
+   "url": "https://wisevoter.com/world/us/2026/11/28/college-board-cyberattack-disrupts-student-registration"
+  },
+  {
+   "name": "Wisevoter — Cairn campaign",
+   "url": "https://wisevoter.com/world/2026/11/28/ai-agents-exploit-zero-day-cairn-campaign"
+  },
+  {
+   "name": "The Register — DIGIT SQLi",
+   "url": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449"
+  },
+  {
+   "name": "Microsoft Security — ARTEX",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+  },
+  {
+   "name": "Jerusalem Post / Reuters — Saudi intercepts",
+   "url": "https://www.jpost.com/middle-east/article-916404"
+  },
+  {
+   "name": "Critical Threats — Iran Update 28 Nov",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-28-2026"
+  },
+  {
+   "name": "Khaleej Times — live updates 28 Nov",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-28-2026"
+  },
+  {
+   "name": "CBS News — Iran war live",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+  },
+  {
+   "name": "Ukraine Daily, 28 Nov",
+   "url": "https://thechrissampson.substack.com/p/ukraine-daily-november-28-2026-russia"
+  },
+  {
+   "name": "Trading Economics — Brent",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/599628"
+  },
+  {
+   "name": "Motley Fool — ANT",
+   "url": "https://www.fool.com/investing/2026/11/28/prediction-this-will-be-anthropic-stock-s-price-in-1-year/"
+  }
+ ],
+ "terms": {
+  "METR": "A non-profit that tests advanced AI models for dangerous abilities and behaviour.",
+  "zero-day": "A security flaw that attackers exploit before a fix exists, so even fully patched systems are exposed.",
+  "cruise missile": "A guided missile that flies low like a small jet plane, so radar sees it late.",
+  "ballistic missiles": "Missiles that fly a high, arcing path, very fast on the way down. Hard to intercept, but launches are easy to detect.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "Hormuz": "The narrow strait between Iran and Oman. About a fifth of the world's oil normally passes through it.",
+  "ARTEX": "An AI-powered hacking framework, built for penetration testing, that attackers now use to automate break-ins.",
+  "zero-days": "Security flaws that attackers exploit before a fix exists.",
+  "Hawiyah gas plant": "A large Aramco gas-processing plant in the Ghawar area of the Eastern Province.",
+  "Khasab": "A port town in Oman on the Musandam peninsula, next to the Strait of Hormuz.",
+  "SQL injection": "An attack that slips database commands into a website's input to read or change its data."
+ }
+}

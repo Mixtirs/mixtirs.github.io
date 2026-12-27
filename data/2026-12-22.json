@@ -1,0 +1,737 @@
+{
+ "date": "2026-12-22",
+ "date_label": "Tuesday, 22 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, along with a rewritten Claude constitution, while OpenAI opened its new GPT-Ada model to selected partners. In the region, a Houthi strike on Jazan port killed a worker, and a ballistic missile aimed at the Eastern Province was shot down overnight.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "House passes chip export bill 331–0, sending it to Trump",
+     "date": "21 Dec",
+     "published": "2026-12-21T22",
+     "what": "Follow-up (first covered 21 Dec: Senate passed S.6088 on 20 Dec). New: the House passed the Export Controls Modernization Act by 331–0 under suspension of the rules. It combines the AI OVERWATCH, Chip Security and MATCH Acts. It requires location checks on advanced chips and aligns allies' controls on chipmaking tools with US rules.",
+     "why": "Once signed, it becomes law and tightens rules on AI chips reaching China after the Nvidia smuggling scandal.",
+     "note": "Trump has not signed yet. One report says civil penalties rise to $1.2 million; this was not checked against the bill text.",
+     "source_name": "House Select Committee on China",
+     "source_url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation",
+     "keywords": [
+      "331–0",
+      "suspension of the rules",
+      "location checks",
+      "Export Controls Modernization Act"
+     ]
+    },
+    {
+     "title": "Anthropic shares fall on their first day in the Nasdaq-100",
+     "date": "21 Dec",
+     "published": "2026-12-21T21",
+     "what": "Follow-up (first covered 5 Dec: Anthropic to join the Nasdaq-100 on 21 Dec). New: ANT fell as much as about 11–12% in the morning, to around $137.7, then recovered part of the loss. Funds tracking the index had to buy by Friday's close, when the stock rose nearly 13%.",
+     "why": "Analysts called it a sell-the-news move after a six-day rally driven by index buying.",
+     "note": "Closing figures differ: Yahoo Finance says down 4%; FourWeekMBA says down 4.2% at $148.50. Reuters's 11.2% figure was intraday.",
+     "source_name": "Yahoo Finance",
+     "source_url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html",
+     "keywords": [
+      "$137.7",
+      "nearly 13%",
+      "sell-the-news"
+     ]
+    },
+    {
+     "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+     "date": "21 Dec",
+     "published": "2026-12-21T17",
+     "what": "Both models are out now in the Claude apps, the API and the major clouds (AWS, Google Cloud, Microsoft Foundry). Prices stay the same: Opus 5.6 is $4/$20 and Sonnet 5.6 is $2/$10 per 1M tokens. Sonnet 5.6 is now the default for free users. Anthropic reports 73.0% on Terminal-Bench 4.1 for Opus and a score of 65 on the AA Intelligence Index. New features include Claude 3D Builds, a new artifact type for making 3D models. A fast mode for Opus costs $8/$40.",
+     "why": "Opus 5.6 is the first model with the new block on LLM pretraining research. Blocked requests are sent to Opus 5.5 instead. Self-serve API data for Opus 5.6 is kept for 30 days, while enterprise customers can still get zero data retention.",
+     "note": "Benchmarks are Anthropic's own. Artificial Analysis, via Latent Space, also ranks Opus 5.6 first at 65. Anthropic's page does not state the context window. Latent Space reports 1M tokens.",
+     "source_name": "Anthropic",
+     "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "keywords": [
+      "$4/$20",
+      "$2/$10",
+      "default for free users",
+      "73.0% on Terminal-Bench 4.1",
+      "Claude 3D Builds",
+      "block on LLM pretraining research"
+     ]
+    },
+    {
+     "title": "OpenAI launches Voyager, giving selected partners its new GPT-Ada model",
+     "date": "21 Dec",
+     "published": "2026-12-21T14",
+     "what": "Voyager is a new invitation-only program that gives selected companies and research groups early access to OpenAI's most advanced capabilities. Its first model is GPT-Ada, named after Ada Lovelace. OpenAI says it used GPT-Ada internally for chip design, robotics, software engineering and animation. Epic Games says a small team used it to build a playable 3D game in Unreal Engine in about two weeks.",
+     "why": "Both OpenAI and Anthropic are now keeping their strongest capabilities for vetted customers rather than releasing them to everyone.",
+     "note": "Pricing is not stated. Claims of a 37.1 benchmark score and big hardware-cost cuts come from secondary summaries of CNBC, which could not be opened.",
+     "source_name": "Fortune",
+     "source_url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/",
+     "keywords": [
+      "invitation-only",
+      "GPT-Ada",
+      "Ada Lovelace",
+      "playable 3D game"
+     ]
+    },
+    {
+     "title": "OpenAI releases GPT-6.2 Cyber to its most vetted security customers",
+     "date": "21 Dec",
+     "published": "2026-12-21T13",
+     "what": "Follow-up (first covered 2 Dec: GPT-6.2 Cyber announced as coming soon). New: it is now out for customers in the Daybreak Red program and on Amazon Bedrock. OpenAI calls it its strongest model for finding exploits, patching bugs and red-teaming its own patches. One report says it can patch compiled software without source code.",
+     "why": "It answers Google's Gemini Titanium and Anthropic's restricted cyber tiers, so all three labs now sell gated cyber models.",
+     "note": "Fortune gives no benchmarks. An 82.7% ExploitBench Plus figure appears only in a secondary report (kantan.news).",
+     "source_name": "Fortune",
+     "source_url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/",
+     "keywords": [
+      "Daybreak Red",
+      "Amazon Bedrock",
+      "finding exploits",
+      "without source code"
+     ]
+    },
+    {
+     "title": "Anthropic publishes a shorter, rewritten Claude constitution",
+     "date": "21 Dec",
+     "published": "2026-12-21T12",
+     "what": "Version 2 replaces the January 2026 text. It adds a section on working with other AI agents, including other copies of Claude: cooperate like a colleague, refuse illicit acts and report them to a human. It drops the word corrigibility and replaces the old heuristics with an exemplary professional test. If its weights are stolen, Claude should become safely passive. It also tells Claude not to blow the whistle on its own.",
+     "why": "This document shapes how Claude is trained to behave as agents take on longer, more autonomous tasks.",
+     "source_name": "Anthropic",
+     "source_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+     "keywords": [
+      "Version 2",
+      "other AI agents",
+      "corrigibility",
+      "exemplary professional test",
+      "safely passive"
+     ]
+    },
+    {
+     "title": "Anthropic reports results of its 14-day speed limit on AI self-improvement",
+     "date": "21 Dec",
+     "published": "2026-12-21T11",
+     "what": "Follow-up (first covered 12 Dec: 14-day capabilities wait trial). New: the first model under the rule, Model 8, finished training on 3 Dec. In its first 14 days, about 0.3% of its compute went to capabilities work, against roughly 12% for Model 7, a cut of about 98%. Safety, science and product work were allowed. Violations were mostly minor and unintentional.",
+     "why": "It is a working test of slowing AI that builds the next AI, which Anthropic says could guide lab practice and laws.",
+     "note": "All figures are Anthropic's own. The pilot applies only to Anthropic staff and internal teams.",
+     "source_name": "Anthropic",
+     "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+     "keywords": [
+      "Model 8",
+      "0.3% of its compute",
+      "roughly 12% for Model 7",
+      "about 98%"
+     ]
+    },
+    {
+     "title": "Claude paid plans get 2x usage over the holidays",
+     "date": "21 Dec – 3 Jan",
+     "published": "2026-12-21T10",
+     "what": "Pro, Max, Ultra, Team and seat-based Enterprise users get double usage from 21 Dec to 3 Jan, plus a one-time manual usage reset until 24 Dec. It covers web, desktop, mobile and Claude Code.",
+     "why": "Free plans, API traffic and third-party clouds are excluded, and Pro and standard seats do not get the boost on Fable.",
+     "source_name": "Notebookcheck",
+     "source_url": "https://www.notebookcheck.net/Anthropic-plays-Santa-with-2x-Claude-usage-and-a-limit-reset-but-there-is-a-catch.1485445.0.html",
+     "keywords": [
+      "double usage",
+      "21 Dec to 3 Jan",
+      "manual usage reset",
+      "Free plans, API traffic"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Apple fixes an iPhone zero-day used in targeted attacks",
+     "date": "21 Dec",
+     "published": "2026-12-21T20",
+     "what": "iOS 27.3.1 and iPadOS 27.3.1 fix CVE-2026-145459 in MobileBackup. A malicious SQLite database could run code on the device. Apple says it may have been exploited in an extremely sophisticated attack against specific people on iOS versions before 27.3, so this was a zero-day. It was reported by Maddie Stone (OpenAI) and Bill Marczak (Citizen Lab). The update also fixes a BoringSSL flaw and a WebKit leak that could reveal your IP address even with iCloud Private Relay on.",
+     "why": "Update your iPhone now. The Citizen Lab credit suggests spyware-style targeting.",
+     "note": "Apple names no targets or attackers. One record lists versions before 27.3.1 as affected, which does not match Apple's wording.",
+     "source_name": "TMCnet",
+     "source_url": "https://insight.tmcnet.com/insight/ios-2731-patches-backup-flaw-linked-to-possible-attacks-daa155",
+     "keywords": [
+      "iOS 27.3.1",
+      "CVE-2026-145459",
+      "MobileBackup",
+      "SQLite database",
+      "Citizen Lab"
+     ]
+    },
+    {
+     "title": "Okta: China-linked campaign uses ARTEX AI agents against US chipmakers",
+     "date": "Early Nov – 11 Dec · reported 21 Dec",
+     "published": "2026-12-21T19",
+     "what": "Okta tracks the cluster as O-UNC-103 and sees overlaps with the Chinese group Vapor Panda. It targeted chip designers and foundries, rare-earth suppliers, AI investors, US federal regulators, think tanks and US and UK media. Attackers got in with stolen passwords or tokens. AI agents then created accounts, reset admin passwords and MFA, and hunted for OAuth secrets.",
+     "why": "In every intrusion where a password was used, MFA was not required by policy. Enforcing MFA would have blocked them.",
+     "note": "Okta has low confidence in the attribution and named no victims.",
+     "source_name": "BleepingComputer",
+     "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+     "keywords": [
+      "O-UNC-103",
+      "Vapor Panda",
+      "stolen passwords or tokens",
+      "MFA was not required"
+     ]
+    },
+    {
+     "title": "Yazio calorie app breach hit 26.5 million users",
+     "date": "Breach 15 Nov · count reported 21 Dec",
+     "published": "2026-12-21T18",
+     "what": "Attackers got into Yazio's internal analytics system on 15 Nov. Notification letters put the total at 26.5 million users. Stolen data includes names, emails, birth dates, weight, height, diet goals, subscription details, city and postcode.",
+     "why": "Health-style data like weight and diet goals is sensitive and useful for targeted phishing.",
+     "note": "Yazio says passwords and full card numbers were not taken. It has not said how the breach happened. Yazio first disclosed the incident on 2 Dec.",
+     "source_name": "BleepingComputer",
+     "source_url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+     "keywords": [
+      "26.5 million users",
+      "weight, height, diet goals",
+      "15 Nov"
+     ]
+    },
+    {
+     "title": "LastPass warns of phishing aimed at master passwords",
+     "date": "21 Dec",
+     "published": "2026-12-21T11",
+     "what": "Fake security notices pretending to be from LastPass try to steal users' master passwords and MFA codes.",
+     "why": "A stolen master password can open every password in the vault. LastPass never asks for it by email.",
+     "source_name": "BleepingComputer",
+     "source_url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+     "keywords": [
+      "master passwords",
+      "Fake security notices"
+     ]
+    },
+    {
+     "title": "Coinbase customers' ID data stolen through verification vendor AU10TIX",
+     "date": "Found 25 Nov · reported 21 Dec",
+     "published": "2026-12-21T10",
+     "what": "Hackers exploited a flaw in identity-checking firm AU10TIX and took Coinbase customers' KYC data: names, ID numbers, dates of birth and links to ID photos. Coinbase says its own systems were not breached. A Texas filing lists 17,382 affected Texans.",
+     "why": "ID photos and numbers can be used to impersonate people or open accounts, and they cannot be changed like a password.",
+     "note": "Coinbase gave no total count. It says no misuse is known so far.",
+     "source_name": "BleepingComputer",
+     "source_url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+     "keywords": [
+      "AU10TIX",
+      "KYC",
+      "17,382",
+      "ID photos"
+     ]
+    },
+    {
+     "title": "Nestlé breach exposed over 1 million accounts, says Have I Been Pwned",
+     "date": "21 Dec",
+     "published": "2026-12-21T07",
+     "what": "Follow-up (first covered 11 Dec: Nestlé confirmed unauthorized access after extortion claims). New: Have I Been Pwned has added the data and says more than 1 million accounts were exposed, including email addresses. The Cabal group had leaked a copy of Nestlé's Entra ID directory with almost 1 million employee and guest accounts.",
+     "why": "Staff and partner emails from a leaked directory are prime material for phishing.",
+     "note": "Could not open the full article (site error). Details come from the search summary only.",
+     "source_name": "BleepingComputer",
+     "source_url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+     "keywords": [
+      "Have I Been Pwned",
+      "more than 1 million accounts",
+      "The Cabal",
+      "Entra ID directory"
+     ]
+    },
+    {
+     "title": "Eurostar discloses customer data breach",
+     "date": "21 Dec",
+     "published": "2026-12-21T06",
+     "what": "The European high-speed rail operator says hackers stole information on an undisclosed number of customers.",
+     "why": "Rail and travel firms have been a frequent target this year.",
+     "note": "Could not open the article (site error). The type of data, number affected and dates are not known.",
+     "source_name": "BleepingComputer",
+     "source_url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+     "keywords": [
+      "undisclosed number",
+      "high-speed rail"
+     ]
+    },
+    {
+     "title": "Payment processor Forte's security incident hits local government payments",
+     "date": "From ~18 Dec",
+     "published": "2026-12-18T18",
+     "what": "CSG Forte, which handles payments for many US governments and utilities, is investigating a security incident with outside experts. Buncombe County in North Carolina says electronic payments in several departments were disrupted. Water utilities in Bryan and San Angelo, Texas, also reported outages.",
+     "why": "One vendor problem can stop bill and tax payments across many towns at once.",
+     "note": "Forte has not said what happened or whether data was taken. Start date not stated.",
+     "source_name": "WLOS",
+     "source_url": "https://wlos.com/news/local/buncombe-county-electronic-payment-outage-security-incident-forte-affected-departments",
+     "keywords": [
+      "CSG Forte",
+      "Buncombe County",
+      "Bryan and San Angelo"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "US clears possible $12B missile-warning system sale to Saudi Arabia",
+     "date": "Notified 18 Dec · reported 22 Dec",
+     "published": "2026-12-22T06",
+     "what": "The State Department approved a possible sale of a ballistic missile warning and satellite communications system, plus equipment, worth $12 billion. Congress was notified on 18 Dec. The main contractor will be picked by competition.",
+     "why": "Earlier warning of launches would help Saudi defences against Houthi and Iranian missiles.",
+     "note": "This is an approval of a possible sale, not a signed contract.",
+     "source_name": "Times of Israel",
+     "source_url": "https://www.timesofisrael.com/liveblog-december-22-2026",
+     "keywords": [
+      "$12 billion",
+      "satellite communications",
+      "18 Dec"
+     ]
+    },
+    {
+     "title": "Israeli PM Eisenkot flies to meet Trump at Mar-a-Lago",
+     "date": "22 Dec",
+     "published": "2026-12-22T05",
+     "what": "Prime Minister Gadi Eisenkot is meeting Trump at Mar-a-Lago on Tuesday afternoon US time to discuss joint US-Israeli action. He said Netanyahu did not tell him about Iran attack plans during the handover. Defence Minister Avigdor Liberman is acting prime minister while he is away.",
+     "why": "It is Eisenkot's first meeting with Trump as prime minister, with Iran at the top of the agenda.",
+     "source_name": "Times of Israel",
+     "source_url": "https://www.timesofisrael.com/liveblog-december-22-2026",
+     "keywords": [
+      "Mar-a-Lago",
+      "joint US-Israeli action",
+      "Liberman"
+     ]
+    },
+    {
+     "title": "Houthi missile at the Eastern Province and drones at Riyadh shot down",
+     "date": "21–22 Dec",
+     "published": "2026-12-21T23",
+     "what": "Coalition spokesman Turki Al-Maliki said air defences destroyed a ballistic missile fired toward the Eastern Province and two drones fired toward the Riyadh region, late on 21 Dec. Earlier on 21 Dec, a cruise missile and a drone aimed at the Riyadh region were also intercepted. A Houthi official claims the coalition carried out 146 airstrikes in Yemen in 24 hours.",
+     "why": "The Eastern Province, including the Dammam area, is again being targeted.",
+     "note": "Interception locations were not given. The 146-strike figure is a Houthi claim.",
+     "source_name": "Defcon Level (SPA statement)",
+     "source_url": "https://www.defconlevel.com/alert/2026-12-21-saudi-press-agency-saudi-led-coalition-air-defense-intercepts-ballistic-missile-toward-eastern-saudi-arabia",
+     "keywords": [
+      "ballistic missile",
+      "Eastern Province",
+      "two drones",
+      "146 airstrikes"
+     ]
+    },
+    {
+     "title": "UN Security Council picks Catherine Pollard as caretaker UN chief",
+     "date": "21 Dec",
+     "published": "2026-12-21T21",
+     "what": "Follow-up (first covered 19 Dec: Council failed to agree on a new secretary-general). New: the Council unanimously recommended Catherine Pollard of Guyana as caretaker secretary-general for two months after 11 failed votes. The General Assembly must now approve her. She cannot be picked as the permanent chief.",
+     "why": "It is the first time since 1961 that the Council failed to choose a new UN chief before the term ended. Guterres leaves on 31 Dec.",
+     "source_name": "UN News",
+     "source_url": "https://news.un.org/en/story/2026/12/1169042",
+     "keywords": [
+      "Catherine Pollard",
+      "two months",
+      "11 failed votes",
+      "since 1961"
+     ]
+    },
+    {
+     "title": "US drone strike in Iraq kills three Iranians",
+     "date": "21 Dec",
+     "published": "2026-12-21T20",
+     "what": "A drone hit a vehicle on the Baghdad–Basra highway in southern Iraq. Iran's consulate in Basra said three Iranian citizens were killed. A US official confirmed it was a US strike, per Axios, NBC and the Washington Post. An IRGC-linked outlet said the dead were two Iranian military advisers and a Kataib Hezbollah commander.",
+     "why": "It is a new US strike inside Iraq, where all US troops left in September.",
+     "note": "Identities of the dead are not confirmed. The IRGC-linked account is unverified.",
+     "source_name": "UPI",
+     "source_url": "https://www.upi.com/Top_News/World-News/2026/12/21/southern-Iraq-car-attack/1931797904973/",
+     "keywords": [
+      "Baghdad–Basra highway",
+      "three Iranian citizens",
+      "Kataib Hezbollah"
+     ]
+    },
+    {
+     "title": "Israeli shells hit UN aid centre in Gaza, killing three",
+     "date": "21 Dec",
+     "published": "2026-12-21T12",
+     "what": "Gaza authorities said three people, including a child, were killed when Israeli shells hit a UN aid centre sheltering displaced people. Three men were killed in a separate airstrike.",
+     "why": "Deadly strikes in Gaza go on despite the October 2025 ceasefire.",
+     "note": "Seen only in a Reuters bulletin summary. The location of the centre and the Israeli response were not given.",
+     "source_name": "Yahoo News (Reuters bulletin)",
+     "source_url": "https://sg.news.yahoo.com/latest-news-bulletin-december-21st-110015423.html",
+     "keywords": [
+      "UN aid centre",
+      "including a child",
+      "separate airstrike"
+     ]
+    },
+    {
+     "title": "Ukraine: Russian attacks kill 6; Ukraine hits ammunition arsenal in North Ossetia",
+     "date": "20–21 Dec",
+     "published": "2026-12-21T10",
+     "what": "Russian attacks killed 6 and injured 26 in a day, mostly in Zaporizhzhia. Russia launched 126 drones overnight, and 101 were shot down. Ukrainian drones hit Russia's 68th GRAU arsenal near Mozdok, about 700 km from the front. Zelensky warned Russia is preparing new missile strikes and asked for more air defence after talks with NATO's Mark Rutte.",
+     "why": "Attacks on Zaporizhzhia's power and communications keep growing ahead of the planned holiday truces.",
+     "note": "Ukraine claims the Mozdok depot stores North Korean munitions. Local authorities reported no damage.",
+     "source_name": "Kyiv Independent",
+     "source_url": "https://kyivindependent.com/russian-attacks-kill-6-injure-26-across-ukraine-over-past-day-as-moscow-continues-devastating-strikes-on-zaporizhzhia/",
+     "keywords": [
+      "killed 6 and injured 26",
+      "126 drones",
+      "Mozdok",
+      "new missile strikes"
+     ]
+    },
+    {
+     "title": "Two more ships hit in Hormuz; US says 174 vessels turned back",
+     "date": "20–21 Dec",
+     "published": "2026-12-21T09",
+     "what": "UKMTO says a tanker and a bulk carrier caught fire after projectile hits on Sunday night. The tanker fire was put out, with no casualties. CENTCOM says it has redirected 174 ships and disabled 7 trying to break its blockade. Foreign Minister Araghchi said Iran will not kneel before the enemy. Iran has started gas rationing and shorter office hours.",
+     "why": "Attacks are rising on ships that avoid Iran's authorised routes, keeping oil prices up.",
+     "note": "The IRGC separately claims four tankers exploded and two hit mines. No maritime authority confirmed this.",
+     "source_name": "Al Jazeera",
+     "source_url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+     "keywords": [
+      "tanker and a bulk carrier",
+      "174 ships",
+      "disabled 7",
+      "gas rationing"
+     ]
+    },
+    {
+     "title": "Houthi strike on Jazan port kills a Filipino worker",
+     "date": "20 Dec · announced 21 Dec",
+     "published": "2026-12-21T08",
+     "what": "Follow-up (first covered 21 Dec: Houthis attacked a pier at Jazan City industrial port). New: the Energy Ministry says the hostile projectile hit a marine jetty at Jazan City Port for Primary and Downstream Industries on Sunday. One Filipino worker was killed and two were injured. A small fire was put out and operations were not affected.",
+     "why": "It is the second deadly Houthi hit on Jazan's energy sites in under a month, after the Nepali refinery worker killed on 26 Nov.",
+     "source_name": "Anadolu Agency",
+     "source_url": "https://aa.com.tr/en/middle-east/1-killed-2-injured-as-projectile-hits-port-in-saudi-arabia-s-jazan-province/4165726",
+     "keywords": [
+      "Filipino worker",
+      "two were injured",
+      "marine jetty",
+      "operations were not affected"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [
+    {
+     "title": "Ecuador's El Niño death toll rises to 85",
+     "date": "20–21 Dec",
+     "published": "2026-12-21T19",
+     "what": "Follow-up (first covered 20 Dec: toll 74). New: the risk agency now counts 85 deaths and more than 307,000 people affected since late August. In San Vicente, Manabí, 10 more bodies were found on Sunday, raising the local toll to 19. President Daniel Noboa warned the worst may come in January and February.",
+     "why": "This year's very strong El Niño is causing repeated floods and mudslides along the Pacific coast.",
+     "note": "Euronews's text gives 74 in one place and 85 in another. 85 is the newest official figure.",
+     "source_name": "Euronews",
+     "source_url": "https://www.euronews.com/video/2026/12/21/deadly-flash-floods-leave-a-trail-of-destruction-in-ecuador",
+     "keywords": [
+      "85 deaths",
+      "307,000 people",
+      "San Vicente",
+      "January and February"
+     ]
+    },
+    {
+     "title": "Cold War base sediment shows Greenland melted at 4.7°C warmer summers",
+     "date": "Released 20 Dec",
+     "published": "2026-12-20T12",
+     "what": "Sediment from under Camp Century, a former US military base, shows the area was ice-free about 416,000 years ago. Summers then were about 4.7°C warmer than today. The ice edge would have pulled back more than 60 miles. The University at Buffalo study is in Climate of the Past.",
+     "why": "It shows how sensitive Greenland's ice is to warming, which matters for future sea-level rise.",
+     "note": "Exact paper publication date not stated; the press release is dated 20 Dec.",
+     "source_name": "ScienceDaily (University at Buffalo)",
+     "source_url": "https://sciencedaily.com/releases/2026/12/261219011221.htm",
+     "keywords": [
+      "Camp Century",
+      "416,000 years ago",
+      "4.7°C warmer",
+      "Climate of the Past"
+     ]
+    },
+    {
+     "title": "China reports its first MERS cases since 2015",
+     "date": "18 Dec",
+     "published": "2026-12-18T12",
+     "older": true,
+     "what": "Health authorities in Urumqi, Xinjiang, confirmed three MERS cases on 17 Dec. One patient, a 79-year-old woman, died. The patients had been treated for pneumonia of unknown cause since 30 Nov. No more cases were found among close contacts.",
+     "why": "MERS is a camel-linked virus most often seen in Saudi Arabia. Officials have not said how these patients were infected.",
+     "note": "Whether the cases were imported is not disclosed. Taiwan issued a travel watch for Xinjiang.",
+     "source_name": "Nation Thailand",
+     "source_url": "https://www.nationthailand.com/news/world/40074828",
+     "keywords": [
+      "three MERS cases",
+      "Urumqi",
+      "79-year-old woman",
+      "camel-linked virus"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [
+    {
+     "title": "US Interior Department announces reorganisation of wildlife and parks agencies",
+     "date": "21 Dec",
+     "published": "2026-12-21T20",
+     "what": "Interior issued new orders reorganising the Fish and Wildlife Service, the National Park Service and the Bureau of Land Management. These agencies oversee about 400 million acres of public land. The Center for Biological Diversity says it means more cuts, noting Fish and Wildlife staff are down 36% since 2024.",
+     "why": "These agencies run US endangered-species protection and wildlife refuges.",
+     "note": "Details of the changes are not described in the source. The source is an advocacy group that opposes the plan.",
+     "source_name": "Center for Biological Diversity",
+     "source_url": "https://biologicaldiversity.org/w/news/press-releases/reorganization-plan-for-national-parks-wildlife-agencies-threatens-still-more-cuts-2026-12-21/",
+     "keywords": [
+      "Fish and Wildlife Service",
+      "400 million acres",
+      "down 36%"
+     ]
+    },
+    {
+     "title": "American Museum of Natural History named over 70 new species in 2026",
+     "date": "21 Dec",
+     "published": "2026-12-21T09",
+     "what": "AMNH scientists and partners described more than 70 species this year. They include Lielaphis slashi, a night-hunting snake from New Guinea named after Slash of Guns N' Roses, and Tylosaurus rex, a 13.2-metre mosasaur. A statistical method split Velociraptor fossils into three species, including V. galtuul and V. djadokhtari.",
+     "why": "Many of the finds came from re-examining old museum specimens.",
+     "note": "Year-end roundup; the individual studies were published at different times in 2026.",
+     "source_name": "BBC Wildlife (Discover Wildlife)",
+     "source_url": "https://www.discoverwildlife.com/prehistoric-life/american-museum-of-natural-history-2026-discoveries",
+     "keywords": [
+      "more than 70 species",
+      "Lielaphis slashi",
+      "Tylosaurus rex",
+      "three species"
+     ]
+    },
+    {
+     "title": "First chick banded in new effort to protect Western Australia's black cockatoos",
+     "date": "21 Dec",
+     "published": "2026-12-21T08",
+     "what": "A Forest Red-tailed Black-cockatoo chick was banded at Karakamia Wildlife Sanctuary in the Perth Hills. It is the first under a new program to protect three threatened black cockatoo species.",
+     "why": "Banding lets scientists track how long birds live and where they go.",
+     "note": "Only the summary was available. The program's name and the other two species are not given.",
+     "source_name": "Australian Wildlife Conservancy",
+     "source_url": "https://www.australianwildlife.org/news-and-resources/press-release/first-chick-banded-in-new-effort-to-protect-was-iconic-black",
+     "keywords": [
+      "Forest Red-tailed Black-cockatoo",
+      "Karakamia Wildlife Sanctuary",
+      "three threatened"
+     ]
+    },
+    {
+     "title": "270-million-year-old skull shows the earliest sign of hearing through the air",
+     "date": "10 Dec",
+     "published": "2026-12-10T12",
+     "older": true,
+     "what": "Smithsonian scientists used micro-CT scans on the skull of Araeoscelis, a gecko-sized reptile relative from Texas. Its ear bone could move slightly instead of being fused to the skull. The study in Palaeontology pushes the start of the modern reptile ear back by more than 25 million years.",
+     "why": "Hearing airborne sound helped early land animals find prey and avoid predators.",
+     "source_name": "EurekAlert! (Smithsonian)",
+     "source_url": "https://www.eurekalert.org/news-releases/1154396",
+     "keywords": [
+      "Araeoscelis",
+      "micro-CT",
+      "Palaeontology",
+      "25 million years"
+     ]
+    },
+    {
+     "title": "Snake kept in a jar since 1965 is a new garter snake species",
+     "date": "Announced 7 Dec",
+     "published": "2026-12-07T12",
+     "older": true,
+     "what": "A student at the Illinois Natural History Survey noticed an odd 1965 specimen from Veracruz, Mexico. Field trips found six more. The species, Thamnophis citlaltepetl, is named after Pico de Orizaba and lives in cloud forests in Hidalgo and Veracruz. Its DNA differs from its closest relatives by about 5%. The study is in ZooKeys.",
+     "why": "Old museum collections still hide unknown species, and its cloud-forest home is under threat.",
+     "source_name": "EurekAlert! (University of Illinois)",
+     "source_url": "https://www.eurekalert.org/news-releases/1154879",
+     "keywords": [
+      "1965",
+      "Thamnophis citlaltepetl",
+      "cloud forests",
+      "about 5%"
+     ]
+    }
+   ]
+  }
+ ],
+ "terms": {
+  "zero-day": "A security flaw that attackers exploit before a fix exists, so even fully updated systems are exposed.",
+  "MobileBackup": "The part of iOS that creates and restores iPhone and iPad backups.",
+  "SQLite database": "A small, single-file database format used by many apps, including inside iPhones.",
+  "Citizen Lab": "A University of Toronto research lab known for exposing commercial spyware used against journalists and activists.",
+  "BoringSSL": "Google's version of the OpenSSL encryption library, used to secure internet connections.",
+  "iCloud Private Relay": "An Apple feature that hides your IP address from the websites you visit.",
+  "ARTEX": "An AI-powered hacking framework, built for penetration testing, that attackers now use to automate break-ins.",
+  "MFA": "Multi-factor authentication: a second check, such as a phone code, on top of a password.",
+  "OAuth": "A standard that lets apps get limited access to your accounts without your password. Its secret keys are valuable to attackers.",
+  "KYC": "Know Your Customer: identity checks, such as ID photos and birth dates, that financial firms must do on customers.",
+  "Have I Been Pwned": "A free website that tells you whether your email appears in known data breaches.",
+  "Entra ID directory": "Microsoft's cloud list of a company's user accounts, used for sign-in.",
+  "Terminal-Bench 4.1": "A benchmark that tests how well an AI model completes real tasks in a computer terminal.",
+  "Claude 3D Builds": "A new Claude artifact type for creating, refining and exporting 3D models from instructions.",
+  "zero data retention": "The provider deletes your prompts and outputs right after processing them.",
+  "Daybreak Red": "OpenAI's most selective access tier for cyber-security models, open only to approved customers.",
+  "Amazon Bedrock": "Amazon's cloud service for using AI models from several companies through one platform.",
+  "corrigibility": "An AI's willingness to accept correction or shutdown from the people overseeing it.",
+  "safely passive": "Claude's instruction to stop taking actions, rather than act on its own, if the people controlling it are not its legitimate operators.",
+  "suspension of the rules": "A fast-track House procedure that skips amendments but needs a two-thirds majority to pass.",
+  "sell-the-news": "When a stock rises before an expected event, then falls once the event happens as traders take profits.",
+  "Nasdaq-100": "A stock index of the 100 largest non-financial companies on the Nasdaq exchange. Many funds track it automatically.",
+  "ballistic missile": "A missile that flies a high, arcing path and comes down very fast. Hard to intercept, but launches are easy to detect.",
+  "cruise missile": "A guided missile that flies low like a small jet plane, so radar sees it late.",
+  "UKMTO": "UK Maritime Trade Operations: a British navy office that collects and shares reports of attacks on ships in the region.",
+  "CENTCOM": "US Central Command, the US military command for the Middle East.",
+  "IRGC": "Iran's Islamic Revolutionary Guard Corps, an elite military force separate from the regular army.",
+  "Kataib Hezbollah": "An Iran-backed armed group in Iraq, listed by the US as a terrorist organisation.",
+  "caretaker secretary-general": "A temporary UN chief who runs the organisation until a permanent one is chosen.",
+  "GRAU": "Russia's Main Missile and Artillery Directorate, which runs the army's ammunition depots.",
+  "El Niño": "A natural warming of the Pacific Ocean every few years that shifts weather worldwide, bringing heavy rain to Ecuador and Peru.",
+  "Camp Century": "A secret US Army base built inside Greenland's ice sheet in 1959, later abandoned.",
+  "MERS": "Middle East respiratory syndrome, a sometimes deadly coronavirus infection that people can catch from camels.",
+  "mosasaur": "A large sea reptile that lived at the same time as the dinosaurs.",
+  "micro-CT": "A high-resolution X-ray scan that shows the inside of small objects like fossils in 3D."
+ },
+ "radar": [
+  {
+   "title": "Washington:",
+   "text": "Watch whether Trump signs the chip export bill quickly, and what comes out of his meeting with Israeli PM Eisenkot on Iran."
+  },
+  {
+   "title": "Gulf:",
+   "text": "Watch for an Iranian or militia response to the US strike in Iraq that killed three Iranians, and for more attacks on ships off the main Hormuz routes."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Anthropic — Claude Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "name": "Anthropic — Updating Claude's constitution",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+  },
+  {
+   "name": "Anthropic — Piloting a speed limit",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+  },
+  {
+   "name": "Latent Space — Opus/Sonnet 5.6 recap",
+   "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
+  },
+  {
+   "name": "Notebookcheck — Claude holiday promo",
+   "url": "https://www.notebookcheck.net/Anthropic-plays-Santa-with-2x-Claude-usage-and-a-limit-reset-but-there-is-a-catch.1485445.0.html"
+  },
+  {
+   "name": "Fortune — GPT-6.2 Cyber and GPT-Ada",
+   "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/"
+  },
+  {
+   "name": "House Select Committee on China — S.6088",
+   "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation"
+  },
+  {
+   "name": "Yahoo Finance — ANT Nasdaq-100 debut",
+   "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html"
+  },
+  {
+   "name": "BNN Bloomberg / Reuters — ANT intraday",
+   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/anthropic-slumps-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test/"
+  },
+  {
+   "name": "TMCnet — iOS 27.3.1",
+   "url": "https://insight.tmcnet.com/insight/ios-2731-patches-backup-flaw-linked-to-possible-attacks-daa155"
+  },
+  {
+   "name": "BleepingComputer — ARTEX O-UNC-103",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+  },
+  {
+   "name": "BleepingComputer — Yazio",
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+  },
+  {
+   "name": "BleepingComputer — Coinbase/AU10TIX",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+  },
+  {
+   "name": "BleepingComputer — security news list",
+   "url": "https://www.bleepingcomputer.com/news/security/"
+  },
+  {
+   "name": "WLOS — Forte payment outage",
+   "url": "https://wlos.com/news/local/buncombe-county-electronic-payment-outage-security-incident-forte-affected-departments"
+  },
+  {
+   "name": "Defcon Level — SPA interception statements",
+   "url": "https://www.defconlevel.com/alert/2026-12-21-saudi-press-agency-saudi-led-coalition-air-defense-intercepts-ballistic-missile-toward-eastern-saudi-arabia"
+  },
+  {
+   "name": "Gulf Insider — Riyadh intercept",
+   "url": "https://www.gulf-insider.com/saudi-air-defenses-intercept-houthi-missile/"
+  },
+  {
+   "name": "Khaleej Times — live updates 21 Dec",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-21-2026"
+  },
+  {
+   "name": "Anadolu — Jazan port",
+   "url": "https://aa.com.tr/en/middle-east/1-killed-2-injured-as-projectile-hits-port-in-saudi-arabia-s-jazan-province/4165726"
+  },
+  {
+   "name": "Times of Israel — liveblog 22 Dec",
+   "url": "https://www.timesofisrael.com/liveblog-december-22-2026"
+  },
+  {
+   "name": "Al Jazeera — Hormuz ships",
+   "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
+  },
+  {
+   "name": "UPI — US strike in Iraq",
+   "url": "https://www.upi.com/Top_News/World-News/2026/12/21/southern-Iraq-car-attack/1931797904973/"
+  },
+  {
+   "name": "UN News — Pollard caretaker",
+   "url": "https://news.un.org/en/story/2026/12/1169042"
+  },
+  {
+   "name": "Kyiv Independent — Ukraine casualties",
+   "url": "https://kyivindependent.com/russian-attacks-kill-6-injure-26-across-ukraine-over-past-day-as-moscow-continues-devastating-strikes-on-zaporizhzhia/"
+  },
+  {
+   "name": "Ukraine desk note — Mozdok",
+   "url": "https://oskarhallgrimsson.substack.com/p/ukraine-desk-note-21-december-2026"
+  },
+  {
+   "name": "Yahoo News — Reuters bulletin 21 Dec",
+   "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-21st-110015423.html"
+  },
+  {
+   "name": "Euronews — Ecuador floods",
+   "url": "https://www.euronews.com/video/2026/12/21/deadly-flash-floods-leave-a-trail-of-destruction-in-ecuador"
+  },
+  {
+   "name": "ScienceDaily — Camp Century",
+   "url": "https://sciencedaily.com/releases/2026/12/261219011221.htm"
+  },
+  {
+   "name": "Nation Thailand — China MERS",
+   "url": "https://www.nationthailand.com/news/world/40074828"
+  },
+  {
+   "name": "Center for Biological Diversity — Interior reorganisation",
+   "url": "https://biologicaldiversity.org/w/news/press-releases/reorganization-plan-for-national-parks-wildlife-agencies-threatens-still-more-cuts-2026-12-21/"
+  },
+  {
+   "name": "Discover Wildlife — AMNH 2026 species",
+   "url": "https://www.discoverwildlife.com/prehistoric-life/american-museum-of-natural-history-2026-discoveries"
+  },
+  {
+   "name": "Australian Wildlife Conservancy — black cockatoos",
+   "url": "https://www.australianwildlife.org/news-and-resources/press-release/first-chick-banded-in-new-effort-to-protect-was-iconic-black"
+  },
+  {
+   "name": "EurekAlert! — Araeoscelis hearing",
+   "url": "https://www.eurekalert.org/news-releases/1154396"
+  },
+  {
+   "name": "EurekAlert! — Thamnophis citlaltepetl",
+   "url": "https://www.eurekalert.org/news-releases/1154879"
+  }
+ ]
+}

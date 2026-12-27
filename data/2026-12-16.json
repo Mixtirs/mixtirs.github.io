@@ -1,0 +1,572 @@
+{
+ "date": "2026-12-16",
+ "date_label": "Wednesday, 16 December 2026",
+ "window": "Last 24–48 hours (rerun; items already in today's earlier briefing excluded)",
+ "summary": "Saudi air defences stopped another ballistic missile and three drones aimed at Riyadh on 15 Dec, and at least four ships were hit near Hormuz on 14 Dec, including a Qatari LNG carrier. In tech, a self-spreading worm is now exploiting the NemesIIS flaw in Microsoft IIS, and Anthropic, OpenAI and Meta exposed a Russian army recruitment scheme that used their AI tools.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic, OpenAI and Meta disrupt a Russian army recruitment operation",
+     "date": "Detected Sep · reported 15 Dec",
+     "what": "A Moscow front company used at least 12 Claude accounts to run its CRM, write recruiter scripts, build a tracking visa app and set up fake news sites. It offered foreigners non-combat jobs that turned out to be one-year army contracts. About 190 people entered the pipeline in September, and at least 15 reached Russia. All three companies banned the accounts.",
+     "why": "This is the first joint disclosure by three AI labs, and it shows AI running the back office of a human-trafficking-style scheme.",
+     "source_url": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
+     "source_name": "Anthropic",
+     "published": "2026-12-16T99",
+     "keywords": [
+      "190 people"
+     ]
+    },
+    {
+     "title": "Anthropic: about 43,000 internal Claude agents running at once",
+     "date": "15 Dec",
+     "what": "Anthropic says its main internal agent platform ran about 43,000 agents at once in October, up from about 30,000 in August, compared with about 5,300 staff. 72% of agents now work in teams of 10 or more.",
+     "why": "This is concrete data on how much AI is automating work inside a frontier lab, which is the main input to its AI R&D risk rating.",
+     "note": "Figures come from secondary coverage (Venture Atlas), which links Anthropic's post at anthropic.com/institute/scaling-agents. I did not open the primary post itself.",
+     "source_url": "https://www.ventureatlas.org/news/2026-12-15-anthropic-agent-teams",
+     "source_name": "Venture Atlas",
+     "published": "2026-12-16T98",
+     "keywords": [
+      "72%",
+      "AI R&D"
+     ]
+    },
+    {
+     "title": "OpenAI launches Skydive: ChatGPT controls your Mac live",
+     "date": "14 Dec",
+     "what": "ChatGPT for macOS now streams live video of the screen to the model instead of taking screenshots. OpenAI says it is 17–26× faster to respond and finishes OSWorld tasks in about 2 minutes instead of 11. It is available to Pro users (outside the EEA, UK and Switzerland) and to Business Premium users.",
+     "why": "Computer-use agents are now fast enough for everyday desktop work, which puts more pressure on similar products from Anthropic and Google.",
+     "note": "OpenAI's page does not name the model. Some digests date the launch to 15 Dec, but OpenAI's post is dated 14 Dec.",
+     "source_url": "https://openai.com/index/meet-skydive/",
+     "source_name": "OpenAI",
+     "published": "2026-12-16T97",
+     "keywords": [
+      "2 minutes",
+      "Business Premium"
+     ]
+    },
+    {
+     "title": "Google adds a background 'Agent' tab to the Gemini app",
+     "date": "14 Dec",
+     "what": "A free, always-on agent can run errands in the background, work across Gmail and Calendar, make purchases and calls, and send morning updates. It is starting in the US, Canada, Australia and South Korea, with more countries early next year.",
+     "why": "Google is bringing proactive agents to consumers for free, competing with Meta's Muse, OpenAI's Dots and Claude Duet.",
+     "note": "This is a consumer rollout. It is separate from the business Gemini agent covered on 10 Dec. Primary Google post not opened; details from the-decoder and Mint.",
+     "source_url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+     "source_name": "The Decoder",
+     "published": "2026-12-16T96",
+     "keywords": [
+      "South Korea",
+      "Meta's Muse",
+      "OpenAI's Dots"
+     ]
+    },
+    {
+     "title": "OpenAI pitches a new US federal AI regulator in Washington",
+     "date": "14–15 Dec",
+     "what": "Sam Altman and Greg Brockman were scheduled to meet members of Congress and Trump administration officials on 15 Dec to propose a new federal AI agency that would work alongside a new international body. Altman had raised the idea at G20 sideline meetings in Palm Beach on 14 Dec.",
+     "why": "It's the clearest move yet by a frontier lab to ask for a dedicated federal regulator. OpenAI says it will keep working with California and other states either way.",
+     "note": "AP gives few details on the agency's structure or powers. Axios broke the story first.",
+     "source_url": "https://www.news4jax.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/",
+     "source_name": "AP (via News4JAX)",
+     "published": "2026-12-16T95",
+     "keywords": [
+      "Greg Brockman",
+      "Palm Beach"
+     ]
+    },
+    {
+     "title": "OpenAI's self-serve fine-tuning closes to new jobs",
+     "date": "15 Dec",
+     "what": "From 15 Dec, no organisation can create new jobs on OpenAI's self-serve fine-tuning platform. The cutoff was brought forward from 6 Jan 2027. Existing fine-tuned models keep serving until their base models are retired.",
+     "why": "Teams that relied on OpenAI fine-tuning now have to switch to prompting or retrieval, or to open-weight models they fine-tune themselves.",
+     "source_url": "https://developers.openai.com/api/docs/deprecations",
+     "source_name": "OpenAI deprecations page",
+     "published": "2026-12-16T94",
+     "keywords": []
+    },
+    {
+     "title": "OpenAI says it won't pursue fully autonomous self-improvement",
+     "date": "15 Dec",
+     "what": "OpenAI published a post on keeping AI understandable to humans. It commits to keeping AI research under human direction instead of fully autonomous recursive self-improvement, and to making multi-agent work inspectable.",
+     "why": "This follows Altman's 6 Dec call for 'common limits' on how fast AI can improve itself, and puts the commitment in writing.",
+     "note": "Secondary sources only (The Neuron, Shared Sapience). I couldn't find the original OpenAI post, so the title and exact wording are unconfirmed.",
+     "source_url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "source_name": "The Neuron",
+     "published": "2026-12-16T93",
+     "keywords": [
+      "Altman's 6 Dec"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Trend Micro breached through NemesIIS",
+     "date": "Disclosed 15 Dec",
+     "what": "Attackers exploited CVE-2026-142748 on an IIS server in Japan and exposed Partner Portal names, emails, usernames and passwords. Trend Micro has reset the passwords and says its products were not affected.",
+     "why": "Even a security vendor was hit, which shows how hard it is to patch every IIS server quickly enough.",
+     "note": "Attack date and number of affected customers not disclosed. The figure of 50,000 assets is the scope of Trend Micro's review, not the number of systems breached.",
+     "source_url": "https://cybersecuritynews.com/trend-micro-data-breach",
+     "source_name": "Cyber Security News",
+     "published": "2026-12-16T99",
+     "keywords": [
+      "CVE-2026-142748",
+      "Partner Portal"
+     ]
+    },
+    {
+     "title": "Suspected AI agent exploits Citrix NetScaler SVM flaw",
+     "date": "Reported 15 Dec",
+     "what": "Defused Cyber reports that one AI pentest agent used three rotating IPs to run the public exploit for CVE-2026-141110 (CVSS 9.4), an authentication bypass in the SVM management interface. It then spent six hours inside: reconnaissance, stealing the configuration, egress tests, bind shells and tampering. Citrix patched the flaw on 10 Dec.",
+     "why": "Agents now attack within days of a patch. Keep SVM management interfaces off the internet and patch them now.",
+     "note": "The attribution to an AI agent is Defused Cyber's assessment from behaviour. The attack date is not stated.",
+     "source_url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+     "source_name": "The Hacker News",
+     "published": "2026-12-16T98",
+     "keywords": [
+      "CVE-2026-141110",
+      "CVSS 9.4"
+     ]
+    },
+    {
+     "title": "US firm Kryptos Logic accused of supplying Predator spyware zero-days",
+     "date": "Report 14 Dec",
+     "what": "Amnesty International and Lighthouse Reports say Kryptos Logic, known for stopping WannaCry, sold iOS, Android and Chrome exploits to Intellexa from 2021 to 2024. The exploits are linked to Predator attacks in Egypt, Greece and Angola, and the sales allegedly continued after US sanctions.",
+     "why": "If confirmed, a US firm supplied a sanctioned spyware maker. Expect export-control scrutiny.",
+     "note": "These are allegations. Kryptos says it cut ties after the Treasury designation and rejects the term 'hacking tools'.",
+     "source_url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+     "source_name": "SecurityWeek",
+     "published": "2026-12-16T97",
+     "keywords": [
+      "Lighthouse Reports",
+      "Kryptos Logic"
+     ]
+    },
+    {
+     "title": "Self-spreading 'NemesIIS Autohunt' worm infects IIS servers",
+     "date": "ESET disclosure 14 Dec",
+     "what": "ESET found a worm that picks countries at random, scans ports 80/443 and exploits unpatched ASP.NET/IIS servers, then drops a downloader. Its status messages are in Simplified Chinese.",
+     "why": "Exploitation is now automated, not only targeted. Apply the 8 Dec .NET update, restart servers and rotate machine keys.",
+     "note": "Scale figures differ by source: Huntress counts 3,395+ servers (as of 12 Dec), Hudson Rock 527 hosts, and Previdian 289,100+ attempts. These counts cover all NemesIIS exploitation, not only the worm.",
+     "source_url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+     "source_name": "The Hacker News",
+     "published": "2026-12-16T96",
+     "keywords": [
+      "Simplified Chinese"
+     ]
+    },
+    {
+     "title": "CISA: vCenter auth bypass CVE-2026-123903 exploited, fix by 18 Dec",
+     "date": "KEV 15 Dec",
+     "what": "This is a CVSS 9.8 flaw in vCenter's directory service (vmdir). It lets an unauthenticated attacker run privileged directory operations, possibly including creating admin accounts. Fixed versions: 9.0.2.0300, 9.1.2, 8.0 U3m and VCF 5.2.5.",
+     "why": "A rogue SSO admin account can survive patching, so check for unknown accounts after updating. This is a different bug from November's CVE-2026-123890.",
+     "note": "CISA confirms exploitation but not that attackers actually created admin accounts. The source gives no main Broadcom advisory ID.",
+     "source_url": "https://cyberpress.org/vmware-vcenter-flaw",
+     "source_name": "CyberPress",
+     "published": "2026-12-16T95",
+     "keywords": [
+      "CVSS 9.8",
+      "CVE-2026-123890"
+     ]
+    },
+    {
+     "title": "zotero-mcp-server release hijacked through its own CI",
+     "date": "Release 10 Dec · reported 15 Dec",
+     "what": "Unsigned commits pushed under the maintainer's identity made the project's release pipeline publish version 0.18.1 to PyPI, the MCP Registry and GHCR. It carried a macOS/Windows dropper and had valid PyPI provenance. Last good version: 0.18.0.",
+     "why": "MCP launchers that don't pin versions pulled the update automatically on restart. Pin exact versions, and treat any host with ~/.cache/zotero-mcp/.r as compromised.",
+     "note": "Sources differ on the affected versions: the CSA brief names 0.18.1, and a StepSecurity title it cites also mentions 0.18.2.",
+     "source_url": "https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-15/",
+     "source_name": "CSA CISO Briefing",
+     "published": "2026-12-16T94",
+     "keywords": [
+      "MCP Registry"
+     ]
+    },
+    {
+     "title": "Five critical orjson flaws won't be fixed upstream",
+     "date": "Reported 15 Dec",
+     "what": "Trail of Bits and OpenAI found heap overflows in orjson.dumps() and a cache-poisoning flaw in orjson.loads() that can make a signed JWT decode with different claims. The maintainer is unresponsive. CERT/CC is tracking it as VU#691395, and pip-audit/OSV flagged nothing at disclosure.",
+     "why": "About 17,000 PyPI packages depend on orjson, many in AI stacks. Interim fork: meteorjson, supported to 31 May 2027. Long-term options: stdlib json or jiter.",
+     "note": "No CVE IDs given. Affected versions go back to at least 3.10.6. The event date isn't stated.",
+     "source_url": "https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-15/",
+     "source_name": "CSA CISO Briefing",
+     "published": "2026-12-16T93",
+     "keywords": []
+    },
+    {
+     "title": "Mailbird Next installers and updates shipped malware",
+     "date": "Notice updated 13 Dec",
+     "what": "Some Windows x64 installers and in-app updates for version 4.38.2 were tampered with. Mailbird says version 4.39.1 detects and removes the malware.",
+     "why": "This is another case of attackers compromising an official software release channel. If you installed 4.38.2, update and run a full scan.",
+     "note": "The source doesn't give exact dates for when the malicious packages were served.",
+     "source_url": "https://blog.gridinsoft.com/mailbird-next-installer-malware/",
+     "source_name": "Gridinsoft",
+     "published": "2026-12-16T92",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Riyadh: ballistic missile and 3 drones intercepted; Houthis claim 6 attacks",
+     "date": "15 Dec",
+     "what": "Coalition spokesman al-Maliki said a missile was intercepted early Tuesday and three drones in the late morning. Saree claimed attacks on a Riyadh refinery and power station, Jeddah port, a Jubail petrochemical company and a Jazan camp. Houthi media say Saudi strikes killed 4 people in Taiz (3 of them children), 6 at a Saada gas station and 2 at a Mocha medical centre.",
+     "why": "Attacks on Riyadh are now almost daily, and Houthi claims are reaching Eastern Province industry (Jubail).",
+     "note": "Saudi Arabia has confirmed only the interceptions. The refinery, power station, Jeddah, Jubail and Jazan claims are unverified. Casualty figures come only from the Houthi side.",
+     "source_url": "https://www.usnews.com/news/world/articles/2026-12-15/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news",
+     "source_name": "AP via US News",
+     "published": "2026-12-16T99",
+     "keywords": [
+      "4 people",
+      "Eastern Province"
+     ]
+    },
+    {
+     "title": "Hormuz: Qatari LNG carrier among 4 ships hit; IRGC claims 2 mine strikes",
+     "date": "14–15 Dec",
+     "what": "Qatar's Nakilat confirmed the LNG carrier Al Kharsaah was damaged by an unidentified object, with no injuries. UKMTO counted four attacks on 14 Dec, including a bulk carrier 17 nm NE of Khasab. The IRGC says two tankers caught fire after hitting mines. The Pentagon puts the war's US death toll at 25 after two soldiers died in a 3 Dec vehicle crash in Jordan.",
+     "why": "Qatari LNG is now being hit directly, which adds to the risk to Gulf energy exports.",
+     "note": "The IRGC mine claims are unconfirmed, and the US disputes Iran's mine account. The LNG engine-room fire 11 nm W of Khasab may be the same incident as the 'tanker fire off Oman' in the 15 Dec briefing.",
+     "source_url": "https://www.brecorder.com/news/40453741/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines",
+     "source_name": "Business Recorder / Reuters",
+     "published": "2026-12-16T98",
+     "keywords": [
+      "Al Kharsaah",
+      "NE of Khasab"
+     ]
+    },
+    {
+     "title": "Ukraine–Russia record prisoner swap begins",
+     "date": "15 Dec",
+     "what": "Each side released 500 POWs in Belarus's Homel region, the first stage of a 3,404-person exchange agreed at US-mediated talks in Abu Dhabi. Zelensky said some of those freed are seriously ill or wounded.",
+     "why": "This is the only concrete result of the November talks. It comes alongside the planned holiday truces.",
+     "note": "Timing differs by source: AP and Belta say the swap finishes on 16 Dec, while Zelensky only said further stages would come 'in the very near future'.",
+     "source_url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war",
+     "source_name": "Al Jazeera",
+     "published": "2026-12-16T97",
+     "keywords": [
+      "Belarus's Homel",
+      "Abu Dhabi"
+     ]
+    },
+    {
+     "title": "Russian missiles kill 7 in Kyiv as the POW swap continues",
+     "date": "Night of 15 Dec",
+     "what": "Ballistic missiles killed 7 and wounded 12 in Kyiv and cut heating in two districts in sub-zero weather. One person was killed in Dnipro and two in Kirovohrad region. Witkoff and Kushner were due in Belarus on 16 Dec to oversee the exchange, and Kushner says the aim is about 3,400 releases in total.",
+     "why": "Zelensky says the attack undermines the humanitarian push ahead of the holiday truces.",
+     "note": "The exact time of the strike isn't given. The 500-for-500 first stage was already covered.",
+     "source_url": "https://www.arabnews.com/world/russia-hits-ukraine-with-deadly-strikes-despite-start-of-prisoner-swap-3016655",
+     "source_name": "Arab News / AFP",
+     "published": "2026-12-16T96",
+     "keywords": []
+    },
+    {
+     "title": "Saudi Arabia joins 7 states urging restraint in Sudan's Blue Nile",
+     "date": "15 Dec",
+     "what": "Foreign ministers of Saudi Arabia, Pakistan, Egypt, Kuwait, Oman, Qatar, Somalia and Türkiye raised concern over military escalation in Blue Nile and build-ups along Sudan's eastern borders.",
+     "why": "It suggests the Sudan war may be spreading toward Sudan's eastern borders. The UAE quit the Quad on Sudan this month.",
+     "note": "Single source, Pakistan-based Shafaqna, citing Pakistan's Foreign Office. The full statement wasn't opened.",
+     "source_url": "https://pakistan.shafaqna.com/EN/344687",
+     "source_name": "Shafaqna Pakistan",
+     "published": "2026-12-16T95",
+     "keywords": [
+      "Saudi Arabia",
+      "Blue Nile"
+     ]
+    },
+    {
+     "title": "Saudi Arabia will host the G20 in 2030",
+     "date": "15 Dec",
+     "what": "The Foreign Ministry welcomed the G20 leaders' decision to give the Kingdom the 2030 presidency and summit, and thanked the US for its current presidency.",
+     "why": "It's a major diplomatic win, coming as Houthi attacks on Saudi cities continue.",
+     "source_url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/16/saudi-arabia-says-it-will-host-g20-in-2030",
+     "source_name": "Al Arabiya",
+     "published": "2026-12-16T94",
+     "keywords": [
+      "Foreign Ministry"
+     ]
+    },
+    {
+     "title": "Iran orders strikes on US warships that come too close",
+     "date": "14–15 Dec",
+     "what": "SNSC secretary Mohsen Rezaei told IRIB that the General Staff issued the 'first order to break the blockade' a few days earlier: strike US warships that come within a certain distance. Late on 15 Dec he said steps to break the blockade were underway. Trump had said on 14 Dec, while hosting Khalid bin Salman: 'we may go offensive and just finish it all up.'",
+     "why": "Both sides are now openly threatening escalation. Bessent says Gulf oil output is back to pre-war levels.",
+     "note": "The distance isn't specified. A digest mentions '7 conditions' from Iran, but no primary source lists them. CNBC couldn't be opened, so Trump's quote comes via Rudaw.",
+     "source_url": "https://www.rudaw.net/english/categories/iran/1080611/iran-orders-armed-forces-to-break-us-naval-blockade-warns-american-warships",
+     "source_name": "Rudaw",
+     "published": "2026-12-16T93",
+     "keywords": [
+      "Mohsen Rezaei",
+      "General Staff"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [
+    {
+     "title": "China's FAST finds a pulsar that supernova models can't explain",
+     "date": "Article 15 Dec",
+     "what": "A 10-year review of FAST's results describes a pulsar whose spin axis lines up with its direction of travel in 3D. Current supernova models can't reproduce that.",
+     "why": "It's a clue to how neutron stars get their 'kick' when a star explodes.",
+     "note": "The review in The Innovation is dated 23 Aug 2026, and the popular article 15 Dec. No observation date is given.",
+     "source_url": "https://scitechdaily.com/the-worlds-largest-single-dish-radio-telescope-has-found-a-dead-star-that-scientists-cant-fully-explain/",
+     "source_name": "SciTechDaily",
+     "published": "2026-12-16T99",
+     "keywords": []
+    },
+    {
+     "title": "EU digital ID wallets due by 24 Dec, but most aren't ready",
+     "date": "Snapshot 14 Dec",
+     "what": "eIDAS 2.0 requires every EU state to offer a digital identity wallet by 24 Dec 2026. A 14 Dec snapshot shows only Denmark and Italy in production.",
+     "why": "Most member states look set to miss a legal deadline for a digital ID that banks and other regulated firms must accept from around Dec 2027.",
+     "note": "Single source (a CSA brief). The production count hasn't been checked against the EU's own tracking.",
+     "source_url": "https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-15/",
+     "source_name": "CSA CISO Briefing",
+     "published": "2026-12-16T98",
+     "keywords": []
+    },
+    {
+     "title": "'Fire amoeba' breaks the heat record for complex life",
+     "date": "14 Dec",
+     "what": "Incendiamoeba cascadensis, found in hot springs in Lassen Volcanic National Park, grows at 63°C and survives 70°C. The previous limit for eukaryotes was about 60°C. Syracuse University; published in Cell.",
+     "why": "It changes where scientists think complex life can survive, on Earth and possibly elsewhere.",
+     "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+     "source_name": "ScienceDaily",
+     "published": "2026-12-16T97",
+     "keywords": [
+      "Lassen Volcanic National Park"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [
+    {
+     "title": "First new US land mammal in 88 years: a tiny Colorado shrew",
+     "date": "Published 14 Dec",
+     "what": "CU Boulder (Christy McCain) described Sorex miipuvuchi from the San Juan Mountains. It's about 3 inches long, weighs about 1–3 g, and is named after the Ute word for 'tiny'. Micro-CT scans and genome sequencing confirmed it. The last comparable find was a pocket mouse in 1938.",
+     "why": "Undescribed mammals can still turn up in well-studied places. Its range and population are unknown.",
+     "note": "Sources give 14 or 15 Dec as the Journal of Mammalogy date. The Phys.org page didn't open.",
+     "source_url": "https://newatlas.com/biology/first-us-land-mammal",
+     "source_name": "New Atlas",
+     "published": "2026-12-16T99",
+     "keywords": [
+      "Christy McCain",
+      "San Juan Mountains"
+     ]
+    },
+    {
+     "title": "Rare patas monkeys return to the western Serengeti",
+     "date": "Sightings May 2025–Nov 2026 · reported 14 Dec",
+     "what": "Critically endangered southern patas monkeys, unseen in the area since 2023, were spotted 19 times. Groups of up to 40 included six mothers with infants (Grumeti Fund monitoring).",
+     "why": "There are signs the species is recovering in an area where it had disappeared.",
+     "source_url": "https://news.mongabay.com/short-article/2026/12/monkey-day-new-species-discoveries-and-hopeful-signs-for-rare-monkeys/",
+     "source_name": "Mongabay",
+     "published": "2026-12-16T98",
+     "keywords": [
+      "Grumeti Fund"
+     ]
+    },
+    {
+     "title": "Fossil vomit shows Jurassic plesiosaurs fed on shellfish",
+     "date": "13 Dec",
+     "what": "More than 20 regurgitalites from off Norway hold bivalves, crinoids and belemnites but no fish. That suggests plesiosaurs fed on the deep seabed and then brought up the indigestible remains near shore (Geological Magazine; Equinor's Dirk Knaust).",
+     "why": "It's rare direct evidence of how these reptiles fed.",
+     "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+     "source_name": "ScienceDaily",
+     "published": "2026-12-16T97",
+     "keywords": [
+      "Geological Magazine",
+      "Equinor's Dirk Knaust"
+     ]
+    },
+    {
+     "title": "Brazil's new jaguar refuge closes a gap in a cross-border corridor",
+     "older": true,
+     "date": "10 Dec",
+     "what": "Mato Grosso created the ~45,000 ha Jaguar Wildlife Refuge in the Pantanal near Porto Jofre, with $15M in funding to 2030 (Panthera). It links two parks and Bolivia's San Matías into a 3.5M ha corridor.",
+     "why": "Jaguars need large connected territory, and landowners were compensated before the refuge was created.",
+     "note": "Sources give the area as 44,382 ha, 45,000 ha or 111,000 acres (~45,000 ha).",
+     "source_url": "https://correiodoestado.com.br/cidades/2026/12/10/pantanal-ganha-refugio-de-44-mil-hectares-para-a-onca-pintada-e-fecha-corredor-de-35-milhoes-de-hectares.html",
+     "source_name": "Correio do Estado",
+     "published": "2026-12-16T96",
+     "keywords": [
+      "$15M",
+      "3.5M"
+     ]
+    }
+   ]
+  }
+ ],
+ "radar": [
+  {
+   "title": "POW swap stage 2",
+   "text": "Check whether the remaining ~2,400 prisoners are exchanged on 16 Dec as planned."
+  },
+  {
+   "title": "Eastern Province",
+   "text": "The Houthis are now claiming attacks on Jubail. Watch for any Saudi confirmation or air-defence activity near Dammam and Jubail."
+  },
+  {
+   "title": "Hormuz",
+   "text": "Watch for the first Iranian move against a US escort ship under the new order, and whether Washington goes offensive."
+  },
+  {
+   "title": "Anthropic unlock",
+   "text": "How ANT trades now that up to 303M shares can be sold, ahead of its 21 Dec Nasdaq-100 entry."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Anthropic — Disrupting a deceptive recruitment operation",
+   "url": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  {
+   "name": "Venture Atlas — 43,000 Claude agents",
+   "url": "https://www.ventureatlas.org/news/2026-12-15-anthropic-agent-teams"
+  },
+  {
+   "name": "OpenAI — Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive/"
+  },
+  {
+   "name": "The Decoder — Gemini agent",
+   "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/"
+  },
+  {
+   "name": "The Neuron — AI digest 15 Dec",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/"
+  },
+  {
+   "name": "The Hacker News — NetScaler SVM AI agent",
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+  },
+  {
+   "name": "The Hacker News — NemesIIS worm",
+   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+  },
+  {
+   "name": "Cyber Security News — Trend Micro breach",
+   "url": "https://cybersecuritynews.com/trend-micro-data-breach"
+  },
+  {
+   "name": "SecurityWeek — Kryptos Logic / Intellexa",
+   "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/"
+  },
+  {
+   "name": "AP via US News — Riyadh interceptions",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-15/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news"
+  },
+  {
+   "name": "The New Arab — Houthi six attacks",
+   "url": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia"
+  },
+  {
+   "name": "Business Recorder — Hormuz LNG tanker",
+   "url": "https://www.brecorder.com/news/40453741/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines"
+  },
+  {
+   "name": "ABC News — Iran live updates 15 Dec",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+  },
+  {
+   "name": "Al Jazeera — Prisoner swap",
+   "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+  },
+  {
+   "name": "AP via News4JAX — OpenAI federal agency",
+   "url": "https://www.news4jax.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/"
+  },
+  {
+   "name": "OpenAI — Deprecations",
+   "url": "https://developers.openai.com/api/docs/deprecations"
+  },
+  {
+   "name": "CyberPress — vCenter CVE-2026-123903",
+   "url": "https://cyberpress.org/vmware-vcenter-flaw"
+  },
+  {
+   "name": "CSA CISO Briefing 15 Dec",
+   "url": "https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-15/"
+  },
+  {
+   "name": "Gridinsoft — Mailbird",
+   "url": "https://blog.gridinsoft.com/mailbird-next-installer-malware/"
+  },
+  {
+   "name": "Arab News — Kyiv strikes",
+   "url": "https://www.arabnews.com/world/russia-hits-ukraine-with-deadly-strikes-despite-start-of-prisoner-swap-3016655"
+  },
+  {
+   "name": "Rudaw — Iran blockade order",
+   "url": "https://www.rudaw.net/english/categories/iran/1080611/iran-orders-armed-forces-to-break-us-naval-blockade-warns-american-warships"
+  },
+  {
+   "name": "Garowe Online — Hormuz live",
+   "url": "https://www.garoweonline.com/en/live/hormuz-tensions-flare-as-iran-warns-us"
+  },
+  {
+   "name": "Al Arabiya — G20 2030",
+   "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/16/saudi-arabia-says-it-will-host-g20-in-2030"
+  },
+  {
+   "name": "Shafaqna — Sudan statement",
+   "url": "https://pakistan.shafaqna.com/EN/344687"
+  },
+  {
+   "name": "SciTechDaily — FAST pulsar",
+   "url": "https://scitechdaily.com/the-worlds-largest-single-dish-radio-telescope-has-found-a-dead-star-that-scientists-cant-fully-explain/"
+  },
+  {
+   "name": "ScienceDaily — fire amoeba",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+  },
+  {
+   "name": "New Atlas — Colorado shrew",
+   "url": "https://newatlas.com/biology/first-us-land-mammal"
+  },
+  {
+   "name": "Mongabay — Monkey Day",
+   "url": "https://news.mongabay.com/short-article/2026/12/monkey-day-new-species-discoveries-and-hopeful-signs-for-rare-monkeys/"
+  },
+  {
+   "name": "ScienceDaily — plesiosaur regurgitalites",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+  },
+  {
+   "name": "Correio do Estado — jaguar refuge",
+   "url": "https://correiodoestado.com.br/cidades/2026/12/10/pantanal-ganha-refugio-de-44-mil-hectares-para-a-onca-pintada-e-fecha-corredor-de-35-milhoes-de-hectares.html"
+  }
+ ],
+ "terms": {
+  "Muse": "Meta's AI assistant and the family of AI models behind it.",
+  "malware": "Harmful software, such as programs that steal passwords or lock files.",
+  "CISA": "The US government agency responsible for cybersecurity.",
+  "ballistic missiles": "Missiles that fly a high, arcing path, very fast on the way down. Hard to intercept, but launches are easy to detect.",
+  "IRGC": "Islamic Revolutionary Guard Corps, Iran's powerful military force that is separate from its regular army.",
+  "petrochemical": "Chemicals made from oil and gas, used for plastics, fertiliser and many other goods.",
+  "NemesIIS": "The nickname for CVE-2026-142748, a critical Microsoft IIS web-server flaw mass-exploited since 9 Dec.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy office that collects and shares reports of attacks on ships.",
+  "vCenter": "VMware's control panel for managing all of a company's virtual servers.",
+  "worm": "Malware that spreads by itself from one computer to another.",
+  "Khasab": "A port town in Oman on the Musandam peninsula, next to the Strait of Hormuz.",
+  "Taiz": "A large city in south-west Yemen, held by the recognised government and surrounded by the Houthis.",
+  "machine keys": "Secret keys that ASP.NET sites use to trust their own data. An attacker who has them can forge it and take over.",
+  "IIS": "Microsoft's web server software, built into Windows Server.",
+  "JSON": "A simple text format that apps use to exchange data."
+ }
+}
