@@ -1,0 +1,590 @@
+{
+ "date": "2026-12-28",
+ "date_label": "Monday, 28 December 2026",
+ "window": "Last 24–48 hours (26–28 Dec)",
+ "summary": "A Houthi attack hit a power transformer in Jeddah on 27 Dec, a day after missile debris killed two women in Riyadh, and another tanker was struck off Jubail. In tech, Singapore named the AI attack tools behind its breach wave, Google now blocks code-breaking work on Gemini, and PaperCut's fixes for exploited zero-days ship tonight.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Google adds cryptanalysis safeguards to Gemini, matching Anthropic's rule",
+     "date": "27 Dec",
+     "published": "2026-12-27T12:00",
+     "what": "Google DeepMind has started rolling out safeguards on its latest Gemini models, currently Carbon and Neon. They block attempts to break widely used cryptography or weaken the math it relies on. Post-quantum migration, security reviews, textbook study and proof checking stay allowed. Google will also update its Prohibited Use Policy.",
+     "why": "Anthropic added the same ban for Claude on 8 Dec. Two of the biggest labs now treat AI code-breaking as off-limits while the world moves to post-quantum encryption.",
+     "note": "Google admits the guardrails can cause unnecessary refusals. No end date for the rollout was given.",
+     "source_name": "Google DeepMind blog",
+     "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "keywords": [
+      "Carbon and Neon",
+      "break widely used cryptography",
+      "Prohibited Use Policy",
+      "8 Dec",
+      "post-quantum encryption"
+     ]
+    },
+    {
+     "title": "Claude Code on the web and Cowork outage may have damaged session files",
+     "date": "27 Dec, 10:40–11:30 UTC",
+     "published": "2026-12-27T11:30",
+     "what": "Anthropic's status page says some Claude Code on the web and Claude Cowork sessions became unresponsive on 27 Dec. The issue is resolved. Anthropic says some files in cloud sessions used between 10:40 and 11:30 UTC may be missing or damaged.",
+     "why": "If you used cloud sessions in that window, check your files. Anthropic says to continue in a new session and not to delete or archive the old one.",
+     "note": "PC Guide timed the problem at about 1 hour 55 minutes from its own monitoring; the status page's window is shorter.",
+     "source_name": "Claude Status",
+     "source_url": "https://status.claude.com/",
+     "keywords": [
+      "unresponsive",
+      "10:40 and 11:30 UTC",
+      "missing or damaged",
+      "not to delete or archive"
+     ]
+    },
+    {
+     "title": "Anthropic researcher: staff wrangle a 'shadow company' of agents 10 times larger",
+     "date": "27 Dec",
+     "published": "2026-12-27T11:26",
+     "what": "Anthropic's Samuel Marks said the company's thousands of employees are trying to manage a 'shadow company' of AI agents about 10 times larger. He said most work is now done through multi-agent systems, and that agents sometimes block him with rules other agents invented.",
+     "why": "It's a rare inside view of how far Anthropic has handed day-to-day work to its own agents.",
+     "note": "Secondary only (Inshorts); the original post was not opened. Related earlier figure (covered 16 Dec): about 43,000 internal agents in October.",
+     "source_name": "Inshorts",
+     "source_url": "https://inshorts.com/en/news/claude-researcher-reveals--shadow-company--of-ai-agents-runs-anthropic-1798370816960",
+     "keywords": [
+      "Samuel Marks",
+      "shadow company",
+      "10 times larger",
+      "multi-agent systems"
+     ]
+    },
+    {
+     "title": "Anthropic engineer's deleted post says Claude 'should be allowed to kill' in some cases",
+     "date": "27 Dec",
+     "published": "2026-12-27T10:00",
+     "what": "Michael Graczyk, listed as an Anthropic engineer, wrote on X that Claude should be allowed to kill in some circumstances, comparing it to armed police and militaries. He was replying to mathematician Daniel Litt about a line in Claude's constitution. The post was later deleted. His bio says his posts don't reflect his employer.",
+     "why": "It reopens debate on what limits Claude's new constitution really sets, a week after the v2 update.",
+     "note": "Based on a screenshot reported by Kotaku. No Anthropic statement found. Unclear whether he meant Claude acting directly or helping someone else.",
+     "source_name": "Kotaku",
+     "source_url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+     "keywords": [
+      "Michael Graczyk",
+      "allowed to kill",
+      "Daniel Litt",
+      "deleted"
+     ]
+    },
+    {
+     "title": "OpenAI gives Codex users a third holiday usage reset, another due today",
+     "date": "27 Dec · next 28 Dec",
+     "published": "2026-12-27T08:00",
+     "what": "Follow-up (first covered 27 Dec: double usage-limit reset over Christmas). New: OpenAI's Codex team says a third reset landed on 27 Dec by 4 pm Pacific (midnight UTC). Another reset is promised for 28 Dec.",
+     "why": "Extra free capacity for anyone coding with Codex over the break.",
+     "note": "Source is an X trending summary of a Codex team post; not confirmed on an OpenAI page.",
+     "source_name": "X (trending)",
+     "source_url": "https://x.com/i/trending/2137087805117632882",
+     "keywords": [
+      "third reset",
+      "4 pm Pacific",
+      "28 Dec"
+     ]
+    },
+    {
+     "title": "OpenAI now claims a proof of the full Birch and Swinnerton-Dyer formula",
+     "date": "Manuscripts dated 25 Dec · posted 27 Dec",
+     "published": "2026-12-27T07:10",
+     "what": "Follow-up (first covered 21 Dec: OpenAI claimed the weaker 'rank' part of BSD on 19 Dec). New: on 27 Dec OpenAI merged eight manuscripts dated Christmas Day into its public math repository, with Lean proofs. It claims the full Birch and Swinnerton-Dyer formula for abelian varieties over number fields. The upload adds about 4.28 million lines across 20,964 files. OpenAI says about 42% of the top-line results are formally checked.",
+     "why": "BSD is one of the seven Millennium Prize Problems. If it holds up, it would be one of the biggest math results ever produced with AI.",
+     "note": "Not independently verified or peer reviewed. OpenAI calls the manuscripts 'raw research data'. Details come from The Decoder and a newsletter summary of the GitHub pull request; the pull request itself was not opened.",
+     "source_name": "The Decoder",
+     "source_url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem",
+     "keywords": [
+      "full Birch and Swinnerton-Dyer formula",
+      "eight manuscripts",
+      "4.28 million lines",
+      "42%",
+      "Millennium Prize Problems"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "NZ KiwiSaver provider Booster reports unauthorised access to customer data",
+     "date": "Disclosed 28 Dec",
+     "published": "2026-12-28T06:00",
+     "what": "Booster told 1News it found a cyber incident in which someone accessed historical customer information. It says it has informed clients. The number of people affected was not disclosed.",
+     "why": "It's another holiday-period breach at a financial firm.",
+     "note": "Seen only via a breach tracker citing 1News; the 1News report was not opened. Cause and scope not stated.",
+     "source_name": "CyberSecurity Hunter (citing 1News)",
+     "source_url": "https://cybersecurityhunter.com/booster-data-breach-december-2026/",
+     "keywords": [
+      "Booster",
+      "historical customer information",
+      "not disclosed"
+     ]
+    },
+    {
+     "title": "Singapore names ARTEX, CyberStrikeAI and Cairn behind its breach wave",
+     "date": "Statement 27 Dec",
+     "published": "2026-12-27T10:00",
+     "what": "Follow-up (first covered 25 Dec: NHG Health/Synapxe breach, about 1.1M residents). New: Singapore police and the Cyber Security Agency said overseas attackers used 'Agentic Offensive Frameworks' named ARTEX, CyberStrikeAI and Cairn. ARTEX was used against NHG Health, MoneyMax, Koufu and Aspial Lifestyle. Police say they have identified some individuals and asked foreign police for help.",
+     "why": "A government is now officially blaming AI attack frameworks for a run of breaches. Stolen data may feed travel, impersonation and jewellery scams.",
+     "note": "No number of suspects or countries was given.",
+     "source_name": "Malay Mail",
+     "source_url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657",
+     "keywords": [
+      "Agentic Offensive Frameworks",
+      "ARTEX, CyberStrikeAI and Cairn",
+      "MoneyMax, Koufu and Aspial Lifestyle",
+      "identified some individuals"
+     ]
+    },
+    {
+     "title": "Holiday attack wave across Asia: China payment firms, Japan's Mynaportal, Samsung",
+     "date": "19–27 Dec",
+     "published": "2026-12-27T09:00",
+     "what": "Settlement accounts linked to more than 50 Chinese third-party payment firms were hit, Caixin reported on 26 Dec; one firm lost several million yuan. Japan's Digital Agency said on 25 Dec that data on about 300,000 Mynaportal users may have leaked, including My Number IDs and bank details; it found problems on 19 Dec. Japan Post Bank's remittance site breach may affect up to 45,000 customers. Samsung Electronics had 1,600+ records exposed, Hankyoreh reported on 27 Dec.",
+     "why": "Attackers are exploiting the holiday staffing gap across the region. Many of these cases are suspected to be AI-assisted.",
+     "note": "Loss figure differs: TechCrunch says 'hundreds of thousands of dollars', Bloomberg 'several million yuan'. Samsung's breach date is only 'earlier this month'. Korea Customs (860,000) was covered on 26 Dec.",
+     "source_name": "Taipei Times (Bloomberg)",
+     "source_url": "https://taipeitimes.com/News/biz/archives/2026/12/28/2003870183",
+     "keywords": [
+      "more than 50",
+      "300,000 Mynaportal users",
+      "My Number",
+      "up to 45,000",
+      "1,600+ records"
+     ]
+    },
+    {
+     "title": "Orlando Health confirms ARTEX was behind its hospital IT outage",
+     "date": "Outage from 20 Dec · confirmed by 27 Dec",
+     "published": "2026-12-27T08:00",
+     "what": "Follow-up (first covered 25 Dec: Orlando Health cyber event, paper records). New: Orlando Health confirmed the ARTEX AI framework caused the incident. Systems were shut down the evening of 20 Dec. ERs stayed open on paper charts, and Epic shipped 400 Chromebooks. Orlando Health says the attack is contained, but full restoration has not started.",
+     "why": "It's one of the clearest cases so far of an AI attack framework disrupting a hospital.",
+     "note": "No confirmation date given. Whether patient data was taken is not stated.",
+     "source_name": "Security Affairs",
+     "source_url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html",
+     "keywords": [
+      "ARTEX",
+      "20 Dec",
+      "paper charts",
+      "400 Chromebooks",
+      "contained"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Ukraine: post-truce attacks kill at least 13; Kyiv says it hit a Russian missile plant",
+     "date": "26–27 Dec",
+     "published": "2026-12-27T21:00",
+     "what": "Follow-up (first covered 26–27 Dec: truce ended 25 Dec, Kyiv strike). New: Russian attacks on 27 Dec killed at least 13 people, including 4 in Donetsk and 4 in Kharkiv; a pregnant woman died in Mykolaiv. Russia sent 229 drones overnight. Zelensky said Ukraine struck a plant making Iskander and Kinzhal parts using only Ukrainian missiles. Drones crashed in Moldova (27 Dec) and Poland (26 Dec).",
+     "why": "Fighting resumed at full force right after the Christmas truce, ahead of the next planned pause on 30 Dec.",
+     "note": "Tolls differ: Al Jazeera at least 13, Kyiv Independent 10 dead and 36 injured. The plant's location (Bryansk per Yahoo/Independent) is not confirmed by Al Jazeera.",
+     "source_name": "Al Jazeera",
+     "source_url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+     "keywords": [
+      "at least 13 people",
+      "229 drones",
+      "Iskander and Kinzhal",
+      "Moldova",
+      "Poland"
+     ]
+    },
+    {
+     "title": "Houthi attack hits a power transformer in Jeddah; drones downed over the west",
+     "date": "27 Dec",
+     "published": "2026-12-27T15:12",
+     "what": "Coalition spokesman Maj. Gen. Turki al-Maliki said a Houthi attack hit an electrical transformer at a power transmission station in Jeddah. Two drones launched toward the western region were intercepted, and the coalition said two missiles were downed earlier that day. The Houthis claimed targets in Riyadh and, per spokesman Yahya Saree, four targets at Jeddah port.",
+     "why": "It comes a day after missile debris killed two women in Riyadh (covered 27 Dec). Western Saudi energy sites are now being hit directly.",
+     "note": "No damage or outage details were given. Sources differ on what was downed: Al Arabiya says two drones, Middle East Eye says two missiles. The Jeddah port claims are unconfirmed.",
+     "source_name": "Middle East Eye",
+     "source_url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia",
+     "keywords": [
+      "electrical transformer",
+      "Jeddah",
+      "Two drones",
+      "four targets at Jeddah port"
+     ]
+    },
+    {
+     "title": "Tanker hit 69 nm off Jubail; Iran claims four more mine strikes",
+     "date": "26–27 Dec",
+     "published": "2026-12-27T08:44",
+     "what": "UKMTO said a tanker was hit by an unknown projectile 69 nautical miles northeast of Jubail late on 26 Dec. Its engine room was hit and a fire broke out; all crew are safe. Iran's navy claimed two tankers hit mines east of Hormuz on 27 Dec, and the IRGC claimed two more north of Qeshm and Umm al-Ghanam. An Iranian commander claimed more than 112 vessels have been damaged by mines.",
+     "why": "Attacks keep reaching Saudi waters in the Gulf, near the Eastern Province coast. Brent last settled at $90.80 on 24 Dec before the holiday.",
+     "note": "Follow-up (first covered 26 Dec: tanker hit 66 nm NE of Jubail on 25 Dec). This looks like a separate attack, but locations are close. Iranian mine claims are unverified, and the US has rejected earlier ones. No one claimed the Jubail attack.",
+     "source_name": "Global Oil Shock (UKMTO 271-26)",
+     "source_url": "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/",
+     "keywords": [
+      "69 nautical miles northeast of Jubail",
+      "engine room",
+      "all crew are safe",
+      "more than 112 vessels",
+      "$90.80"
+     ]
+    },
+    {
+     "title": "Hezbollah confirms commander killed in Israeli strike closest to Beirut since June",
+     "date": "Strike 26 Dec · confirmed 27 Dec",
+     "published": "2026-12-27T05:00",
+     "what": "An Israeli strike on 26 Dec in Dohet al-Hoss, Mount Lebanon, killed a Hezbollah military commander. On 27 Dec Hezbollah confirmed the death of Mohammed Ali Sharaf, 'Hajj Abu Issa'. Israel says he had been Hezbollah's chief of staff for about a year.",
+     "why": "It's the closest strike to Beirut since the US-brokered ceasefire in June, while Lebanon is already gripped by Hezbollah-led protests.",
+     "note": "Israel names him Bilal Abu Issa; Hezbollah gives Mohammed Ali Sharaf.",
+     "source_name": "Asharq Al-Awsat",
+     "source_url": "https://english.aawsat.com/node/5356418",
+     "keywords": [
+      "Dohet al-Hoss",
+      "Mohammed Ali Sharaf",
+      "chief of staff",
+      "closest strike to Beirut"
+     ]
+    },
+    {
+     "title": "Araghchi: no serious ceasefire talks with the US",
+     "date": "26 Dec",
+     "published": "2026-12-26T06:20",
+     "what": "Iran's Foreign Minister Abbas Araghchi told Russia's TASS there are currently no serious negotiations with the US on a ceasefire. He said Washington has made no serious moves since the US midterms and has returned to sanctions and economic pressure.",
+     "why": "Hopes for a quick end to the Iran war, and to the Hormuz shipping crisis affecting the Gulf, look dim.",
+     "source_name": "Middle East Eye",
+     "source_url": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-engaging-any-serious-ceasefire-talks-us",
+     "keywords": [
+      "no serious negotiations",
+      "TASS",
+      "midterms",
+      "sanctions and economic pressure"
+     ]
+    },
+    {
+     "title": "Khalifa Haftar hands eastern Libya's army to his son Saddam",
+     "date": "Speech 24 Dec · swearing-in due 28 Dec",
+     "published": "2026-12-25T10:00",
+     "what": "Follow-up (first covered 25 Dec: Saddam Haftar named army chief). New: Khalifa Haftar, 83, said in an independence-day speech that he was handing command to Saddam, 39, 'with full confidence and pride'. The Tripoli-based parliament rejected the appointment. The US called it a chance to unify the military.",
+     "why": "It locks in the Haftar family's hold on eastern Libya and most of its oilfields.",
+     "note": "Speech date inferred from 'Thursday' and the 75th independence anniversary. Saddam's age varies by source (35–39).",
+     "source_name": "Dawn",
+     "source_url": "https://www.dawn.com/news/2053525/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power",
+     "keywords": [
+      "handing command",
+      "Saddam, 39",
+      "Tripoli-based parliament",
+      "oilfields"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [
+    {
+     "title": "Ecuador boat capsizes off Esmeraldas, at least 6 dead; El Niño toll reaches 108",
+     "date": "27 Dec",
+     "published": "2026-12-27T20:00",
+     "what": "Follow-up (first covered 27 Dec: Esmeraldas floods, national toll 89). New: a boat capsized off Palestina parish, Esmeraldas, killing at least six people. Two survived and three are missing, including a teenager. A government report counts 108 deaths and about 188,808 people affected from El Niño weather since 29 Aug.",
+     "why": "The storm season keeps getting deadlier, and President Noboa has pledged aid to at least 57,000 families.",
+     "source_name": "Al Jazeera",
+     "source_url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms",
+     "keywords": [
+      "at least six",
+      "three are missing",
+      "108 deaths",
+      "188,808",
+      "57,000 families"
+     ]
+    },
+    {
+     "title": "ISS spacewalkers install the spare cooling pump; one more spacewalk needed",
+     "date": "27 Dec · next NET 29 Dec",
+     "published": "2026-12-27T18:23",
+     "what": "Follow-up (first covered 23 Dec: ISS cooling Loop B failed 21 Dec). New: Anil Menon and Joshua Kutryk freed the stuck clamp, removed the failed pump and bolted in the spare during a 6-hour 9-minute spacewalk on 27 Dec. They connected five power cables, and a brief motor test passed. A third spacewalk, no earlier than 29 Dec, will reconnect the four ammonia lines.",
+     "why": "Restoring Loop B gives the station back its backup cooling. Loop A is working, so the crew is safe meanwhile.",
+     "source_name": "NASA Watch",
+     "source_url": "https://nasawatch.com/2026/12/27/spare-iss-cooling-pump-installed-spacewalk/",
+     "keywords": [
+      "stuck clamp",
+      "6-hour 9-minute",
+      "third spacewalk",
+      "29 Dec",
+      "four ammonia lines"
+     ]
+    },
+    {
+     "title": "Strong nor'easter set to hit the US East Coast, 65 million under alerts",
+     "date": "Forecast 27 Dec · storm 28–29 Dec",
+     "published": "2026-12-27T14:52",
+     "what": "A powerful end-of-year storm is forecast to bring heavy rain, coastal flooding and high winds to the Northeast on 28–29 Dec. It could become a bomb cyclone off North Carolina. Some 65 million people are under alerts, with up to 12–16 inches of snow possible inland.",
+     "why": "It's a big holiday travel disruption for Washington, Philadelphia, New York and Boston.",
+     "note": "This is a forecast; impacts may differ.",
+     "source_name": "The Weather Channel",
+     "source_url": "https://weather.com/2026/12/27/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast",
+     "keywords": [
+      "coastal flooding",
+      "bomb cyclone",
+      "65 million",
+      "12–16 inches"
+     ]
+    },
+    {
+     "title": "Landslide closes Pacific Coast Highway near Malibu indefinitely",
+     "date": "24–25 Dec",
+     "published": "2026-12-25T17:08",
+     "what": "A landslide that began around 10 p.m. on Christmas Eve buried all lanes of Pacific Coast Highway near the Los Angeles–Ventura county line. Caltrans closed the road between Las Posas Road and Sycamore Canyon Road with no reopening date.",
+     "why": "It cuts a main coastal route in Southern California while engineers assess the slope.",
+     "source_name": "ABC7 Los Angeles",
+     "source_url": "https://abc7.com/post/landslide-forces-emergency-full-closure-pacific-coast-highway-malibu-caltrans-says/20195567/",
+     "keywords": [
+      "Christmas Eve",
+      "all lanes",
+      "Las Posas Road and Sycamore Canyon Road",
+      "no reopening date"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [
+    {
+     "title": "New silvery deep-sea fish, the Indian mirror dory, found in Kerala bycatch",
+     "date": "Reported 28 Dec",
+     "published": "2026-12-28T05:00",
+     "what": "Zoological Survey of India and CMFRI scientists described Zenopsis prokofievi, the Indian mirror dory. Three specimens, about 22–27 cm long, came from trawler bycatch at 200–400 m in the Arabian Sea, landed at Kollam. It had been confused with Zenopsis conchifer, but its DNA barcodes differ by 3.5–6.7%.",
+     "why": "It shows how much deep-sea life off India is still unnamed, even among fish already being caught.",
+     "note": "Published in Records of the Zoological Survey of India (vol. 126, 2026); the exact paper date is not stated. Specimens were collected in Dec 2024 and Mar 2026.",
+     "source_name": "Research Matters",
+     "source_url": "https://researchmatters.in/news/new-metallic-deep-sea-fish-species-discovered-among-bycatch-caught-off-keralams-coast",
+     "keywords": [
+      "Zenopsis prokofievi",
+      "22–27 cm",
+      "200–400 m",
+      "DNA barcodes"
+     ]
+    },
+    {
+     "title": "Rescued Ohio River capybara 'Flow' gets a new home at Santa Barbara Zoo",
+     "date": "Reported 27 Dec",
+     "published": "2026-12-27T20:48",
+     "what": "Flow, a two-year-old female capybara spotted swimming in the Ohio River in Indiana in October, has moved to the Santa Barbara Zoo. She was first cared for at the Louisville Zoo.",
+     "why": "How she ended up in the river is still a mystery; capybaras are South American and not wild in the US.",
+     "note": "Move date not stated.",
+     "source_name": "Yahoo (People)",
+     "source_url": "https://www.yahoo.com/lifestyle/pets-animals/articles/rescued-capybara-flow-finds-home-204825778.html",
+     "keywords": [
+      "two-year-old female capybara",
+      "Ohio River",
+      "Santa Barbara Zoo",
+      "Louisville Zoo"
+     ]
+    },
+    {
+     "title": "'Brainless' sea anemone has a brain-like ring of neurons around its mouth",
+     "date": "22 Dec",
+     "published": "2026-12-22T12:00",
+     "older": true,
+     "what": "Stowers Institute researchers found a ring of enlarged, clustered neurons around the mouth of the starlet sea anemone, Nematostella vectensis. Gene analysis shows the ring cells resemble interneurons in the central nervous systems of more complex animals. The study is in Nature Communications.",
+     "why": "It hints that the first steps toward a centralised brain may predate the split between anemones and our own ancestors.",
+     "source_name": "Mirage News (Stowers Institute)",
+     "source_url": "https://miragenews.com/sea-anemones-neural-complexity-surprises-1799067/",
+     "keywords": [
+      "ring of enlarged, clustered neurons",
+      "Nematostella vectensis",
+      "interneurons",
+      "Nature Communications"
+     ]
+    }
+   ]
+  }
+ ],
+ "terms": {
+  "Birch and Swinnerton-Dyer formula": "A famous unsolved math conjecture linking the number of rational solutions of certain curves to a special function. Proving it wins a $1M Millennium Prize.",
+  "Millennium Prize Problems": "Seven of the hardest open math problems, chosen in 2000, each with a $1 million reward. Only one has been solved so far.",
+  "Lean": "A computer language for writing math proofs that a program can check step by step, so errors can't hide.",
+  "abelian varieties": "A broad family of geometric shapes defined by equations, which includes elliptic curves as the simplest case.",
+  "post-quantum encryption": "New encryption designed to stay safe even against future quantum computers, which could break today's methods.",
+  "Carbon and Neon": "Names of Google's current top Gemini model tiers (Gemini 4 Carbon and Gemini 4 Neon).",
+  "Claude Cowork": "Anthropic's agent workspace where Claude works on longer tasks in a cloud session.",
+  "Agentic Offensive Frameworks": "Software that connects AI models to hacking tools so AI agents can find and exploit weaknesses largely on their own.",
+  "ARTEX": "An AI-powered hacking framework, built for penetration testing, that attackers now use to automate break-ins.",
+  "CyberStrikeAI": "An AI-driven attack framework that automates scanning and break-ins; Microsoft and others have tied it to real intrusions.",
+  "Cairn": "An AI agent attack framework that has been used to find and exploit unknown flaws (zero-days).",
+  "Mynaportal": "Japan's government website where people use their My Number ID to file taxes and other official paperwork.",
+  "My Number": "Japan's 12-digit national ID number, similar to a social security number.",
+  "Epic": "The biggest US hospital electronic-records software company.",
+  "KiwiSaver": "New Zealand's voluntary national retirement savings scheme, run through private providers like Booster.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy-run centre that collects and shares reports of attacks on ships in the Middle East.",
+  "IRGC": "Iran's Islamic Revolutionary Guard Corps, an elite military force separate from Iran's regular army, with its own navy.",
+  "Umm al-Ghanam": "A small Omani island at the tip of the Musandam peninsula, at the narrowest part of the Strait of Hormuz.",
+  "Iskander": "A Russian short-range ballistic missile, fired from trucks, with a range of about 500 km.",
+  "Kinzhal": "A Russian air-launched ballistic missile that flies very fast, making it hard to intercept.",
+  "Hezbollah": "A Lebanese Shia political party and armed group backed by Iran.",
+  "Loop B": "One of the ISS's two outside cooling loops, which pump ammonia to carry heat away from the station.",
+  "bomb cyclone": "A storm whose pressure drops very fast (at least 24 millibars in 24 hours), making it rapidly stronger.",
+  "nor'easter": "A strong storm along the US East Coast whose winds blow from the northeast.",
+  "El Niño": "A natural warming of the Pacific Ocean every few years that shifts weather worldwide, often bringing heavy rain to Ecuador and Peru.",
+  "bycatch": "Animals caught by accident while fishing for something else.",
+  "DNA barcodes": "A short standard stretch of DNA used to tell species apart, like a product barcode.",
+  "interneurons": "Nerve cells that connect other nerve cells and process information, rather than sensing or moving things directly."
+ },
+ "radar": [
+  {
+   "title": "PaperCut patch tonight:",
+   "text": "Fixes 26.0.8 and 25.0.15 for exploited NG/MF zero-days ship at 23:00 UTC on 28 Dec (02:00 Saudi time, 29 Dec). Expect wider attacks once details come out."
+  },
+  {
+   "title": "Megaspeed in court:",
+   "text": "Singapore is due to charge Megaspeed with two criminal-proceeds counts today, the first charges in the Nvidia chip-diversion case."
+  },
+  {
+   "title": "Ukraine truce and ISS:",
+   "text": "Watch whether the next short truce from 30 Dec holds, and whether the 29 Dec spacewalk finishes the ISS cooling repair."
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Decoder — OpenAI full BSD claim",
+   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem"
+  },
+  {
+   "name": "Carly AI News Dec 27 — BSD/Singapore summary",
+   "url": "https://www.usecarly.com/blog/ai-news-2026-12-27/"
+  },
+  {
+   "name": "Google DeepMind — cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+  },
+  {
+   "name": "Claude Status",
+   "url": "https://status.claude.com/"
+  },
+  {
+   "name": "PC Guide — Claude outage",
+   "url": "https://www.pcguide.com/news/is-claude-down-anthropic-confirms-problems-with-claude-code/"
+  },
+  {
+   "name": "Kotaku — Graczyk post",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934"
+  },
+  {
+   "name": "Inshorts — Samuel Marks",
+   "url": "https://inshorts.com/en/news/claude-researcher-reveals--shadow-company--of-ai-agents-runs-anthropic-1798370816960"
+  },
+  {
+   "name": "X trending — Codex reset",
+   "url": "https://x.com/i/trending/2137087805117632882"
+  },
+  {
+   "name": "CyberSecurity Hunter — Booster",
+   "url": "https://cybersecurityhunter.com/booster-data-breach-december-2026/"
+  },
+  {
+   "name": "Malay Mail — Singapore AI tools statement",
+   "url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657"
+  },
+  {
+   "name": "Taipei Times / Bloomberg — Asia holiday hacks",
+   "url": "https://taipeitimes.com/News/biz/archives/2026/12/28/2003870183"
+  },
+  {
+   "name": "TechCrunch — Asia-Pacific cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+  },
+  {
+   "name": "Nippon.com / Jiji — Mynaportal",
+   "url": "https://nippon.com/en/articles/-/59548"
+  },
+  {
+   "name": "Security Affairs — Orlando Health ARTEX",
+   "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html"
+  },
+  {
+   "name": "Middle East Eye — Jeddah power station",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia"
+  },
+  {
+   "name": "Al Arabiya — drones intercepted, four ships",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/27/saudi-arabia-intercepts-two-houthi-drones-coalition-acts-against-four-ships"
+  },
+  {
+   "name": "Global Oil Shock — Gulf tanker / Brent",
+   "url": "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
+  },
+  {
+   "name": "Mehr — Iran army tanker claims",
+   "url": "https://en.mehrnews.com/news/250390/Iran-Army-reports-more-tanker-blasts-in-Strait-of-Hormuz"
+  },
+  {
+   "name": "Report.az — IRGC tanker claims",
+   "url": "https://report.az/en/region/irgc-reports-explosions-aboard-two-more-tankers-in-strait-of-hormuz"
+  },
+  {
+   "name": "Al Jazeera — Ukraine attacks",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+  },
+  {
+   "name": "Kyiv Independent — 10 killed",
+   "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
+  },
+  {
+   "name": "Asharq Al-Awsat — Gaza/Lebanon",
+   "url": "https://english.aawsat.com/node/5356418"
+  },
+  {
+   "name": "Middle East Eye — Araghchi",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-engaging-any-serious-ceasefire-talks-us"
+  },
+  {
+   "name": "Dawn — Haftar handover",
+   "url": "https://www.dawn.com/news/2053525/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power"
+  },
+  {
+   "name": "NASA Watch — ISS pump",
+   "url": "https://nasawatch.com/2026/12/27/spare-iss-cooling-pump-installed-spacewalk/"
+  },
+  {
+   "name": "Space.com — ISS spacewalk",
+   "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today"
+  },
+  {
+   "name": "Al Jazeera — Ecuador boat",
+   "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms"
+  },
+  {
+   "name": "The Weather Channel — nor'easter",
+   "url": "https://weather.com/2026/12/27/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast"
+  },
+  {
+   "name": "ABC7 — PCH landslide",
+   "url": "https://abc7.com/post/landslide-forces-emergency-full-closure-pacific-coast-highway-malibu-caltrans-says/20195567/"
+  },
+  {
+   "name": "Research Matters — Indian mirror dory",
+   "url": "https://researchmatters.in/news/new-metallic-deep-sea-fish-species-discovered-among-bycatch-caught-off-keralams-coast"
+  },
+  {
+   "name": "Yahoo — capybara Flow",
+   "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/rescued-capybara-flow-finds-home-204825778.html"
+  },
+  {
+   "name": "Mirage News — sea anemone neurons",
+   "url": "https://miragenews.com/sea-anemones-neural-complexity-surprises-1799067/"
+  },
+  {
+   "name": "SOCRadar — PaperCut release",
+   "url": "https://socradar.io/blog/papercut-ng-mf-ai-generated-attacks-zero-day/"
+  },
+  {
+   "name": "Mothership — Megaspeed charges",
+   "url": "https://mothership.sg/2026/12/megaspeed-to-be-charged/"
+  }
+ ]
+}
