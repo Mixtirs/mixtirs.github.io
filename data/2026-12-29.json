@@ -1,0 +1,612 @@
+{
+ "date": "2026-12-29",
+ "date_label": "Tuesday, 29 December 2026",
+ "window": "Last 24–48 hours (27–29 Dec)",
+ "summary": "US F-35s struck a naval shipyard in Havana on 28 Dec, the most direct US attack on Cuba since 1961; Cuba cut diplomatic ties. In Saudi Arabia, three more Houthi drones were downed, and in tech Anthropic pulled a hidden device-check module from Claude Desktop after a backlash.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic removes hidden 'Umber Finch' device-check module from Claude Desktop",
+     "date": "28 Dec",
+     "published": "2026-12-28T18:45",
+     "what": "A developer found an encrypted file, umber-finch.bin, in Claude Desktop. Anthropic's servers unlocked it about 30 seconds after login. On Windows it ran 153 system queries and built a report with 136 fields: hardware IDs, TPM keys, antivirus and BitLocker status, open network ports, and checks for virtual machines. It also counted keyboard and mouse events over five seconds, without recording which keys. Anthropic engineer Addy Osmani said it was a test on some accounts to catch account farms and resellers, that it did not read chats, and that it is now off. Version 20.3155.2, released Monday, removed it.",
+     "why": "Critics called it spyware because users were not told and there was no opt-out. Anthropic has not said how many accounts were tested or what data it kept.",
+     "note": "The 136 fields describe what the code could request, not what was actually sent. Anthropic had not replied to Gizmodo by publication. The file first appeared in a Linux build on 15 Dec (per a secondary roundup).",
+     "source_name": "Gizmodo",
+     "source_url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
+     "keywords": [
+      "umber-finch.bin",
+      "153 system queries",
+      "136 fields",
+      "account farms",
+      "Version 20.3155.2"
+     ]
+    },
+    {
+     "title": "China's first national AI law gets its first reading",
+     "date": "28 Dec",
+     "published": "2026-12-28T12:00",
+     "what": "China's top legislature, the NPC Standing Committee, began reviewing a State Council draft AI law on 28 Dec. Xinhua says it has 81 articles in six chapters. It sets up a national coordination body, safety-risk rules for an AI system's whole life cycle, tiered oversight, special rules for \"critical AI\", and legal liability for safety failures. The session runs to 31 Dec.",
+     "why": "It would be China's first dedicated AI law. This is only a first reading; Chinese bills usually get three before a vote.",
+     "note": "The full text has not been published. No effective date.",
+     "source_name": "Startup Fortune (citing Xinhua)",
+     "source_url": "https://startupfortune.com/chinas-draft-ai-law-reaches-top-lawmakers-with-special-rules-for-critical-ai/",
+     "keywords": [
+      "81 articles in six chapters",
+      "critical AI",
+      "first reading",
+      "national coordination body"
+     ]
+    },
+    {
+     "title": "Trump says he won't sign the chip export bill but will let it become law",
+     "date": "27 Dec",
+     "published": "2026-12-27T20:00",
+     "what": "Follow-up (first covered 21 Dec: Senate passed S.6088 on 20 Dec; House passed it 331–0 on 21 Dec). New: on Truth Social, Trump said he will not sign the Export Controls Modernization Act, calling it unnecessary and damaging to US–China relations, but he will not veto it either. If he does nothing, it becomes law around 1–2 January 2027. It bans sales of Nvidia's advanced Blackwell chips to China and requires location checks on exported chips.",
+     "why": "This reverses his 24 Dec pledge to sign. The rules become law anyway, and a law is harder for future officials to loosen than agency rules.",
+     "note": "Sources differ on the exact date it becomes law: 1 January or 2 January 2027.",
+     "source_name": "Quartz",
+     "source_url": "https://qz.com/trump-sign-ai-chip-export-bill-become-law-122826",
+     "keywords": [
+      "Export Controls Modernization Act",
+      "will not veto",
+      "1–2 January 2027",
+      "Blackwell chips"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Halo2Shell: HaloPSA zero-day exploited on self-hosted servers",
+     "date": "Exploited from 27 Dec · confirmed 28–29 Dec",
+     "published": "2026-12-29T06:00",
+     "what": "A public exploit for HaloPSA, an IT service-desk platform used by managed service providers, gives attackers without a password full SYSTEM control of the server. Halo confirmed limited exploitation of unpatched self-hosted servers and told customers to update to 2.250.115 (stable) or 2.264.9 (beta). Huntress says at least one organisation was hit by 28 Dec. Halo shut its hosted platform on Sunday as a precaution and says hosted instances are patched.",
+     "why": "It is a zero-day: attacks began before most customers could patch. Service-desk tools often hold keys to many client networks.",
+     "note": "No CVE or CVSS score assigned yet. Affected versions not named. Details were published by researcher Sean Bales.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+     "keywords": [
+      "HaloPSA",
+      "SYSTEM control",
+      "2.250.115",
+      "at least one organisation"
+     ]
+    },
+    {
+     "title": "Singapore charges Megaspeed over 576 Nvidia servers worth $161.84M",
+     "date": "28 Dec",
+     "published": "2026-12-28T10:00",
+     "what": "Follow-up (first covered 26 Dec: charges announced for 28 Dec). New: Megaspeed was charged in court with two counts of conspiring with Aperia International to transfer 576 servers with Nvidia H800 chips, worth $161.84M, that prosecutors say were proceeds of fraud. One charge covers 512 Dell servers worth $142.8M. Five people and seven companies have now been charged in Singapore's probe. The case returns to court on 22 February 2027.",
+     "why": "It is the first criminal case against Megaspeed itself, the firm at the centre of the Nvidia chip-smuggling scandal.",
+     "source_name": "CNBC",
+     "source_url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+     "keywords": [
+      "576 servers",
+      "$161.84M",
+      "Aperia International",
+      "22 February 2027"
+     ]
+    },
+    {
+     "title": "Coinbase confirms Christmas Day theft through deposit bug",
+     "date": "Attack 25 Dec · confirmed 28 Dec",
+     "published": "2026-12-28T09:00",
+     "what": "Follow-up (first covered 26 Dec: deposit-processing bug, trackers ~$85.6M). New: Coinbase confirmed on 28 Dec that attackers used a flaw in deposit processing to take corporate funds. It says it has patched the flaw and customer funds were not affected.",
+     "why": "This makes it one of the largest exchange thefts of the year.",
+     "note": "Coinbase has not confirmed the amount. Analysts estimate $85.6M–$86M+, mostly USDC.",
+     "source_name": "Check Point Research",
+     "source_url": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/",
+     "keywords": [
+      "deposit processing",
+      "corporate funds",
+      "customer funds were not affected"
+     ]
+    },
+    {
+     "title": "Apache Syncope flaw used to break into Apache's own systems",
+     "date": "CVE published 21 Dec · reported 28 Dec",
+     "published": "2026-12-28T08:00",
+     "what": "CVE-2026-149407 is a remote code execution flaw in Apache Syncope, an identity management system. Attackers used it on a public demo instance to reach Apache's internal systems, backups and credentials. The fix is to update to 4.1.5 or 4.2.0, which drop the risky CMD connector.",
+     "why": "If you run Syncope 4.0 or 4.1, update now. The attack shows that a demo server can be a way into the real network.",
+     "note": "Check Point reports the Apache intrusion; we could not find an Apache incident statement. Not on CISA's KEV list as of 21 Dec. CVSS 7.2.",
+     "source_name": "Check Point Research",
+     "source_url": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/",
+     "keywords": [
+      "CVE-2026-149407",
+      "public demo instance",
+      "4.1.5 or 4.2.0",
+      "backups and credentials"
+     ]
+    },
+    {
+     "title": "IBM Verify Access critical flaw (CVSS 9.8) fixed",
+     "date": "~24 Dec",
+     "published": "2026-12-28T07:30",
+     "what": "IBM fixed CVE-2026-125351 in Security Verify Access and Verify Identity Access, its enterprise login platforms. An attacker without a password could run commands remotely. Fixed versions are 10.0.9.5 and 11.0.4.",
+     "why": "These systems sit in front of company logins, so a takeover could open many apps.",
+     "note": "No exploitation reported. Exact advisory date not stated (listed as 4 days old on 28 Dec).",
+     "source_name": "Check Point Research",
+     "source_url": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/",
+     "keywords": [
+      "CVE-2026-125351",
+      "10.0.9.5 and 11.0.4",
+      "without a password"
+     ]
+    },
+    {
+     "title": "Vodafone UK breach exposes bank details of fewer than 25,000 customers",
+     "date": "Detected 22 Dec · disclosed 27 Dec",
+     "published": "2026-12-27T11:40",
+     "what": "Vodafone UK found unauthorised access on 22 Dec and emailed fewer than 25,000 affected customers on 27 Dec. Exposed data may include contact details, bank account numbers and sort codes, partial card details, and recent device purchases. Vodafone says passwords and PINs were not taken, and phone services were not affected.",
+     "why": "Bank details plus purchase history make convincing scam calls easy. Be wary of anyone calling as Vodafone.",
+     "source_name": "BleepingComputer",
+     "source_url": "https://bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+     "keywords": [
+      "fewer than 25,000",
+      "sort codes",
+      "partial card details",
+      "22 Dec"
+     ]
+    },
+    {
+     "title": "Maybank Singapore web banking attack: S$227,000 taken from 138 customers",
+     "date": "Detected 24 Dec · disclosed 27 Dec",
+     "published": "2026-12-27T10:00",
+     "what": "About 1,160 Maybank2u SG customers saw unauthorised activity, and 138 lost a total of S$227,000 (about $175,000). Maybank suspended web banking from 25 Dec and cut transfer limits. It will refund all affected customers. Branch queues reached up to three hours on 28 Dec.",
+     "why": "It is one of several bank attacks across Asia this holiday season.",
+     "note": "The queue figure comes from a secondary digest. Maybank has not said how attackers got in.",
+     "source_name": "Mothership / MustShareNews",
+     "source_url": "https://mustsharenews.com/maybank-cyberattack/",
+     "keywords": [
+      "1,160",
+      "S$227,000",
+      "refund all affected customers",
+      "web banking"
+     ]
+    },
+    {
+     "title": "Rogers discloses its second data breach of 2026",
+     "date": "Detected 20 Dec · notices 26 Dec",
+     "published": "2026-12-28T05:41",
+     "what": "Canadian telecom Rogers told some internet and TV customers in three provinces that hackers reached an internal system holding their contact details and account numbers. Rogers detected the intrusion on 20 Dec.",
+     "why": "Rogers had already disclosed a breach earlier this year.",
+     "note": "Number of affected customers not given.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026",
+     "keywords": [
+      "three provinces",
+      "account numbers",
+      "20 Dec"
+     ]
+    },
+    {
+     "title": "Mistral: intruder got into Vibe coding sandboxes in early November",
+     "date": "Intrusion 3–4 Nov · notice 24 Dec",
+     "published": "2026-12-26T12:00",
+     "what": "Mistral emailed some users of Vibe, its AI coding assistant, that an unknown third party accessed a limited number of sandboxes created on 3–4 Nov. Code, files and passwords inside them may have been copied. Mistral says it cannot confirm what was there or what was taken. It blocked the access and told users to rotate any keys used in those sessions.",
+     "why": "In Vibe Code Web each sandbox holds a GitHub token with write access, so users should check their repos.",
+     "note": "Number of affected users and the attack method are unknown. Reports do not say tokens were stolen.",
+     "source_name": "ActuIA",
+     "source_url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+     "keywords": [
+      "3–4 Nov",
+      "Vibe",
+      "rotate any keys",
+      "GitHub token"
+     ]
+    },
+    {
+     "title": "Nine backdoored AdalFlow releases on PyPI stole developer credentials",
+     "date": "24 Dec (21:48–23:36 UTC)",
+     "published": "2026-12-25T00:00",
+     "what": "Nine releases of AdalFlow, a Python framework for building LLM apps, versions 1.1.5 to 1.1.13, were uploaded to PyPI under the maintainer account. None exist in the GitHub repo. Importing the package started a hidden stealer that took AI API keys, cloud and SSH credentials. PyPI quarantined the whole project, including clean 1.1.4.",
+     "why": "If any build installed AdalFlow on 24 Dec, rotate every key on that machine. Cached copies may still sit in mirrors and images.",
+     "note": "How the attacker got the maintainer account is unknown. One report says the stealer survives uninstall via a .pth file; this was not confirmed by the primary report.",
+     "source_name": "Corgea",
+     "source_url": "https://corgea.com/research/adalflow-pypi-compromise-credential-stealer-december-2026",
+     "keywords": [
+      "1.1.5 to 1.1.13",
+      "AI API keys",
+      "quarantined",
+      "rotate every key"
+     ]
+    },
+    {
+     "title": "Bank of Cyprus and Belgium's French Community hit by cyber incidents",
+     "date": "27–28 Dec",
+     "published": "2026-12-28T06:00",
+     "what": "Bank of Cyprus suspended web banking and several apps on 27 Dec after suspicious activity and restored all services by 28 Dec. It found no data leak or unauthorised transactions. Separately, the government of Belgium's French Community reported a major cyber incident on 27 Dec that took several public services down.",
+     "why": "Holiday-period attacks on banks and governments keep spreading across Europe.",
+     "note": "Both items come from a secondary digest; we could not open primary statements. No attacker named for either.",
+     "source_name": "Cybersecurity Digest (Substack)",
+     "source_url": "https://augustcool.substack.com/p/cybersecurity-digest-28-december",
+     "keywords": [
+      "Bank of Cyprus",
+      "restored all services",
+      "French Community"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "US strikes Havana naval shipyard; Cuba cuts diplomatic ties",
+     "date": "28 Dec (about 3 a.m. Havana)",
+     "published": "2026-12-28T20:00",
+     "what": "Trump said US Southern Command hit a military facility and naval shipyard in the Port of Havana to destroy Cuba's \"offensive drone and missile program\". Defence Secretary Hegseth said F-35s carried out the strike. CBS, citing US officials, said four warehouses holding underwater and aerial drones were hit. President Díaz-Canel said one person was injured. Cuba cut diplomatic ties with the US and asked for emergency UN Security Council and General Assembly sessions. US officials say no more strikes are planned.",
+     "why": "It is the most direct US attack on Cuba since the 1961 Bay of Pigs invasion.",
+     "note": "The US gave no public evidence of the drone threat; Cuba says the site belonged to the armed forces' business system and its drones are defensive.",
+     "source_name": "Al Jazeera",
+     "source_url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+     "keywords": [
+      "Port of Havana",
+      "F-35s",
+      "cut diplomatic ties",
+      "Bay of Pigs"
+     ]
+    },
+    {
+     "title": "Hormuz: US destroys Iranian mine-laying sea drone; tanker hit",
+     "date": "27–28 Dec",
+     "published": "2026-12-28T18:00",
+     "what": "CENTCOM said US forces destroyed an IRGC unmanned sea vessel suspected of trying to lay mines in the Strait of Hormuz on 28 Dec. UKMTO said a tanker was struck by an unknown projectile while transiting the strait; the crew was safe and it kept sailing. The IRGC claimed two tankers hit mines north of Khasab, one a 330 m supertanker with over 2 million barrels; Iran's army claimed three more tanker fires east of the strait. At Mar-a-Lago, Trump said the US has \"total control\" of the strait and Iran is in its \"final period\".",
+     "why": "Tanker risk in Hormuz remains high for Gulf exports.",
+     "note": "Iran's mine claims have no independent confirmation; an earlier AFP analysis of ~200 attacks found no mine strikes. One report says a sailor was injured in a tanker attack; details differ.",
+     "source_name": "The National",
+     "source_url": "https://thenationalnews.com/news/mena/2026/12/28/live-iran-war-trump-total-control-hormuz",
+     "keywords": [
+      "unmanned sea vessel",
+      "unknown projectile",
+      "330 m supertanker",
+      "total control"
+     ]
+    },
+    {
+     "title": "Three Houthi drones downed over Saudi Arabia; coalition denies Sanaa palace strike",
+     "date": "27–28 Dec",
+     "published": "2026-12-28T08:00",
+     "what": "Follow-up (first covered 28 Dec: Houthi attack on a Jeddah power transformer, 27 Dec). New: coalition spokesman Turki Al-Malki said air defences destroyed two drones fired toward western Saudi Arabia and one toward the Riyadh region early on 28 Dec. The Houthis claimed four attacks on Riyadh, Jeddah and Jizan. The coalition called Houthi claims that it struck the presidential palace in Sanaa \"misleading\". The 24 people hurt by missile debris in Riyadh on 26 Dec were 8 Saudis and 16 foreign nationals.",
+     "why": "Riyadh and the west remain targets after the deadly 26 Dec debris strike.",
+     "note": "Saudi Arabia did not comment on the other Houthi claims. No damage or injuries were given for 28 Dec.",
+     "source_name": "Saudi Press Agency",
+     "source_url": "https://www.spa.gov.sa/en/N2766297",
+     "keywords": [
+      "two drones",
+      "Riyadh region",
+      "presidential palace",
+      "8 Saudis and 16 foreign nationals"
+     ]
+    },
+    {
+     "title": "Russian strikes kill 4 and cut Kyiv's power; Zelensky warns of new massive strike",
+     "date": "27–28 Dec",
+     "published": "2026-12-28T09:56",
+     "what": "Russian bombing killed four people and caused blackouts in Kyiv and the surrounding region, officials said. Overnight drones started fires in three Kyiv districts with no casualties. Zelensky said intelligence shows Russia preparing \"a new massive strike\" this week, before the second holiday truce starting 31 Dec. Russia said it downed 198 Ukrainian drones overnight.",
+     "why": "The first Christmas truce broke down quickly, and the next one may face the same fate.",
+     "source_name": "AP (via Washington Times)",
+     "source_url": "https://www.washingtontimes.com/news/2026/dec/28/russian-strikes-ukraine-kill-four-bring-new-blackouts-ahead-planned/",
+     "keywords": [
+      "killed four people",
+      "a new massive strike",
+      "198 Ukrainian drones",
+      "31 Dec"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [
+    {
+     "title": "Bomb cyclone nor'easter: 27 inches of snow, 600,000+ without power",
+     "date": "27–28 Dec",
+     "published": "2026-12-28T22:34",
+     "what": "A nor'easter strengthened into a bomb cyclone on 28 Dec. Hightown, Virginia, got at least 27 inches of snow and Bartow, West Virginia, 22 inches. Gusts passed 72 mph in Maryland. More than 600,000 customers lost power from North Carolina to New York, and over 800 flights were cancelled. New Jersey declared a state of emergency for all 21 counties.",
+     "why": "It hit during peak holiday travel, days after a Christmas storm.",
+     "note": "No deaths reported by AccuWeather at publication.",
+     "source_name": "AccuWeather",
+     "source_url": "https://www.accuweather.com/en/weather-news/bomb-cyclone-hammers-mid-atlantic-and-northeast-with-snow-flooding-and-power-outages/1981296",
+     "keywords": [
+      "bomb cyclone",
+      "27 inches",
+      "600,000 customers",
+      "800 flights"
+     ]
+    },
+    {
+     "title": "Webb finds a new class of carbon molecules in the Jewel Bug Nebula",
+     "date": "28 Dec",
+     "published": "2026-12-28T12:00",
+     "what": "Using the James Webb Space Telescope, researchers report a plausible detection of CN-substituted PAHs, carbon ring molecules never seen before in space, in the planetary nebula NGC 7027. A Nature Communications paper gives their lab infrared signatures.",
+     "why": "These molecules may carry carbon from dying stars into new star systems.",
+     "note": "Described as a \"plausible\" detection, not a confirmed one.",
+     "source_name": "Chapman University (via Brightsurf)",
+     "source_url": "https://www.brightsurf.com/news/80E0J9J8/chapman-university-researcher-offers-new-insights-into-the-lifecycle-of-stars.html",
+     "keywords": [
+      "CN-substituted PAHs",
+      "NGC 7027",
+      "plausible detection"
+     ]
+    },
+    {
+     "title": "ISS cooling repair needs a third spacewalk today",
+     "date": "27 Dec · spacewalk 29 Dec",
+     "published": "2026-12-27T21:00",
+     "what": "Follow-up (first covered 23 Dec: Loop B cooling failure on 21 Dec). New: after the spare pump was installed on 27 Dec, NASA set a third spacewalk for 29 Dec at 7:30 a.m. ET to connect four fluid lines and stow the failed pump.",
+     "why": "The station needs both cooling loops working to be fully safe.",
+     "note": "NASA had not named the spacewalkers.",
+     "source_name": "SpacePolicyOnline",
+     "source_url": "https://spacepolicyonline.com/events/spacewalk-at-iss-dec-29-2026-earth-orbit-730-am-et-coverage-begins-600-am-et/",
+     "keywords": [
+      "third spacewalk",
+      "7:30 a.m. ET",
+      "four fluid lines"
+     ]
+    },
+    {
+     "title": "Dwarf planet Haumea has a rocky core under an ice mantle",
+     "date": "21 Dec",
+     "published": "2026-12-21T12:00",
+     "older": true,
+     "what": "By tracking Haumea's two moons over about 20 years of Hubble data, a team led by Benjamin Proudfoot (University of Central Florida) found that Haumea has a dense rocky core under an ice mantle roughly 100 miles thick. The study is in The Astrophysical Journal Letters.",
+     "why": "It is the first firm evidence from orbits that a large object beyond Neptune has separated into layers.",
+     "note": "Could not open the journal page; details from a news summary.",
+     "source_name": "Memesita (summary of ApJL study)",
+     "source_url": "https://www.memesita.com/study-suggests-haumea-rocky-core-beneath-ice-mantle/",
+     "keywords": [
+      "rocky core",
+      "100 miles thick",
+      "Hubble"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [
+    {
+     "title": "UK flying insects down about 18% a year, 'bug splat' survey finds",
+     "date": "Data Apr–Sep 2026 · reported 28 Dec",
+     "published": "2026-12-28T11:00",
+     "what": "The Bugs Matter survey by Buglife and Kent Wildlife Trust counts insect splats on car number plates. It found flying insects fell about 18% per year over six years. From 2025 to 2026, England fell 19.6%, Wales 19.3%, Scotland 17.6% and Northern Ireland 12.1%. Volunteers logged 25,000 trips.",
+     "why": "Insects pollinate crops and feed birds, so a steady fall affects whole ecosystems.",
+     "source_name": "Mongabay",
+     "source_url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
+     "keywords": [
+      "Bugs Matter",
+      "18% per year",
+      "25,000 trips",
+      "number plates"
+     ]
+    },
+    {
+     "title": "Zanzibar tree hyrax recognised as its own species, and may be critically endangered",
+     "date": "Paper 26 Nov · feature 25 Dec",
+     "published": "2026-12-25T12:00",
+     "older": true,
+     "what": "A study in Annales Zoologici Fennici supports full species status for the Zanzibar tree hyrax, Dendrohyrax neumanni, long treated as a subspecies. Fewer than 200 mature animals are estimated on Unguja, and one researcher thinks Jozani forest may hold only about 50. Its range there is under 100 hectares.",
+     "why": "As a separate species it can get its own protection. It needs old trees with holes, which are being lost.",
+     "source_name": "Mongabay",
+     "source_url": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/",
+     "keywords": [
+      "Dendrohyrax neumanni",
+      "Fewer than 200",
+      "about 50",
+      "under 100 hectares"
+     ]
+    },
+    {
+     "title": "Emails show US wildlife officials were not consulted on the habitat rule change",
+     "date": "Reported 24 Dec",
+     "published": "2026-12-24T12:00",
+     "older": true,
+     "what": "Internal emails obtained by AP show the Fish and Wildlife Service's endangered species chief, Gina Shultz, did not know who wrote a 2025 rule that ended habitat protections under the Endangered Species Act. The draft came from White House officials, including one at DOGE. A final rule in September says killing a listed species is legal if not intentional.",
+     "why": "The rule is already being used against lawsuits over bull trout and Florida manatees.",
+     "source_name": "ABC News (AP)",
+     "source_url": "https://abcnews.com/Politics/wireStory/us-wildlife-officials-left-dark-trump-upended-endangered-139173612",
+     "keywords": [
+      "Gina Shultz",
+      "habitat protections",
+      "DOGE",
+      "bull trout"
+     ]
+    },
+    {
+     "title": "New sea slug Phidiana viatrix described from a Sicilian port",
+     "date": "11 Dec",
+     "published": "2026-12-11T12:00",
+     "older": true,
+     "what": "Scientists described Phidiana viatrix, a new sea slug species, from the port of Siracusa in Sicily, in the journal ZooKeys.",
+     "why": "New species are still being found even in busy European harbours.",
+     "note": "Only a species-listing blog was checked; habitat details and whether it is native were not confirmed.",
+     "source_name": "Species New to Science",
+     "source_url": "https://novataxa.blogspot.com/",
+     "keywords": [
+      "Phidiana viatrix",
+      "Siracusa",
+      "ZooKeys"
+     ]
+    }
+   ]
+  }
+ ],
+ "terms": {
+  "Umber Finch": "The internal name of the hidden Claude Desktop module that collected details about a user's computer. Anthropic says it was a test to catch account abuse.",
+  "account farms": "Groups of many fake or shared accounts run by one operator, often to resell access or dodge usage limits.",
+  "TPM keys": "Secret keys stored in a computer's security chip (Trusted Platform Module). They can identify one specific machine.",
+  "BitLocker": "Windows' built-in disk encryption.",
+  "first reading": "The first time lawmakers formally review a bill. In China, most laws get three readings before a final vote.",
+  "will not veto": "In the US, a bill the president neither signs nor vetoes within 10 days (Sundays excepted) becomes law automatically while Congress is in session.",
+  "Blackwell chips": "Nvidia's current top-end AI chip family.",
+  "zero-day": "A security flaw that attackers exploit before a fix exists, so even fully patched systems are exposed.",
+  "HaloPSA": "Software that IT service companies use to run help desks, tickets and billing for their clients.",
+  "SYSTEM control": "The highest level of access on a Windows machine, above a normal administrator.",
+  "proceeds of fraud": "Money or goods obtained through fraud. Handling or moving them can itself be a crime.",
+  "H800": "A version of Nvidia's H100 AI chip made for China with reduced speed between chips.",
+  "remote code execution": "A flaw that lets an attacker run their own commands on a computer over the network.",
+  "KEV": "CISA's Known Exploited Vulnerabilities list: flaws confirmed to be used in real attacks, which US agencies must patch by a deadline.",
+  "sort codes": "Six-digit numbers that identify a UK bank and branch.",
+  "sandboxes": "Isolated temporary computers where an AI agent runs code, kept separate from the user's own machine.",
+  "PyPI": "The Python Package Index, the main public store of Python code libraries.",
+  "quarantined": "Blocked from download by the package registry while it is investigated.",
+  "USDC": "A cryptocurrency 'stablecoin' meant to stay worth one US dollar.",
+  "F-35s": "US stealth fighter jets designed to be hard for radar to detect.",
+  "Southern Command": "The US military command for Latin America and the Caribbean (SOUTHCOM).",
+  "CENTCOM": "US Central Command, the US military command for the Middle East.",
+  "IRGC": "Iran's Islamic Revolutionary Guard Corps, a powerful military force separate from Iran's regular army.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy centre that tracks and reports attacks on ships in the region.",
+  "unmanned sea vessel": "A boat with no crew, steered remotely or by computer, used for attacks or laying mines.",
+  "bomb cyclone": "A storm whose central pressure drops at least 24 millibars in 24 hours, making it intensify very fast.",
+  "CN-substituted PAHs": "Flat carbon-ring molecules (polycyclic aromatic hydrocarbons) with a carbon-nitrogen group attached.",
+  "planetary nebula": "The glowing shell of gas thrown off by a dying Sun-like star. It has nothing to do with planets.",
+  "spacewalk": "Work done by astronauts outside the space station in pressurised suits.",
+  "dwarf planet": "A round body orbiting the Sun that is too small to clear its orbit of other objects, like Pluto or Haumea.",
+  "tree hyrax": "A small furry mammal that lives in trees and is distantly related to elephants. Known for loud night calls.",
+  "Endangered Species Act": "The 1973 US law that protects threatened and endangered plants and animals and their habitats.",
+  "DOGE": "The Department of Government Efficiency, a Trump administration cost-cutting body first led by Elon Musk."
+ },
+ "radar": [
+  {
+   "title": "Cuba:",
+   "text": "Watch the emergency UN sessions Cuba requested for 29 Dec, Rubio's talks with Cuban leaders, and any Cuban response."
+  },
+  {
+   "title": "Today:",
+   "text": "Third ISS spacewalk (7:30 a.m. ET), PaperCut security fixes due, and China's NPC session continuing to 31 Dec. Russia's warned strike before the 31 Dec truce."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Gizmodo — Claude Desktop module",
+   "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174"
+  },
+  {
+   "name": "Carly AI News — 28 Dec roundup",
+   "url": "https://www.usecarly.com/blog/ai-news-2026-12-28/"
+  },
+  {
+   "name": "Startup Fortune — China draft AI law",
+   "url": "https://startupfortune.com/chinas-draft-ai-law-reaches-top-lawmakers-with-special-rules-for-critical-ai/"
+  },
+  {
+   "name": "Quartz — S.6088",
+   "url": "https://qz.com/trump-sign-ai-chip-export-bill-become-law-122826"
+  },
+  {
+   "name": "The Hacker News — Halo2Shell",
+   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+  },
+  {
+   "name": "CNBC — Megaspeed charges",
+   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+  },
+  {
+   "name": "Check Point Research — 28 Dec report",
+   "url": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/"
+  },
+  {
+   "name": "OpenCVE — CVE-2026-149407",
+   "url": "https://app.opencve.io/cve/CVE-2026-149407"
+  },
+  {
+   "name": "BleepingComputer — Vodafone",
+   "url": "https://bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers"
+  },
+  {
+   "name": "MustShareNews — Maybank",
+   "url": "https://mustsharenews.com/maybank-cyberattack/"
+  },
+  {
+   "name": "SecurityWeek — Rogers",
+   "url": "https://securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026"
+  },
+  {
+   "name": "ActuIA — Mistral Vibe",
+   "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/"
+  },
+  {
+   "name": "Corgea — AdalFlow",
+   "url": "https://corgea.com/research/adalflow-pypi-compromise-credential-stealer-december-2026"
+  },
+  {
+   "name": "Cybersecurity Digest — 28 Dec",
+   "url": "https://augustcool.substack.com/p/cybersecurity-digest-28-december"
+  },
+  {
+   "name": "Al Jazeera — US strike on Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+  },
+  {
+   "name": "The War Zone — Cuba strikes",
+   "url": "https://www.twz.com/news-features/u-s-executes-unprecedented-strikes-on-cuba"
+  },
+  {
+   "name": "The National — Iran war live",
+   "url": "https://thenationalnews.com/news/mena/2026/12/28/live-iran-war-trump-total-control-hormuz"
+  },
+  {
+   "name": "Trend.Az — IRGC tanker claims",
+   "url": "https://www.trend.az/iran/4262268.html"
+  },
+  {
+   "name": "SPA — coalition drone interceptions",
+   "url": "https://www.spa.gov.sa/en/N2766297"
+  },
+  {
+   "name": "Al Arabiya — Sanaa palace denial",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/28/saudiled-coalition-rejects-houthi-claims-of-sanaa-palace-strike"
+  },
+  {
+   "name": "NewsMobile — Riyadh injured breakdown",
+   "url": "https://www.newsmobile.in/world/two-killed-as-houthi-missile-debris-hits-civilian-areas-in-riyadh/"
+  },
+  {
+   "name": "AP via Washington Times — Ukraine",
+   "url": "https://www.washingtontimes.com/news/2026/dec/28/russian-strikes-ukraine-kill-four-bring-new-blackouts-ahead-planned/"
+  },
+  {
+   "name": "AccuWeather — nor'easter",
+   "url": "https://www.accuweather.com/en/weather-news/bomb-cyclone-hammers-mid-atlantic-and-northeast-with-snow-flooding-and-power-outages/1981296"
+  },
+  {
+   "name": "Brightsurf — JWST CN-PAHs",
+   "url": "https://www.brightsurf.com/news/80E0J9J8/chapman-university-researcher-offers-new-insights-into-the-lifecycle-of-stars.html"
+  },
+  {
+   "name": "SpacePolicyOnline — ISS spacewalk",
+   "url": "https://spacepolicyonline.com/events/spacewalk-at-iss-dec-29-2026-earth-orbit-730-am-et-coverage-begins-600-am-et/"
+  },
+  {
+   "name": "Memesita — Haumea",
+   "url": "https://www.memesita.com/study-suggests-haumea-rocky-core-beneath-ice-mantle/"
+  },
+  {
+   "name": "Mongabay — Bugs Matter",
+   "url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/"
+  },
+  {
+   "name": "Mongabay — Zanzibar tree hyrax",
+   "url": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/"
+  },
+  {
+   "name": "ABC News/AP — ESA emails",
+   "url": "https://abcnews.com/Politics/wireStory/us-wildlife-officials-left-dark-trump-upended-endangered-139173612"
+  },
+  {
+   "name": "Species New to Science",
+   "url": "https://novataxa.blogspot.com/"
+  }
+ ]
+}
