@@ -1,0 +1,554 @@
+{
+ "date": "2026-12-30",
+ "date_label": "Wednesday, 30 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "Google says a hacker stole code for two Gemini models from a testing environment over Christmas. The Houthis claim strikes on Saudi energy sites near Najran, Jazan and Yanbu and told all Saudi Red Sea ports to evacuate; a tanker was hit at the Jazan refinery early today.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic ends the Claude Desktop fraud test and deletes the data",
+     "date": "Test 15–27 Dec · statement 29 Dec",
+     "published": "2026-12-29T15",
+     "what": "Follow-up (first covered 29 Dec: hidden Umber Finch module removed in v20.3155.2 on 28 Dec). New: Anthropic says the test ran from 15 to 27 December on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. It never ran on Team, Enterprise, API accounts or Claude Code in the terminal. It collected device identifiers, hardware details, security and network settings, but not chats or typing. The iOS and Android apps had similar test code, now turned off. Anthropic is deleting the data unless the law requires keeping it.",
+     "why": "It confirms the scope for personal users and that mobile apps were involved too. Updating Claude Desktop removes the inactive code.",
+     "note": "Anthropic's page does not contain an explicit apology; it says the code was broader than the test required. Some outlets describe it as an apology.",
+     "source_name": "Claude Help Center",
+     "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "keywords": [
+      "fewer than 10%",
+      "Free, Pro, Max and Ultra",
+      "not chats or typing",
+      "iOS and Android apps",
+      "deleting the data"
+     ]
+    },
+    {
+     "title": "Musk, Altman, Amodei, Pichai and Zuckerberg to testify to Congress on 9 Feb",
+     "date": "29 Dec",
+     "published": "2026-12-29T14",
+     "what": "Representative Frank Pallone, the incoming chair of the House Energy and Commerce Committee, announced a hearing on 9 February 2027 with the CEOs of SpaceX, OpenAI, Anthropic, Meta and Alphabet. The topic is the safety of their AI systems and possible federal rules. Senator Bernie Sanders sent a letter the same day asking the five, plus Microsoft's Satya Nadella, to testify publicly.",
+     "why": "It is the first time all five frontier-lab leaders are set to face Congress together, early in the new session.",
+     "note": "Some outlets say the CEOs agreed to testify; others say they were invited. The committee's own release was not opened.",
+     "source_name": "Bloomberg via The Spokesman-Review",
+     "source_url": "https://www.spokesman.com/stories/2026/dec/29/musk-altman-zuckerberg-amodei-to-testify-at-house-/",
+     "keywords": [
+      "9 February 2027",
+      "House Energy and Commerce Committee",
+      "Frank Pallone",
+      "Bernie Sanders"
+     ]
+    },
+    {
+     "title": "Grok 4.8 is in private beta only, Musk says",
+     "date": "29 Dec",
+     "published": "2026-12-29T06",
+     "what": "Follow-up (first covered 27 Dec: Musk said a 1.8T looped Grok 4.8 beta would come after Christmas). New: replying to a Polymarket post that gave about 90% odds of a release that day, Musk wrote it was \"just beta testing within SpaceX, Tesla and trusted partners\". xAI's model pages still list Grok 4.7 as the newest model. No public date was given.",
+     "why": "There is no public Grok 4.8 yet, only a private beta, despite several sites claiming a launch.",
+     "note": "Benchmark claims (56.8 on an index chart Musk posted) come from xAI's side only.",
+     "source_name": "Business Upturn",
+     "source_url": "https://businessupturn.com/usa/money/us-markets/elon-musk-limits-grok-4-8-beta-testing-to-tesla-and-spacex-as-public-launch-remains-uncertain/",
+     "keywords": [
+      "private beta",
+      "SpaceX, Tesla and trusted partners",
+      "Grok 4.7",
+      "Polymarket"
+     ]
+    },
+    {
+     "title": "AWS details Bedrock Managed Agents for OpenAI, free during preview",
+     "date": "28 Dec",
+     "published": "2026-12-28T18",
+     "what": "AWS published a guide to Amazon Bedrock Managed Agents for OpenAI (BMA). It runs OpenAI's Codex agent loop as a managed, stateful service on Bedrock, while tool commands run on compute the customer controls. It is in preview in select regions with no separate BMA fee; customers pay for model use and AWS resources.",
+     "why": "Companies on AWS can run long-running OpenAI agents without building their own agent loop.",
+     "note": "The service was first announced in limited preview earlier in 2026; this is a wider preview with details, not a brand-new product.",
+     "source_name": "AWS Machine Learning Blog",
+     "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+     "keywords": [
+      "Codex agent loop",
+      "no separate BMA fee",
+      "compute the customer controls"
+     ]
+    },
+    {
+     "title": "Tencent bought $322M of Enflame AI chips in 11 months; deliveries guaranteed to 2028",
+     "date": "Filing 26 Dec · reported 28 Dec",
+     "published": "2026-12-28T10",
+     "what": "Chinese chipmaker Enflame said Tencent bought about 2.16 billion yuan ($322M) of chips and services from January to November 2026. A proposed new deal would deliver a set number of AI accelerators by end-2027 and guarantee Tencent's orders through 2028, with no cap on 2027 sales. Shareholders must still approve it.",
+     "why": "Chinese giants are locking in home-grown AI chips as US export rules tighten.",
+     "note": "The filing does not give the chip model, order size or value of the new deal.",
+     "source_name": "The Next Web",
+     "source_url": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales",
+     "keywords": [
+      "2.16 billion yuan ($322M)",
+      "through 2028",
+      "no cap on 2027 sales"
+     ]
+    },
+    {
+     "title": "Ex-OpenAI and Anthropic researchers say safety rules were loosened before launches",
+     "date": "Declarations public 16 Dec",
+     "published": "2026-12-16T12",
+     "older": true,
+     "what": "Follow-up (first covered 18 Dec: four US states sued nine AI labs on 16 Dec). New: sworn statements filed in that case by former staff. Mrinank Sharma says Anthropic relaxed part of its AI Safety Level 3 security rules about eight days before Claude Opus 4 launched in May 2025, and quotes Dario Amodei calling security \"held together with bobby pins and duct tape\". Former OpenAI staff say launch teams approved their own safety cases.",
+     "why": "These claims will feed the 9 Feb hearing and the states' push for outside safety checks.",
+     "note": "These are one side's statements in a lawsuit. OpenAI did not comment; Anthropic disputes the lawsuit but did not address the statements.",
+     "source_name": "NPR via OPB",
+     "source_url": "https://www.opb.org/article/2026/12/19/former-employees-allege-ai-labs-set-safety-aside-to-win/",
+     "keywords": [
+      "AI Safety Level 3",
+      "eight days before Claude Opus 4",
+      "bobby pins and duct tape",
+      "approved their own safety cases"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Google: hacker stole code for Gemini 4 Hydrogen and Carbon over Christmas",
+     "date": "Intrusion 24–25 Dec · disclosed 29 Dec",
+     "published": "2026-12-29T16",
+     "what": "Google says an attacker used a flaw involving an employee credential to break into a standalone cloud testing environment on 24–25 December. The attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google blocked the access and is working with law enforcement. It sees no sign that customer, user or training data was touched, or that other or unreleased models were reached. Alphabet also filed an 8-K.",
+     "why": "It is one of the first disclosed thefts of model code from a frontier AI lab.",
+     "note": "Google did not say whether model weights were taken or what the credential flaw was. The attacker is not identified.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+     "keywords": [
+      "employee credential",
+      "testing environment",
+      "Gemini 4 Hydrogen and Gemini 4 Carbon",
+      "law enforcement"
+     ]
+    },
+    {
+     "title": "CISA adds four exploited flaws, including the W3C Nu Validator bug",
+     "date": "29 Dec",
+     "published": "2026-12-29T12",
+     "what": "Follow-up (first covered 23 Dec: W3C breached via its Nu HTML Checker on 19–20 Dec). New: CISA added Nu.Validator CVE-2026-161211 (code generation) to its KEV list. It also added CAREL boss supervisors CVE-2026-149358 (weak credentials), GLPI CVE-2020-15175 and the GLPI GenericObject plugin CVE-2026-52728.",
+     "why": "KEV means CISA has proof of attacks. Building-control systems (CAREL) and IT help desks (GLPI) are in many offices.",
+     "note": "Exploited before or after a fix (zero-day or n-day) is not stated for these four.",
+     "source_name": "CISA",
+     "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+     "keywords": [
+      "CVE-2026-161211",
+      "CVE-2026-149358",
+      "KEV list",
+      "GLPI"
+     ]
+    },
+    {
+     "title": "Singapore Pools breach exposes ID data of about 494,000 customers",
+     "date": "Detected 26 Dec · disclosed 29 Dec",
+     "published": "2026-12-29T10",
+     "what": "Singapore's state lottery operator says an attacker reached the system used to verify customers' identities when they open or reactivate accounts. Names, ID numbers, home addresses, dates of birth and nationalities of about 494,000 people were accessed. It contained the threat at 11:45 pm on 26 December. Betting accounts were not affected.",
+     "why": "It adds to a run of Singapore breaches this month, after NHG Health (1.1 million).",
+     "note": "Wealth platform Endowus also reported a breach via vendor Nightfall the same day; details not verified here.",
+     "source_name": "The Straits Times via Yahoo News Singapore",
+     "source_url": "https://sg.news.yahoo.com/singapore-pools-becomes-latest-victim-103000959.html",
+     "keywords": [
+      "about 494,000 people",
+      "verify customers' identities",
+      "11:45 pm on 26 December",
+      "Betting accounts were not affected"
+     ]
+    },
+    {
+     "title": "KEV adds SonicWall SMA1000, Movable Type and Rocket Terminal Emulator flaws",
+     "date": "28 Dec",
+     "published": "2026-12-28T20",
+     "what": "Follow-up (first covered 19 Dec: SonicWall SMA1000 CVE-2026-152654, suspected exploitation; and 27 Dec: Movable Type CVE-2026-139968 exploited but not on KEV). New: CISA added both to KEV, plus Rocket Terminal Emulator CVE-2026-155261 (missing authentication). The SonicWall auth bypass was patched on 17 Dec, so attacks now are n-day.",
+     "why": "SMA1000 is a remote-access gateway, a frequent ransomware entry point. Patch it now.",
+     "note": "Whether Movable Type and Rocket were exploited before their fixes is not stated.",
+     "source_name": "Windows Forum",
+     "source_url": "https://windowsforum.com/news/cisa-adds-exploited-movable-type-sonicwall-sma1000-and-rocket-terminal-emulator-flaws-to-kev.458883/",
+     "keywords": [
+      "CVE-2026-152654",
+      "CVE-2026-155261",
+      "n-day",
+      "remote-access gateway"
+     ]
+    },
+    {
+     "title": "Wyoming declares a cyber emergency; personal data stolen",
+     "date": "Attacks 8–25 Dec · emergency 28 Dec",
+     "published": "2026-12-28T18",
+     "what": "Governor Mark Gordon declared a state of emergency after four incidents: a breach at payroll vendor CGI (8 Dec), mass exploitation of state servers (9 Dec), and web-server attacks on 20 and 25 Dec. Some personal data was stolen. Five National Guard cyber staff and about six CISA staff are helping. Wyoming is the fourth state to do this in December, after Maryland, Missouri and Kansas.",
+     "why": "A wave of attacks is hitting US state governments; officials say more than 25 states have been hit.",
+     "note": "Whose data and how much were not disclosed. No attribution yet.",
+     "source_name": "Cowboy State Daily",
+     "source_url": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/",
+     "keywords": [
+      "state of emergency",
+      "four incidents",
+      "National Guard",
+      "more than 25 states"
+     ]
+    },
+    {
+     "title": "Ansible Galaxy breached through a zero-day; registry offline",
+     "date": "Breach 7 Dec · found 26 Dec · confirmed 28 Dec",
+     "published": "2026-12-28T14",
+     "what": "Security firm Lava says an attacker used a zero-day to break into the production systems of Ansible Galaxy, the main public store of Ansible automation code, on 7 December. Lava found it on 26 December and told Red Hat. The Ansible community confirmed the incident on 28 December, rotated credentials and logged everyone out. StepSecurity says the attacker's uploads targeted Galaxy's cloud keys, its database and users' GitHub OAuth tokens.",
+     "why": "Ansible code runs with wide admin rights. A tampered collection could reach company servers. Check anything downloaded since 7 Dec and revoke the Galaxy GitHub app if you used it.",
+     "note": "No tampered collection has been confirmed. Ansible has not confirmed Lava's zero-day account or start date.",
+     "source_name": "RuntimeWire",
+     "source_url": "https://runtimewire.com/article/ansible-community-confirms-security-incident-behind-galaxy-outage",
+     "keywords": [
+      "zero-day",
+      "7 December",
+      "GitHub OAuth tokens",
+      "rotated credentials"
+     ]
+    },
+    {
+     "title": "ByteDance UI-TARS agent flaw (CVSS 10) exploited; npm package still unfixed",
+     "date": "Report 28 Dec",
+     "published": "2026-12-28T12",
+     "what": "Pluto Security says CVE-2026-81735 in UI-TARS-desktop's MCP server lets anyone on the network run commands without logging in, because it listens on every interface. ByteDance fixed the source code in July 2026 but never released a fixed npm package, and archived the repo in November. VulnCheck lists it as exploited. A second flaw (CVSS 9.6) has no fix at all.",
+     "why": "AI agent tools can expose full control of a PC if their local servers are open to the network.",
+     "note": "Who is exploiting it and since when is not stated. CISA has not listed it.",
+     "source_name": "Unite.AI",
+     "source_url": "https://www.unite.ai/pluto-security-details-exploited-command-execution-flaw-in-ui-tars/",
+     "keywords": [
+      "CVE-2026-81735",
+      "every interface",
+      "never released a fixed npm package",
+      "no fix at all"
+     ]
+    },
+    {
+     "title": "26-year-old glibc flaw gives local root on Linux",
+     "date": "Disclosed 8 Dec · reported 30 Dec",
+     "published": "2026-12-08T12",
+     "older": true,
+     "what": "CVE-2026-136270 (CVSS 7.8) in the GNU C Library, versions 2.2 to 2.44, lets an attacker who already has a foothold become root without a password. Wakefield researchers showed it on Debian 12. The fix is in glibc 2.45. Alpine and other musl systems are not affected.",
+     "why": "Almost every Linux server uses glibc. Install your distribution's updated package.",
+     "note": "Only lab exploitation is documented, not attacks in the wild.",
+     "source_name": "GBHackers",
+     "source_url": "https://gbhackers.com/26-year-old-linux-glibc-flaw",
+     "keywords": [
+      "CVE-2026-136270",
+      "2.2 to 2.44",
+      "glibc 2.45",
+      "root without a password"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthis claim Saudi energy and airport strikes, tell all Red Sea ports to evacuate",
+     "date": "29–30 Dec",
+     "published": "2026-12-30T04",
+     "what": "Late on 29 Dec, Houthi spokesman Yahya Saree claimed four attacks: energy storage sites in Najran and Jazan, an Aramco pumping station east of Yanbu, and Abha International Airport. A Houthi body then called for the immediate evacuation of seven Saudi Red Sea ports, including Jeddah, Yanbu, Jazan and NEOM. The coalition said its jets destroyed missile and drone workshops in Yemen. Early on 30 Dec, Saudi Civil Defence warned of danger in Jazan, and UKMTO said a tanker was hit by a projectile at the Jazan refinery; the crew is safe.",
+     "why": "The threat now covers Saudi Arabia's whole Red Sea coast and its oil export route via Yanbu.",
+     "note": "Saudi authorities had not confirmed the four Houthi claims. Damage at the Jazan refinery is not stated.",
+     "source_name": "Al Jazeera",
+     "source_url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+     "keywords": [
+      "Najran and Jazan",
+      "Aramco pumping station east of Yanbu",
+      "Abha International Airport",
+      "seven Saudi Red Sea ports",
+      "Jazan refinery"
+     ]
+    },
+    {
+     "title": "UN Security Council meets on US strike in Cuba, takes no action",
+     "date": "29 Dec",
+     "published": "2026-12-29T20",
+     "what": "Follow-up (first covered 29 Dec: US F-35 strike on a Havana naval shipyard on 28 Dec; Cuba cut ties). New: at an emergency meeting requested by Cuba, Russia and China, UN chief António Guterres urged maximum restraint and said the strike broke international law. US envoy Michael Waltz said Trump acted to protect the US homeland from drones. The council ended without any action.",
+     "why": "Another new front for US military action, with no UN response.",
+     "source_name": "UN News",
+     "source_url": "https://news.un.org/en/story/2026/12/1169085",
+     "keywords": [
+      "emergency meeting",
+      "maximum restraint",
+      "Michael Waltz",
+      "without any action"
+     ]
+    },
+    {
+     "title": "Russia and Ukraine swap 700 prisoners each; Kyiv braces for a big strike",
+     "date": "29–31 Dec",
+     "published": "2026-12-29T12",
+     "what": "The two sides agreed a 700-for-700 prisoner swap on 30–31 December in Belarus, completing the 3,404-person exchange. Zelensky warned Russia may fire about 70 missiles at energy, water and transport before the New Year truce. Overnight Russia launched 169 drones (130 stopped); strikes killed three in Zaporizhzhia and four in Barvinkove.",
+     "why": "A short New Year truce starts this week, but a large attack could come first.",
+     "note": "Swap timing differs: Ukraine said Wednesday; Russia said Wednesday to Thursday.",
+     "source_name": "Al Jazeera",
+     "source_url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
+     "keywords": [
+      "700-for-700",
+      "about 70 missiles",
+      "169 drones",
+      "New Year truce"
+     ]
+    },
+    {
+     "title": "Iran's IRGC claims three more tankers mined; 53 Iranian tankers stuck",
+     "date": "28–29 Dec",
+     "published": "2026-12-29T04",
+     "what": "The IRGC Navy claimed three tankers hit mines and caught fire, one north of Khasab and two in the western Strait of Hormuz, despite US air cover. Monitoring group UANI counts at least 53 tankers with Iranian oil stuck off Iran under the US blockade. The IMO counts 187 incidents involving merchant ships since the war began, with 32 seafarers killed. Brent traded near $91 on 28 Dec.",
+     "why": "Gulf shipping risk stays at \"severe\", which keeps oil prices high for the region.",
+     "note": "The IRGC mine claims are not confirmed by UKMTO or CENTCOM; an AFP review earlier found no mine strikes among ~200 attacks.",
+     "source_name": "Iran International",
+     "source_url": "https://www.iranintl.com/en/202612299619",
+     "keywords": [
+      "three tankers",
+      "north of Khasab",
+      "at least 53 tankers",
+      "187 incidents",
+      "32 seafarers killed"
+     ]
+    },
+    {
+     "title": "Putin admits a Russian missile crossed into Finland and apologises",
+     "date": "Incident 23 Dec · call 28 Dec",
+     "published": "2026-12-28T16",
+     "what": "In a call with Finnish President Alexander Stubb, Putin said a Kh-101 cruise missile that Finnish jets shot down on 23 Dec was Russian and strayed due to a technical malfunction. He said Russia tried to shoot it down but had no time. He also admitted a Russian An-124 plane entered Finnish airspace for about three minutes. Stubb said Russia bears responsibility and Finland will decide on measures with NATO and EU partners.",
+     "why": "It is believed to be the first time Finland fired at a hostile target on its territory since World War II.",
+     "source_name": "CTV News (AP)",
+     "source_url": "https://www.ctvnews.ca/world/article/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/",
+     "keywords": [
+      "Kh-101",
+      "technical malfunction",
+      "An-124",
+      "NATO and EU partners"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [
+    {
+     "title": "Kīlauea sets a new lava-output record in a two-hour burst",
+     "date": "28 Dec",
+     "published": "2026-12-28T18",
+     "what": "Episode 59 of Kīlauea's summit eruption in Hawaiʻi started at 6:15 a.m. on 28 Dec and ended after about two hours. Preliminary data show a peak effusion rate of about 1,580 cubic metres per second, the highest of the two-year eruption. The southwest vent fountain was about 200 m (650 ft) tall.",
+     "why": "The eruption, now 59 episodes since December 2024, is getting more intense, not less. Lava stays inside the summit crater.",
+     "note": "Figures are preliminary USGS data reported by Hawaii News Now.",
+     "source_name": "Hawaii News Now",
+     "source_url": "https://hawaiinewsnow.com/2026/12/28/episode-59-kilaueas-summit-eruption-begins/",
+     "keywords": [
+      "Episode 59",
+      "1,580 cubic metres per second",
+      "about 200 m (650 ft)"
+     ]
+    },
+    {
+     "title": "Sudan gold mine collapse kills dozens in Kassala",
+     "date": "21 Dec",
+     "published": "2026-12-21T16",
+     "older": true,
+     "what": "A shaft collapsed at the Al-Karkara artisanal gold mine in Nahr Atbara, Kassala state, after a wooden ladder broke. The state mining company says 35 died and 9 were hurt. Survivors told AFP 43 died and 47 were hurt.",
+     "why": "Unsafe gold mining helps fund Sudan's war and keeps killing miners.",
+     "note": "Tolls differ: company 35 dead, AFP 43, Reuters \"more than 30\".",
+     "source_name": "Sudan Tribune",
+     "source_url": "https://sudantribune.com/article/322603",
+     "keywords": [
+      "Al-Karkara",
+      "ladder broke",
+      "43 died"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [
+    {
+     "title": "WWF: Arctic mine shipping could cut whales' acoustic habitat by up to 75%",
+     "date": "30 Dec",
+     "published": "2026-12-30T01",
+     "what": "A WWF-Canada analysis of Baffinland's plan to expand the Mary River iron mine on Baffin Island says up to 242 ship transits a year through Foxe Basin and Hudson Strait would raise noise sharply. In Foxe Basin, ship noise would beat natural noise about 50% of the time, up from 20%. That means about 67% to 75% less acoustic habitat for walrus, bowhead whales, narwhal and beluga.",
+     "why": "Foxe Basin holds Canada's largest walrus group; narwhals react to ships up to 20 km away.",
+     "note": "Baffinland calls the analysis alarmist and says it lacks detail to verify. The company is also in financial trouble.",
+     "source_name": "Mongabay",
+     "source_url": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns",
+     "keywords": [
+      "242 ship transits",
+      "about 50% of the time",
+      "acoustic habitat",
+      "walrus, bowhead whales, narwhal and beluga"
+     ]
+    },
+    {
+     "title": "'Last of Us' fungus: zombie-ant corpses stay on leaves for 10 months",
+     "date": "Reported 28 Dec",
+     "published": "2026-12-28T20",
+     "what": "A team led by Tom Fayle of Queen Mary University of London tagged hundreds of fungus-killed insects and spiders in Borneo's Danum Valley. Ants killed by Ophiocordyceps fungi made up about 61% and many were still clamped to plants after 10 months, far longer than other victims. Bugs were 26% and spiders 10%.",
+     "why": "Long-lasting corpses give the fungus more time to rain spores on new ants, which explains dense ant \"graveyards\".",
+     "note": "Study in PeerJ; its exact publication date was not found.",
+     "source_name": "Nautilus",
+     "source_url": "https://nautil.us/zombie-ant-fungus-victims-tend-to-linger-in-graveyards-1287944",
+     "keywords": [
+      "Danum Valley",
+      "Ophiocordyceps",
+      "about 61%",
+      "after 10 months"
+     ]
+    }
+   ]
+  }
+ ],
+ "terms": {
+  "zero-day": "A security flaw that attackers exploit before a fix exists, so even fully patched systems are exposed.",
+  "n-day": "A flaw attacked after its fix is already out. Only systems that haven't installed the update are at risk.",
+  "KEV list": "CISA's Known Exploited Vulnerabilities catalogue: flaws with proof of real attacks. US federal agencies must patch them by a deadline.",
+  "8-K": "A form US public companies must file with the SEC to report major events, such as a serious cyberattack, within days.",
+  "testing environment": "A separate set of servers where engineers try out software before it goes live. It is often less guarded than production.",
+  "GitHub OAuth tokens": "Digital keys that let an app act on your GitHub account without your password. If stolen, an attacker can reach your code.",
+  "remote-access gateway": "A box at a company's network edge that lets staff log in from outside, like a VPN. A flaw there opens the whole network.",
+  "every interface": "A server that listens on all network connections, not just the local machine, so other computers can reach it.",
+  "npm package": "A bundle of JavaScript code downloaded through npm, the main package manager for Node.js.",
+  "private beta": "An early test version open only to invited users, not the public.",
+  "Polymarket": "A betting site where people trade on the odds of future events.",
+  "Codex agent loop": "The core logic of OpenAI's Codex agent that plans steps, calls tools and checks results until a task is done.",
+  "AI Safety Level 3": "A tier in Anthropic's safety policy for models that could give serious help with weapons, requiring stronger security and safeguards.",
+  "safety cases": "Written arguments, with evidence, that a model is safe enough to release.",
+  "IRGC": "Iran's Islamic Revolutionary Guard Corps, a military force separate from the regular army that runs Iran's naval operations in the Gulf.",
+  "UKMTO": "UK Maritime Trade Operations, a Royal Navy centre that tracks and reports attacks on ships in the Middle East.",
+  "Kh-101": "A Russian long-range cruise missile launched from bombers. It flies low to avoid radar.",
+  "New Year truce": "A short US-brokered pause in fighting between Russia and Ukraine planned around 31 Dec–2 Jan.",
+  "effusion rate": "How much lava a volcano pours out per second, measured in cubic metres per second.",
+  "acoustic habitat": "The underwater space where animals can still hear each other and their surroundings over background noise.",
+  "Ophiocordyceps": "A group of parasitic fungi that take over insects' behaviour, kill them and grow out of their bodies to spread spores.",
+  "glibc": "The GNU C Library, the core system library that almost every Linux program relies on."
+ },
+ "radar": [
+  {
+   "title": "Ukraine:",
+   "text": "Watch for the large Russian missile strike Zelensky warned of before the New Year truce, and whether the 700-for-700 swap completes on 31 Dec."
+  },
+  {
+   "title": "Red Sea ports:",
+   "text": "Watch whether shipping lines pause calls at Jeddah, Yanbu and Jazan after the Houthi evacuation warning, and whether Saudi Arabia confirms any damage."
+  },
+  {
+   "title": "Gemini theft:",
+   "text": "Watch for Google saying whether model weights were taken, and for any attribution."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Claude Help Center — fraud prevention test",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+  },
+  {
+   "name": "BleepingComputer — Umber Finch removal",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+  },
+  {
+   "name": "Spokesman-Review (Bloomberg) — AI CEOs hearing",
+   "url": "https://www.spokesman.com/stories/2026/dec/29/musk-altman-zuckerberg-amodei-to-testify-at-house-/"
+  },
+  {
+   "name": "Business Upturn — Grok 4.8 beta",
+   "url": "https://businessupturn.com/usa/money/us-markets/elon-musk-limits-grok-4-8-beta-testing-to-tesla-and-spacex-as-public-launch-remains-uncertain/"
+  },
+  {
+   "name": "AWS — Bedrock Managed Agents for OpenAI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+  },
+  {
+   "name": "The Next Web — Tencent/Enflame",
+   "url": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales"
+  },
+  {
+   "name": "OPB (NPR) — former employees' declarations",
+   "url": "https://www.opb.org/article/2026/12/19/former-employees-allege-ai-labs-set-safety-aside-to-win/"
+  },
+  {
+   "name": "The Hacker News — Gemini code theft",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+  },
+  {
+   "name": "CNBC — Gemini code theft",
+   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+  },
+  {
+   "name": "RuntimeWire — Ansible Galaxy",
+   "url": "https://runtimewire.com/article/ansible-community-confirms-security-incident-behind-galaxy-outage"
+  },
+  {
+   "name": "StepSecurity — Ansible Galaxy analysis",
+   "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+  },
+  {
+   "name": "Yahoo News Singapore (Straits Times) — Singapore Pools",
+   "url": "https://sg.news.yahoo.com/singapore-pools-becomes-latest-victim-103000959.html"
+  },
+  {
+   "name": "CISA — four KEV additions 29 Dec",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "name": "Windows Forum — KEV additions 28 Dec",
+   "url": "https://windowsforum.com/news/cisa-adds-exploited-movable-type-sonicwall-sma1000-and-rocket-terminal-emulator-flaws-to-kev.458883/"
+  },
+  {
+   "name": "Cowboy State Daily — Wyoming emergency",
+   "url": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+  },
+  {
+   "name": "Unite.AI — UI-TARS flaw",
+   "url": "https://www.unite.ai/pluto-security-details-exploited-command-execution-flaw-in-ui-tars/"
+  },
+  {
+   "name": "GBHackers — glibc flaw",
+   "url": "https://gbhackers.com/26-year-old-linux-glibc-flaw"
+  },
+  {
+   "name": "Al Jazeera — Houthi claims and port warning",
+   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+  },
+  {
+   "name": "Iran International — IRGC mine claims",
+   "url": "https://www.iranintl.com/en/202612299619"
+  },
+  {
+   "name": "UN News — Security Council on Cuba",
+   "url": "https://news.un.org/en/story/2026/12/1169085"
+  },
+  {
+   "name": "PBS NewsHour — Cuba session ends without action",
+   "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+  },
+  {
+   "name": "Al Jazeera — Ukraine prisoner swap",
+   "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
+  },
+  {
+   "name": "CTV News (AP) — Putin and Finland",
+   "url": "https://www.ctvnews.ca/world/article/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/"
+  },
+  {
+   "name": "Hawaii News Now — Kīlauea episode 59",
+   "url": "https://hawaiinewsnow.com/2026/12/28/episode-59-kilaueas-summit-eruption-begins/"
+  },
+  {
+   "name": "Sudan Tribune — Kassala mine collapse",
+   "url": "https://sudantribune.com/article/322603"
+  },
+  {
+   "name": "Mongabay — Baffinland noise",
+   "url": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns"
+  },
+  {
+   "name": "Nautilus — zombie-ant fungus",
+   "url": "https://nautil.us/zombie-ant-fungus-victims-tend-to-linger-in-graveyards-1287944"
+  }
+ ]
+}
