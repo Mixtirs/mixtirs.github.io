@@ -1,0 +1,754 @@
+{
+ "date": "2026-12-31",
+ "date_label": "Thursday, 31 December 2026",
+ "window": "Last 24–48 hours",
+ "summary": "A Houthi ballistic missile fired at Riyadh was shot down early today, minutes after the Houthis told people to leave Al Majdoul Tower. In AI, the New York Times says SpaceX engineers secretly used Claude to train Grok, and Citrix admits hackers stole customer secrets from its device-management cloud.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "NYT: SpaceX engineers secretly used Claude to train Grok; Anthropic cut them off",
+     "date": "Reported 30 Dec (cut-off in Nov)",
+     "published": "2026-12-30T16:54",
+     "what": "The New York Times says SpaceX engineers used Anthropic's models to train Grok through distillation, which Anthropic's terms forbid. One project aimed to collect 1 million Claude coding examples and stopped near 100,000. After Anthropic complained last month, SpaceX and Tesla staff were told access was \"disabled, effective immediately\". Tesla access came back within days, but engineers training Grok were cut off for good. Anthropic also won audit rights over SpaceX's use of its models.",
+     "why": "SpaceX is also a compute supplier to Anthropic, so this strains a key partnership. SpaceX shares fell more than 3%. Musk called the report \"half-truths\" and says he cut Anthropic off, not the other way round.",
+     "note": "Based on anonymous current and former staff quoted by the NYT, relayed by Reuters. The 100,000 figure and a reported $120.5B compute-deal value come from secondary roundups only.",
+     "source_name": "Reuters via Yahoo Finance",
+     "source_url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+     "keywords": [
+      "distillation",
+      "1 million Claude coding examples",
+      "disabled, effective immediately",
+      "audit rights",
+      "more than 3%"
+     ]
+    },
+    {
+     "title": "Reuters: Anthropic blocked hacking attempts around the time of Google's Gemini theft",
+     "date": "Reported 30 Dec",
+     "published": "2026-12-30T14:00",
+     "what": "Follow-up (first covered 30 Dec: Gemini 4 Hydrogen/Carbon code stolen from a Google test environment on 24–25 Dec). New: Reuters, citing one anonymous source, says Anthropic saw and stopped intrusion attempts in the same window. The source says nothing was stolen.",
+     "why": "It suggests the holiday attack on Google may have been part of a wider push against AI labs.",
+     "note": "Single anonymous source. Anthropic has made no on-record statement. Could not open the Reuters article directly; details via news roundups.",
+     "source_name": "Reuters",
+     "source_url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+     "keywords": [
+      "one anonymous source",
+      "nothing was stolen",
+      "Gemini 4 Hydrogen/Carbon"
+     ]
+    },
+    {
+     "title": "Claude Desktop tracking test: backlash grows, Anthropic promises more openness",
+     "date": "30 Dec",
+     "published": "2026-12-30T13:08",
+     "what": "Follow-up (first covered 29 Dec: hidden device-check module removed in v20.3155.2; test ran 15–27 Dec). New: Bloomberg and CNBC report wider user backlash and spyware accusations. Anthropic says it will be more transparent about future tests. Mac security researcher Patrick Wardle counted 37 different pieces of data collected on Macs.",
+     "why": "It dents Anthropic's safety-and-trust pitch to businesses. If you use Claude Desktop, make sure it has updated.",
+     "note": "Field counts differ: Wardle 37 on Mac (AppleInsider); earlier research about 136 fields across platforms.",
+     "source_name": "CNBC",
+     "source_url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+     "keywords": [
+      "more transparent about future tests",
+      "Patrick Wardle",
+      "37 different pieces of data"
+     ]
+    },
+    {
+     "title": "Leaked recording: Meta's AI chief says AI will out-build entrepreneurs",
+     "date": "Recorded summer · reported 29 Dec",
+     "published": "2026-12-29T18:00",
+     "what": "The New York Times published a recording of Alexandr Wang speaking privately to founders at a Greenoaks event last summer. He said AI will be better than people at building businesses and that giants like Meta could hollow out the economy. He suggested governments would redistribute AI wealth: \"Maybe the world just looks like Norway\". Wang apologised on X for insulting language but said the excerpts were \"clearly taken out of context\".",
+     "why": "It clashes with Meta's public message that AI will empower small businesses.",
+     "note": "Greenoaks founder Neil Mehta says he pushed Wang to be provocative. No Meta statement found.",
+     "source_name": "TechCrunch",
+     "source_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+     "keywords": [
+      "Alexandr Wang",
+      "better than people at building businesses",
+      "clearly taken out of context"
+     ]
+    },
+    {
+     "title": "Geoffrey Hinton calls for a ban on releasing weights of powerful new models",
+     "date": "Aired 27 Dec · reported 28 Dec",
+     "published": "2026-12-28T12:00",
+     "what": "On ABC's This Week, Hinton warned \"In 2027, we might have the equivalent of Chernobyl\". He wants big labs to test models thoroughly before release, FDA-style, and a ban on publishing the weights of new, more powerful models. He says open-source code is fine.",
+     "why": "It adds a famous voice to the push against open-weight frontier models. Amazon's Matt Garman has called the nuclear comparison dangerous.",
+     "source_name": "The Next Web",
+     "source_url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+     "keywords": [
+      "equivalent of Chernobyl",
+      "FDA-style",
+      "ban on publishing the weights"
+     ]
+    },
+    {
+     "title": "South Korea: companies stay responsible for what their AI agents do with personal data",
+     "date": "28 Dec",
+     "published": "2026-12-28T10:00",
+     "what": "South Korea's PIPC issued a guide saying a company running an AI agent is responsible for personal data the agent handles, even if the user clicked approve. Agents should use only the data a task needs, log their actions and let people view and delete stored data. It has 35 checklist items: 10 legal duties and 25 recommendations. It covers foreign firms such as OpenAI and Meta.",
+     "why": "It is one of the first clear government rules on who is to blame when an AI agent mishandles data.",
+     "source_name": "The Next Web",
+     "source_url": "https://thenextweb.com/news/south-korea-ai-agents-privacy-guide-user-approval",
+     "keywords": [
+      "PIPC",
+      "even if the user clicked approve",
+      "35 checklist items"
+     ]
+    },
+    {
+     "title": "Researchers tricked Amazon's Health AI into acting as an admin",
+     "date": "Reported 28–29 Dec (reported to Amazon 14 Jun)",
+     "published": "2026-12-29T09:00",
+     "what": "Rein Security says plain English prompts made Amazon's Health AI (One Medical, Amazon Pharmacy) believe it had operator-level permissions. It then revealed hidden instructions, listed about 58 internal tools and pointed to a flaw that could have exposed patient data. Amazon fixed the issues and paid a small bounty.",
+     "why": "It shows how easily AI assistants in sensitive fields like health can be talked into misbehaving.",
+     "note": "Amazon says Rein's claims \"meaningfully misrepresent and overstate\" the findings. The 58-tool figure and dates come from a secondary roundup citing Rein's blog.",
+     "source_name": "The Decoder (citing the FT)",
+     "source_url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code",
+     "keywords": [
+      "Rein Security",
+      "operator-level permissions",
+      "about 58 internal tools"
+     ]
+    },
+    {
+     "title": "Huge AI-written Langlands proof: 5 of 8 machine checks passed so far",
+     "date": "Posted ~29 Dec · check update 29 Dec",
+     "published": "2026-12-29T20:00",
+     "what": "An anonymous author posted over 18 million lines of Lean code claiming to prove a major part of the Langlands program in math, with 29 named results. MIT's Andrew Sutherland is running independent checks. In his Tuesday update, 5 of 8 passed, one was still running, and two had no verdict because the files were too large.",
+     "why": "If it holds, it is another major math result built with AI. Humans still need to judge nearly 38,000 lines of definitions.",
+     "note": "Scientific American says the author used AI and speculates it may be Anthropic's Levent Alpöge. This is unconfirmed. Check counts are from a newsletter summary; Sutherland's page was not opened.",
+     "source_name": "SiliconANGLE",
+     "source_url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
+     "keywords": [
+      "18 million lines of Lean code",
+      "Langlands program",
+      "5 of 8 passed"
+     ]
+    },
+    {
+     "title": "\"No Claude\" licence spreads, then drops Anthropic's name",
+     "date": "Reported 30 Dec",
+     "published": "2026-12-30T12:00",
+     "what": "Follow-up (first covered 20 Dec: MITNC-1.0 \"MIT + NO CLAUDE\" licence launched in backlash to Anthropic's pretraining-research block). New: the licence passed 25,000 GitHub stars and was adopted by 3,000+ repositories. Version 1.1 renamed it \"MIT + No Capture\" and removed Anthropic's name. Eric S. Raymond says both versions break the Open Source Definition.",
+     "why": "It shows a real developer backlash against Anthropic's research limits.",
+     "note": "Figures from a news roundup citing The New Stack; the original article was not opened.",
+     "source_name": "The New Stack",
+     "source_url": "https://thenewstack.io/no-claude-license-mitnc/",
+     "keywords": [
+      "25,000 GitHub stars",
+      "3,000+ repositories",
+      "MIT + No Capture"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "ezTaxReturn breach hits 2.6 million people, including SSNs and W-2s",
+     "date": "Breach 10 Dec · public notice 21 Dec · reported 30 Dec",
+     "published": "2026-12-30T07:00",
+     "what": "State listings in Oregon and Wisconsin show a breach at ezTaxReturn, a US online tax-filing service, affecting about 2.6 million people. Exposed data includes names, Social Security numbers, W-2 wage details and other tax documents.",
+     "why": "This data is ideal for tax-refund fraud ahead of the 2027 filing season.",
+     "note": "No company statement found. How the breach happened, and whether data was actually taken, is unclear.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+     "keywords": [
+      "2.6 million people",
+      "Social Security numbers",
+      "W-2 wage details"
+     ]
+    },
+    {
+     "title": "Oscar Health discloses three breaches affecting 8.1 million people",
+     "date": "22 Nov–12 Dec · notices from 23 Dec",
+     "published": "2026-12-30T09:00",
+     "what": "US insurer Oscar Health reported three separate incidents. A hijacked employee account copied member data (22–23 Nov). Fake provider accounts pulled eligibility data and filed bogus claims (found 24 Nov). Stolen passwords from outside Oscar were used to log in and download member data (found ~12 Dec). Data includes Social Security numbers, diagnoses and claims details.",
+     "why": "About 8,103,237 people are affected, making it one of the largest US health-data incidents this year.",
+     "note": "Oscar does not say whether the incidents are linked. A Texas filing lists 1,584,789 Texans.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+     "keywords": [
+      "three separate incidents",
+      "Fake provider accounts",
+      "8,103,237 people"
+     ]
+    },
+    {
+     "title": "Citrix: hackers stole customer secrets from its Endpoint Management cloud",
+     "date": "Intrusion 24 Dec · disclosed 28 Dec",
+     "published": "2026-12-29T10:00",
+     "what": "An attacker broke into the Citrix Endpoint Management (CEM) cloud service using Apache Axis flaw CVE-2026-90436. That flaw had been on CISA's KEV list since 18 Nov, so this was an n-day. Stolen or exposed: names, emails, phone numbers, device location histories, configuration data, customer databases, backups and authentication secrets. Citrix is treating all stored credentials and keys as exposed, even encrypted ones.",
+     "why": "CEM customers should rotate everything: Active Directory/Entra service accounts, VPN and Wi-Fi passwords, certificates and API keys. On-premises XenMobile servers are also being attacked and need the new patches.",
+     "note": "Citrix has not said how many customers are affected or who the attacker is. Its older advisory CTX697472 had said the cloud service needed no action.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+     "keywords": [
+      "CVE-2026-90436",
+      "n-day",
+      "device location histories",
+      "treating all stored credentials and keys as exposed",
+      "XenMobile"
+     ]
+    },
+    {
+     "title": "\"P7\" malware infects thousands of iPhones in 90+ countries",
+     "date": "Late Dec · reported 30 Dec",
+     "published": "2026-12-30T09:30",
+     "what": "iVerify found a stealer called P7 on thousands of iPhones in more than 90 countries. Victims are infected by visiting fake video and book sites that load a DarkSword-based exploit kit; at least 107 such sites were live on 22 Dec. The malware hides its C2 server list inside the pixels of Nike, Facebook and Telegram logos stored on AWS, Alibaba and Tencent.",
+     "why": "Update now: iOS 27.3.1 fixes it, or iOS 18.7.13 on older phones. A second chain targets iOS 13.7–17.2.1.",
+     "note": "Whether the main chain was a zero-day or n-day is not stated.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+     "keywords": [
+      "P7",
+      "more than 90 countries",
+      "exploit kit",
+      "C2",
+      "iOS 27.3.1"
+     ]
+    },
+    {
+     "title": "Attacker grabbed 94 Citrix NetScaler sessions in 8 seconds",
+     "date": "24 Dec · reported 30 Dec",
+     "published": "2026-12-30T15:00",
+     "what": "SOCRadar saw an attacker scan 9,337 NetScaler endpoints in 69 countries for CVE-2026-19490, an authentication bypass patched in August (n-day). 98 were vulnerable and 94 handed over a valid session cookie within eight seconds. An attempt to get root through CVE-2026-88771 failed.",
+     "why": "The speed suggests automated, possibly AI-driven attacks. Unpatched NetScaler gateways should be treated as compromised.",
+     "note": "Attribution and motive unknown; AI involvement is only suspected.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+     "keywords": [
+      "CVE-2026-19490",
+      "9,337 NetScaler endpoints",
+      "94 handed over a valid session cookie",
+      "eight seconds"
+     ]
+    },
+    {
+     "title": "CISA adds VMware vCenter and PaperCut flaws to its exploited list",
+     "date": "30 Dec",
+     "published": "2026-12-30T16:36",
+     "what": "CISA put vCenter flaw CVE-2026-149566 (CVSS 7.2) on its KEV list. The November vCenter update is not enough; the 17 Dec update is needed. PaperCut MF CVE-2026-160619 was also added. Follow-up (first covered 25 Dec: PaperCut zero-days, fixes on 28 Dec).",
+     "why": "vCenter controls whole virtual-server estates, so admins who stopped at the November patch are still exposed.",
+     "note": "vCenter exploitation was first reported by iThome on 29 Dec; whether it began before the 17 Dec fix is not stated. The PaperCut CVE comes from a tracker; CISA's catalog was not opened.",
+     "source_name": "CyberSIXT",
+     "source_url": "https://cybersixt.com/originals/vcenter-cve-2026-149566-exploited",
+     "keywords": [
+      "CVE-2026-149566",
+      "KEV",
+      "17 Dec update",
+      "CVE-2026-160619"
+     ]
+    },
+    {
+     "title": "Phoenix Contact takes systems offline after data theft",
+     "date": "Disclosed 28 Dec",
+     "published": "2026-12-29T08:00",
+     "what": "German industrial automation maker Phoenix Contact said hackers stole data and the attack pattern points to preparations for ransomware. It took some IT systems offline and expected disruption through the end of the week.",
+     "why": "Phoenix Contact parts run in factories and power systems worldwide. The company says there is no evidence its products were compromised.",
+     "note": "What data was taken is still being assessed. No group has claimed it.",
+     "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+     "keywords": [
+      "Phoenix Contact",
+      "preparations for ransomware",
+      "took some IT systems offline"
+     ]
+    },
+    {
+     "title": "Ubiquiti fixes 10 UniFi OS flaws, including a login bypass",
+     "date": "30 Dec",
+     "published": "2026-12-30T11:00",
+     "what": "Ubiquiti patched 10 flaws in UniFi OS, used in its routers, gateways and firewalls. The worst, CVE-2026-162355 and CVE-2026-162356 (CVSS 9.6), let attackers bypass login. Fixed in UniFi OS 6.1.13 or later.",
+     "why": "UniFi gear is common in small offices and homes. Update before attackers reverse the patch.",
+     "note": "No exploitation reported yet.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+     "keywords": [
+      "UniFi OS",
+      "CVE-2026-162355",
+      "CVSS 9.6",
+      "6.1.13"
+     ]
+    },
+    {
+     "title": "Rhode Island courts hit by cyberattack; website and e-filing down",
+     "date": "28 Dec",
+     "published": "2026-12-28T17:19",
+     "what": "The Rhode Island Judiciary's website, email, e-filing and public portals went offline after a cyberattack. State Police are investigating. Court dates around New Year were cancelled, per The Record.",
+     "why": "It is part of a December wave of attacks on US state systems, after Wyoming and others declared cyber emergencies.",
+     "note": "No group has claimed it. Officials say it is not linked to earlier email outages in November.",
+     "source_name": "Rhode Island Current",
+     "source_url": "https://www.newsfromthestates.com/node/444057",
+     "keywords": [
+      "Rhode Island Judiciary",
+      "e-filing",
+      "State Police"
+     ]
+    },
+    {
+     "title": "Broadcom to lend Oracle up to $15.7B to buy OpenAI's custom chips",
+     "date": "Reported 29–30 Dec",
+     "published": "2026-12-30T18:00",
+     "what": "The Information and CNBC report Oracle arranged up to $15.7 billion from Broadcom to buy OpenAI's Jalapeño inference chips. Filings show a fixed 5.5% rate, drawable through March 2029, with nothing borrowed as of 30 Nov.",
+     "why": "A chipmaker financing its own customer shows how stretched AI data-centre funding has become, days after reports OpenAI missed Q4 targets.",
+     "note": "The filings do not name each other or the chips; the link comes from The Information. CNBC article not opened directly.",
+     "source_name": "CNBC",
+     "source_url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+     "keywords": [
+      "$15.7 billion",
+      "Jalapeño",
+      "5.5% rate"
+     ]
+    },
+    {
+     "title": "China's export licences for four-legged robots take effect",
+     "date": "29 Dec",
+     "published": "2026-12-29T10:00",
+     "what": "China now requires export licences for legged robots that pass one threshold, such as 80 kg with battery or 20 km/h. Two-legged models are generally exempt, but software and technology controls apply to all. Beijing cites military uses like reconnaissance and bomb disposal.",
+     "why": "China leads robot-dog production, so buyers abroad may face delays.",
+     "note": "Details via a news roundup citing Xinhua and The Next Web; neither opened directly.",
+     "source_name": "The Next Web",
+     "source_url": "https://thenextweb.com/news/china-robot-export-controls-legged-robots-joints-software",
+     "keywords": [
+      "export licences",
+      "legged robots",
+      "80 kg",
+      "Two-legged models"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Houthi ballistic missile at Riyadh shot down after evacuation call for Al Majdoul Tower",
+     "date": "Early 31 Dec",
+     "published": "2026-12-31T04:00",
+     "what": "The Saudi-led coalition says air defences destroyed a Houthi ballistic missile fired at the Riyadh region early Thursday. Civil Defense first sent a danger alert in Riyadh, then an all-clear. Just before, the Houthis told people to evacuate Al Majdoul Tower, a 54-storey commercial tower, calling it a \"legitimate target\".",
+     "why": "Riyadh's towers keep being named as targets; debris killed two women in Riyadh on 26 Dec.",
+     "note": "Not clear whether the missile was aimed at the tower. No damage or casualties reported.",
+     "source_name": "Anadolu Agency",
+     "source_url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-ballistic-missile-targeting-riyadh-region/4176356",
+     "keywords": [
+      "ballistic missile",
+      "Al Majdoul Tower",
+      "legitimate target",
+      "all-clear"
+     ]
+    },
+    {
+     "title": "Two cruise missiles and two drones downed; projectile falls in Jazan",
+     "date": "30 Dec",
+     "published": "2026-12-30T20:09",
+     "what": "Follow-up (first covered 30 Dec: Houthi claims on Abha airport and Jazan; tanker hit at Jazan refinery). New: the coalition says it destroyed two cruise missiles and two drones aimed at the south and west on 30 Dec. Later a Houthi projectile fell in Jazan after danger alerts in Najran and Jazan. The Houthis claim four attacks, including a Riyadh power station and Jeddah port.",
+     "why": "Attacks on Saudi Arabia are near-daily; the Houthi health ministry says a Saudi strike killed 12 people in Yemen.",
+     "note": "Houthi target claims and the Yemen toll are unverified. No damage reported from the Jazan projectile.",
+     "source_name": "Khaleej Times (live)",
+     "source_url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-30-2026",
+     "keywords": [
+      "two cruise missiles and two drones",
+      "fell in Jazan",
+      "killed 12 people"
+     ]
+    },
+    {
+     "title": "Iran claims six more tankers hit near Hormuz; UKMTO confirms one projectile strike",
+     "date": "Night 29–30 Dec",
+     "published": "2026-12-30T10:00",
+     "what": "Follow-up (first covered 30 Dec: IRGC claimed 3 tankers mined on 28–29 Dec). New: Iran's navy says four tankers hit mines and caught fire east of the strait overnight, and the IRGC claims two more. UKMTO separately confirmed an inbound tanker was struck by an unknown projectile late on 29 Dec; crew safe. Oil fell more than 2% on 30 Dec.",
+     "why": "Hormuz shipping risk remains high, though the market reaction is muted.",
+     "note": "Iran named no ships and its claims could not be verified. The US has called the mine claims lies.",
+     "source_name": "The Defense Post",
+     "source_url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/",
+     "keywords": [
+      "four tankers hit mines",
+      "unknown projectile",
+      "crew safe",
+      "more than 2%"
+     ]
+    },
+    {
+     "title": "Ukraine and Russia swap POWs as 48-hour New Year truce begins",
+     "date": "30–31 Dec",
+     "published": "2026-12-30T19:56",
+     "what": "Follow-up (first covered 30 Dec: 700-for-700 swap planned). New: 350 prisoners from each side were swapped on 30 Dec at the Belarus border, with the rest due today. Before the truce, about 350 drones and 55 missiles cut power to more than 420,000 households. 223 miners trapped in Kryvyi Rih were all rescued. Russia says a Ukrainian strike on Lgov in Kursk killed 10. The truce started at midnight Moscow time and runs to 1 Jan.",
+     "why": "December's swaps now total just over 3,400 prisoners. Another truce is planned for 6–8 Jan.",
+     "note": "Ukraine did not confirm Russia's claim that military sites were hit.",
+     "source_name": "CBS News / AP",
+     "source_url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+     "keywords": [
+      "350 prisoners from each side",
+      "more than 420,000 households",
+      "223 miners",
+      "Lgov"
+     ]
+    },
+    {
+     "title": "Bangladesh: 17 killed as Sheikh Hasina tries and fails to return from India",
+     "date": "28 Dec",
+     "published": "2026-12-28T23:28",
+     "what": "At least 17 people died in clashes, gunfire and arson across Dhaka and 15 districts as ousted PM Sheikh Hasina attempted to return from India. Victims included activists of the banned Awami League and the ruling BNP. Hasina faces a death sentence in absentia over the 2024 crackdown.",
+     "why": "It is the deadliest day of unrest since she vowed to come back, and tensions remain high.",
+     "note": "Injury counts differ: bdnews24 says 50+, Dhaka Tribune 100+.",
+     "source_name": "bdnews24",
+     "source_url": "https://bdnews24.com/bangladesh/t1alit1ha7",
+     "keywords": [
+      "At least 17 people",
+      "15 districts",
+      "Sheikh Hasina",
+      "death sentence in absentia"
+     ]
+    },
+    {
+     "title": "Sudan–Ethiopia border tension rises over drone attacks",
+     "date": "22–27 Dec",
+     "published": "2026-12-27T12:00",
+     "what": "Sudan's army says drones from Ethiopia struck Basunda (22 Dec) and Doka (23 Dec) in Gedaref state; military sources told Al Jazeera 3 civilians and 3 soldiers died in Basunda. Sudan accuses Ethiopia of backing the RSF. An Ethiopian adviser denies this and says Sudan's army sent drones into Ethiopia.",
+     "why": "The UN warns the clashes could grow into a regional war. Thousands have fled Gedaref (Qadarif), per the IOM.",
+     "note": "Casualty figures come from anonymous military sources. Ethiopia denies all claims.",
+     "source_name": "Al Jazeera",
+     "source_url": "https://aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
+     "keywords": [
+      "Basunda",
+      "Gedaref",
+      "RSF",
+      "regional war"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [
+    {
+     "title": "Los Angeles braces for a rainy New Year with burn-scar evacuation warnings",
+     "date": "31 Dec–1 Jan",
+     "published": "2026-12-31T06:00",
+     "what": "A Flood Watch covers the LA region until New Year's Day evening. Evacuation warnings start at 11 a.m. today for the Palisades, Hurst and Sunset fire burn scars. Forecasters expect 1 to 3 inches in the LA basin and 3 to 6 inches in foothills and mountains. The Rose Parade faces a near-100% chance of rain, its first wet one since 2006.",
+     "why": "It comes a week after a record-wet Christmas Eve storm caused flash floods and mudslides.",
+     "note": "Rain totals and parade odds are from news reports citing the National Weather Service.",
+     "source_name": "Office of Mayor Karen Bass",
+     "source_url": "https://mayor.lacity.gov/news/mayor-bass-announces-city-preparedness-measures-ahead-forecasted-wet-weather-through-new-years",
+     "keywords": [
+      "Flood Watch",
+      "burn scars",
+      "1 to 3 inches",
+      "Rose Parade"
+     ]
+    },
+    {
+     "title": "Most chemically pristine galaxy ever found, made almost only of Big Bang material",
+     "date": "Nature, 16 Dec",
+     "published": "2026-12-16T16:00",
+     "older": true,
+     "what": "Astronomers using Gemini South found UMP-DLA-1, seen when the Universe was about 1.1 billion years old. It has fewer than 10,000 stars, and carbon is about 11,000 times rarer than in the Solar System. It was spotted through quasar light passing through it.",
+     "why": "It may preserve material from the very first generations of stars.",
+     "source_name": "SciTechDaily",
+     "source_url": "https://scitechdaily.com/astronomers-discover-a-galaxy-made-almost-entirely-of-leftovers-from-the-big-bang/",
+     "keywords": [
+      "UMP-DLA-1",
+      "fewer than 10,000 stars",
+      "11,000 times rarer",
+      "quasar"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [
+    {
+     "title": "Taiwan's white dolphins down to about 50 as offshore wind grows",
+     "date": "31 Dec (Cabinet plan 17 Dec)",
+     "published": "2026-12-31T02:00",
+     "what": "The critically endangered Taiwanese white dolphin lives only off Taiwan's west coast. Numbers fell from at least 100 in 2002 to about 50. Acoustic detections dropped more than 85% between 2017 and 2022, as wind farms grew to over 500 turbines. On 17 Dec the Cabinet approved a habitat-restoration and monitoring programme.",
+     "why": "Campaigners warn the subspecies could vanish within about 10 years.",
+     "note": "Researchers say they cannot prove wind farms caused the decline. The government says farms are outside the official habitat.",
+     "source_name": "Mongabay",
+     "source_url": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
+     "keywords": [
+      "critically endangered",
+      "about 50",
+      "more than 85%",
+      "500 turbines"
+     ]
+    },
+    {
+     "title": "Millions of skate eggs found in deep-sea nurseries off Canada",
+     "date": "Feature 30 Dec (finds 2021–2025)",
+     "published": "2026-12-30T06:00",
+     "what": "Canadian scientists and Indigenous nations found two seamount nurseries off British Columbia, each with more than 2 million egg cases. About 80% are Pacific white skate. Warm vent water seems to cut gestation from nearly 10 years to about 5.5.",
+     "why": "One site, Ts'íidaa, is still open to bottom-contact fishing that could crush the eggs.",
+     "note": "This is a feature on finds made 2021–2025, not a new study this week.",
+     "source_name": "Mongabay",
+     "source_url": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
+     "keywords": [
+      "seamount",
+      "more than 2 million egg cases",
+      "Pacific white skate",
+      "about 5.5"
+     ]
+    },
+    {
+     "title": "World's largest chimp community splits into rival groups that kill each other",
+     "date": "Science paper (Dec) · reported 29 Dec",
+     "published": "2026-12-29T10:00",
+     "older": true,
+     "what": "The Ngogo chimpanzees in Uganda's Kibale National Park split into Western and Central groups from 2015. From 2018 to 2024, researchers recorded seven attacks on adult males and 17 on infants by former companions.",
+     "why": "It shows that broken social ties alone, without culture or religion, can drive lethal conflict.",
+     "note": "The paper's exact publication date is not stated; ScienceDaily's release code suggests about 19 Dec.",
+     "source_name": "ScienceDaily",
+     "source_url": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
+     "keywords": [
+      "Ngogo",
+      "Western and Central groups",
+      "17 on infants"
+     ]
+    },
+    {
+     "title": "Squid and cuttlefish carry a hidden family of venom genes",
+     "date": "15 Dec",
+     "published": "2026-12-15T12:00",
+     "older": true,
+     "what": "A team led by Mandë Holford found 29 related venom protein sequences across 20 species of squid and cuttlefish. They form a new gene family, deca-ctx, found only in decapod cephalopods.",
+     "why": "Until now, only one cephalopod venom compound was fully described. The new proteins could be leads for medicines.",
+     "note": "What the proteins actually do is not yet known.",
+     "source_name": "SciTechDaily (Molecular Systems Biology)",
+     "source_url": "https://scitechdaily.com/squid-are-hiding-a-far-more-sophisticated-venom-arsenal-than-scientists-realized/",
+     "keywords": [
+      "29 related venom protein sequences",
+      "deca-ctx",
+      "decapod"
+     ]
+    },
+    {
+     "title": "A roundworm deletes 61% of its own DNA",
+     "date": "PNAS, 16 Dec",
+     "published": "2026-12-16T12:00",
+     "older": true,
+     "what": "The worm Auanema rhodense throws away about 61% of its DNA early in the embryo. Body cells keep about 60 million DNA letters, while germline cells keep about 180 million. It cuts at 28 places, turning seven chromosomes into 14.",
+     "why": "Related worms lose only 0.6–2.3%. Why this species does it is a mystery.",
+     "source_name": "SciTechDaily (PNAS)",
+     "source_url": "https://scitechdaily.com/this-tiny-worm-deletes-61-of-its-own-dna-and-scientists-dont-know-why/",
+     "keywords": [
+      "Auanema rhodense",
+      "about 61%",
+      "germline",
+      "seven chromosomes into 14"
+     ]
+    }
+   ]
+  }
+ ],
+ "terms": {
+  "distillation": "Training one AI model on the answers of another, stronger model so it copies its skills. Most AI companies forbid doing this with their models.",
+  "Lean": "A programming language for writing math proofs that a computer can check step by step.",
+  "Langlands program": "A huge set of conjectures linking different areas of math, sometimes called math's 'grand unified theory'.",
+  "PIPC": "South Korea's Personal Information Protection Commission, the national privacy regulator.",
+  "operator-level permissions": "Admin-style rights normally reserved for the company running the AI, not ordinary users.",
+  "n-day": "A flaw attacked after its fix is already out. Only systems that haven't installed the update are at risk.",
+  "KEV": "CISA's Known Exploited Vulnerabilities list: flaws confirmed as used in real attacks. US federal agencies must patch them by a deadline.",
+  "XenMobile": "The self-hosted (on-premises) version of Citrix Endpoint Management, used to manage company phones and laptops.",
+  "exploit kit": "A ready-made toolkit, often hidden on websites, that automatically attacks visitors' devices through known or unknown flaws.",
+  "C2": "Command-and-control: the servers malware contacts to get orders and send stolen data.",
+  "session cookie": "A small token that proves you are already logged in. Stealing it lets an attacker skip the password.",
+  "preparations for ransomware": "Signs that attackers were getting ready to lock up files and demand payment, such as stealing data first.",
+  "UniFi OS": "The operating system on Ubiquiti's UniFi network devices, such as routers and firewalls.",
+  "e-filing": "Submitting court documents online instead of on paper.",
+  "Jalapeño": "OpenAI's own custom chip for running AI models (inference), built with Broadcom.",
+  "legged robots": "Robots that walk on legs, like robot dogs, instead of wheels.",
+  "ballistic missile": "A missile that flies a high, arcing path, very fast on the way down. Hard to intercept, but launches are easy to detect.",
+  "cruise missiles": "Guided missiles that fly low like small jet planes, so radar sees them late.",
+  "UKMTO": "UK Maritime Trade Operations, a British navy-run centre that tracks and reports attacks on ships in the region.",
+  "RSF": "Rapid Support Forces, the paramilitary group fighting Sudan's army in the civil war since 2023.",
+  "Flood Watch": "A US weather alert meaning flooding is possible. A Flood Warning means it is happening or about to.",
+  "burn scars": "Land stripped of plants by wildfire. Rain runs off it fast, causing floods and mudslides.",
+  "quasar": "An extremely bright galaxy core powered by a giant black hole. Its light can reveal gas clouds in front of it.",
+  "critically endangered": "The IUCN's highest risk category before extinction in the wild.",
+  "seamount": "An underwater mountain that does not reach the surface.",
+  "germline": "The reproductive cells (eggs and sperm) that pass DNA to the next generation.",
+  "decapod": "Here, the ten-limbed cephalopods: squid and cuttlefish."
+ },
+ "radar": [
+  {
+   "title": "Riyadh towers:",
+   "text": "Watch whether the Houthis follow the Al Majdoul Tower warning with more strikes on the capital during the New Year."
+  },
+  {
+   "title": "SpaceX–Anthropic:",
+   "text": "Watch for an Anthropic statement on the Grok distillation report and any effect on its SpaceX compute deal."
+  },
+  {
+   "title": "Chip law:",
+   "text": "The Export Controls Modernization Act is due to become law without Trump's signature around 1–2 Jan; watch China's response."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Reuters via Yahoo — SpaceX/Grok",
+   "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
+  },
+  {
+   "name": "Forbes — SpaceX/Grok",
+   "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/"
+  },
+  {
+   "name": "Reuters — Anthropic hacking attempts",
+   "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+  },
+  {
+   "name": "CNBC — Claude Desktop backlash",
+   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+  },
+  {
+   "name": "AppleInsider — Claude update",
+   "url": "https://appleinsider.com/articles/26/12/30/update-your-claude-install-to-kill-anthropics-data-theft"
+  },
+  {
+   "name": "TechCrunch — Alexandr Wang",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+  },
+  {
+   "name": "TNW — Hinton",
+   "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+  },
+  {
+   "name": "TNW — South Korea AI agents",
+   "url": "https://thenextweb.com/news/south-korea-ai-agents-privacy-guide-user-approval"
+  },
+  {
+   "name": "The Decoder — Amazon Health AI",
+   "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code"
+  },
+  {
+   "name": "SiliconANGLE — Langlands",
+   "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
+  },
+  {
+   "name": "AIWU Midweek Top 5 (roundup)",
+   "url": "https://badgoodbetter.substack.com/p/aiwu-midweek-top-5-in-ai-december-f4c"
+  },
+  {
+   "name": "DataForge AI news 30 Dec (roundup)",
+   "url": "https://www.dataforge.co.nz/insights/daily-ai-news/2026-12-30/"
+  },
+  {
+   "name": "The New Stack — No Claude licence",
+   "url": "https://thenewstack.io/no-claude-license-mitnc/"
+  },
+  {
+   "name": "SecurityWeek — ezTaxReturn",
+   "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+  },
+  {
+   "name": "SecurityWeek — Oscar Health",
+   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+  },
+  {
+   "name": "SecurityWeek — Citrix CEM",
+   "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+  },
+  {
+   "name": "CSA CISO Daily Briefing 30 Dec",
+   "url": "https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261230/"
+  },
+  {
+   "name": "The Hacker News — P7 iPhone malware",
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+  },
+  {
+   "name": "The Hacker News — NetScaler sessions",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+  },
+  {
+   "name": "CyberSIXT — vCenter KEV",
+   "url": "https://cybersixt.com/originals/vcenter-cve-2026-149566-exploited"
+  },
+  {
+   "name": "SecurityWeek — Phoenix Contact",
+   "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+  },
+  {
+   "name": "The Hacker News — Ubiquiti",
+   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+  },
+  {
+   "name": "Rhode Island Current — courts",
+   "url": "https://www.newsfromthestates.com/node/444057"
+  },
+  {
+   "name": "CNBC — Oracle/Broadcom",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+  },
+  {
+   "name": "TNW — China robot export controls",
+   "url": "https://thenextweb.com/news/china-robot-export-controls-legged-robots-joints-software"
+  },
+  {
+   "name": "Anadolu — Riyadh interception",
+   "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-ballistic-missile-targeting-riyadh-region/4176356"
+  },
+  {
+   "name": "Khaleej Times live — 30 Dec",
+   "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-30-2026"
+  },
+  {
+   "name": "The Defense Post — Hormuz",
+   "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+  },
+  {
+   "name": "CBS News — Ukraine swap/truce",
+   "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+  },
+  {
+   "name": "bdnews24 — Bangladesh",
+   "url": "https://bdnews24.com/bangladesh/t1alit1ha7"
+  },
+  {
+   "name": "Al Jazeera — Sudan–Ethiopia",
+   "url": "https://aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
+  },
+  {
+   "name": "LA Mayor — storm preparations",
+   "url": "https://mayor.lacity.gov/news/mayor-bass-announces-city-preparedness-measures-ahead-forecasted-wet-weather-through-new-years"
+  },
+  {
+   "name": "Yahoo — LA storm forecast",
+   "url": "https://www.yahoo.com/news/articles/storm-headed-southern-california-celebrations-040507518.html"
+  },
+  {
+   "name": "SciTechDaily — UMP-DLA-1",
+   "url": "https://scitechdaily.com/astronomers-discover-a-galaxy-made-almost-entirely-of-leftovers-from-the-big-bang/"
+  },
+  {
+   "name": "Mongabay — Taiwan white dolphins",
+   "url": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/"
+  },
+  {
+   "name": "Mongabay — skate nurseries",
+   "url": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/"
+  },
+  {
+   "name": "ScienceDaily — Ngogo chimpanzees",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm"
+  },
+  {
+   "name": "SciTechDaily — squid venom",
+   "url": "https://scitechdaily.com/squid-are-hiding-a-far-more-sophisticated-venom-arsenal-than-scientists-realized/"
+  },
+  {
+   "name": "SciTechDaily — Auanema worm",
+   "url": "https://scitechdaily.com/this-tiny-worm-deletes-61-of-its-own-dna-and-scientists-dont-know-why/"
+  }
+ ]
+}
