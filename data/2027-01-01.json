@@ -1,0 +1,538 @@
+{
+ "date": "2027-01-01",
+ "date_label": "Friday, 1 January 2027",
+ "window": "Last 24–48 hours (30 Dec – 1 Jan)",
+ "summary": "Anthropic admitted it sent Claude chat, project and artifact titles to its fraud vendor Sift from June 2024 to December 2026, and its engineering chief apologised. Trump is weighing new strikes on Iran while Iran claims 13 tankers hit mines in two nights. Saudi electricity and water tariffs rise from today.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic admits Claude sent chat, project and artifact titles to fraud vendor Sift for 2.5 years",
+     "date": "Disclosed 31 Dec · apology 1 Jan",
+     "published": "2027-01-01T02",
+     "what": "Anthropic says it unintentionally sent the titles of chats, projects and artifacts to Sift, its fraud-detection vendor, from June 2024 to December 2026. Claude web and desktop users on all plans were affected. Some phone users who allowed location access also had location data sent, on app versions from September 2025 to July 2026. Full conversations were not sent. Titles were not sent from the Claude API, Claude Code in the terminal, Bedrock, Vertex AI or Foundry. Engineering chief Rahul Patil apologised for the delay and promised four fixes: publish privacy principles, audit every vendor, remove data Anthropic does not need, and add staff.",
+     "why": "Chat titles are usually a summary of what you asked, so they can reveal private topics. It comes days after the hidden Umber Finch device check was removed. If you use Claude, restart the desktop app and update the phone app to version 1.260709 or later.",
+     "note": "Researcher David Bellamy first published cache files showing the Sift beacon on 31 Dec. Anthropic has not said how many users were affected. Sift is deleting the data, but no timeline was given. Outlets differ on Patil's title (CTO vs head of engineering).",
+     "source_name": "Investing.com / Sulat (Anthropic notice)",
+     "source_url": "https://investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634",
+     "keywords": [
+      "June 2024 to December 2026",
+      "Sift",
+      "Full conversations were not sent",
+      "Rahul Patil",
+      "1.260709"
+     ]
+    },
+    {
+     "title": "SpaceX opens Grok 5 beta, claims it beats Claude on its own engineering tests",
+     "date": "31 Dec",
+     "published": "2026-12-31T20",
+     "what": "SpaceX Super Intelligence (formerly xAI) opened Grok 5 to closed-beta and Ultra plan users. Others can apply. SpaceX says it scored 85.3% on TeslaBench, its own test of Tesla vehicle and Optimus software work, ahead of Claude Opus 5.6 at 82.7%. On the Artificial Analysis index it scored 60, behind Claude Opus 5.6 (65) and GPT-6.3 Astra (61). API prices are $2/$6 per 1M tokens, half price during the beta, for selected enterprise teams only.",
+     "why": "Follow-up (first covered 27 Dec: Musk said Grok 4.8 would move to a 1.8T looped model). The new model now carries the Grok 5 name. It leads only on SpaceX's own tests.",
+     "note": "TeslaBench and the rocket tests are built and reported by SpaceX and are not checked independently. Reports say 1.8T parameters; SpaceX's own page figure was not confirmed here.",
+     "source_name": "Tesla North",
+     "source_url": "https://teslanorth.com/2026/12/31/grok-5-vs-claude-gpt-gemini-beta/",
+     "keywords": [
+      "Ultra plan users",
+      "85.3% on TeslaBench",
+      "82.7%",
+      "$2/$6 per 1M tokens"
+     ]
+    },
+    {
+     "title": "Amodei confirms Anthropic blocked hackers during the week Google lost Gemini code",
+     "date": "30 Dec",
+     "published": "2026-12-30T22",
+     "what": "Follow-up (first covered 31 Dec: Reuters single source said Anthropic foiled hacking attempts). New: CEO Dario Amodei confirmed it on X: \"We have avoided being compromised by this week's attacks.\" He said catching hacks can still \"involve a lot of luck\" and urged labs to spend far more on security, even if it slows model work. Google says code from Gemini 4 Hydrogen and Carbon was copied on 24–25 Dec.",
+     "why": "Frontier AI labs are now a clear target. RAND's Sella Nevo warned other labs may have been hit without noticing.",
+     "note": "Euronews dates Amodei's post Wednesday 31 Dec, but Wednesday was 30 Dec; other outlets say Wednesday. It is not known whether the Google and Anthropic incidents are linked.",
+     "source_name": "Euronews",
+     "source_url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+     "keywords": [
+      "avoided being compromised",
+      "involve a lot of luck",
+      "Gemini 4 Hydrogen and Carbon"
+     ]
+    },
+    {
+     "title": "Ant Group's LLaDA3.0-Air-Preview and OpenBMB's MiniCPM-o 5.5 released as open weights",
+     "date": "29–30 Dec",
+     "published": "2026-12-30T12",
+     "what": "Ant Group's inclusionAI published LLaDA3.0-Air-Preview, a 124B total / 5.5B active vision-language model under MIT. It uses diffusion-style decoding and claims a 3.27x speedup over normal decoding of the same model, with 262K native context. OpenBMB released MiniCPM-o 5.5, a 35B / 3B-active real-time multimodal model under Apache-2.0 that OpenBMB says runs in 7.58 GiB on an M4 iPad.",
+     "why": "Diffusion decoding is a new way to make big open models answer faster.",
+     "note": "LLaDA details checked on its Hugging Face page (no release date shown). MiniCPM-o 5.5 details come from a release tracker; its model page was not opened. All benchmarks are the developers' own.",
+     "source_name": "Hugging Face (inclusionAI)",
+     "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+     "keywords": [
+      "124B total / 5.5B active",
+      "3.27x speedup",
+      "MiniCPM-o 5.5",
+      "7.58 GiB"
+     ]
+    },
+    {
+     "title": "Claude iOS purchases failed for two hours on New Year's Eve",
+     "date": "31 Dec",
+     "published": "2026-12-31T18",
+     "what": "Anthropic's status page said that from about 7:10 to 9:10 a.m. PT (15:10–17:10 UTC) some purchases in the Claude iOS app failed or were delayed. New purchases recovered, but some charged customers were still waiting for their plan. The API, Console and Claude Code worked normally.",
+     "why": "If you paid for a plan on iPhone that day and it did not appear, it may still be catching up.",
+     "note": "Source last checked 18:05 UK time; full resolution not reported.",
+     "source_name": "PC Guide",
+     "source_url": "https://www.pcguide.com/news/is-claude-down-anthropic-confirms-problems-with-claude-ai/",
+     "keywords": [
+      "7:10 to 9:10 a.m. PT",
+      "failed or were delayed",
+      "still waiting for their plan"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "US agencies and NIST set hard deadlines to drop P-256 and Ed25519 encryption",
+     "date": "30 Dec",
+     "published": "2026-12-30T20",
+     "what": "ODNI, ONCD, NSA, CISA and NIST issued a follow-up joint statement on post-quantum cryptography. NIST now treats elliptic curves smaller than 384 bits, including P-256 and Ed25519, as deprecated and says to migrate now. After December 31, 2027 those curves are disallowed, except to verify old signatures. After December 31, 2028 RSA and P-384/P-521 become deprecated too. Deprecated Diffie-Hellman groups 22–24 and pairing-based curves should be dropped immediately.",
+     "why": "Follow-up (first covered 4 Dec: NSA/CISA/ONCD urged faster post-quantum migration after AI labs reported cryptography findings). P-256 secures much of today's HTTPS and many certificates, so IT teams now have a dated plan.",
+     "note": "The statement does not say how practical any attack is or report exploitation.",
+     "source_name": "NIST CSRC",
+     "source_url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+     "keywords": [
+      "P-256 and Ed25519",
+      "December 31, 2027",
+      "December 31, 2028",
+      "groups 22–24"
+     ]
+    },
+    {
+     "title": "Zoho confirms hackers copied customer records after tricking two staff",
+     "date": "Disclosed 30 Dec",
+     "published": "2026-12-30T14",
+     "what": "Attackers took over the work accounts of two Zoho employees through social engineering and used one to copy data from Zoho's customer records system. Exposed data includes names, job titles, emails, phone numbers, company names and business addresses. Zoho says passwords, sign-in tokens, card or bank numbers, and data stored in its apps were not exposed.",
+     "why": "Scammers can use real invoice and renewal details to send fake payment requests. Warn finance staff who pay Zoho bills.",
+     "note": "Zoho did not say when the breach began or how many customers were affected.",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+     "keywords": [
+      "two Zoho employees",
+      "social engineering",
+      "customer records system",
+      "fake payment requests"
+     ]
+    },
+    {
+     "title": "Baylor Scott & White breach hits nearly 8 million Texans",
+     "date": "Breach 7–11 Nov · reported 30 Dec",
+     "published": "2026-12-30T16",
+     "what": "The Texas health system reported a breach of 7,972,996 Texas residents to the state attorney general. An outsider took demographic data between Nov 7 and Nov 11, including names, birth dates, contact details and Social Security numbers. Its electronic health record system and patient care were not affected. Letters went out from Dec 29.",
+     "why": "It is one of the largest US health breaches of 2026.",
+     "note": "One report gives 8,775,696 people in total including other states; only the Texas figure was confirmed by the attorney general page as reported. Attacker not named.",
+     "source_name": "Becker's Hospital Review",
+     "source_url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/baylor-scott-white-data-breach-hits-nearly-8-million-people/",
+     "keywords": [
+      "7,972,996 Texas residents",
+      "Social Security numbers",
+      "Nov 7 and Nov 11"
+     ]
+    },
+    {
+     "title": "HaloPSA auth bypass added to CISA's KEV list, federal deadline 3 Jan",
+     "date": "31 Dec",
+     "published": "2026-12-31T18",
+     "what": "Follow-up (first covered 29 Dec: Halo2Shell exploited on self-hosted HaloPSA from 27 Dec, no CVE then). New: CISA added CVE-2026-160777, a HaloPSA authentication bypass, to its KEV list. An unauthenticated attacker can use the /api/Tickets endpoint to run attacker-chosen SQL. Federal agencies must fix it by 3 January 2027. Lupovis also reports an AI attack crew called Numa probed HaloPSA's ticket API 24 days before the disclosure.",
+     "why": "Many IT service providers run HaloPSA, so one hacked server can expose many clients.",
+     "note": "CISA's entry gives no CVSS score or fixed versions. The 29 Dec fixes were 2.250.115 / 2.264.9. Numa details come from a CSA summary of Lupovis; Lupovis's report was not opened. Exploited before disclosure, so zero-day.",
+     "source_name": "CISA",
+     "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+     "keywords": [
+      "CVE-2026-160777",
+      "/api/Tickets",
+      "3 January 2027",
+      "Numa"
+     ]
+    },
+    {
+     "title": "QEMU VM-escape flaw CVE-2026-137688 needs full power-cycle to fix",
+     "date": "Public 22 Dec",
+     "published": "2026-12-22T12",
+     "older": true,
+     "what": "A use-after-free in QEMU's vhost-net lets root inside a guest VM run code in the QEMU process on the host. Red Hat rates it CVSS 8.2. It hits the common libvirt and Proxmox setup. Running VMs stay at risk until they are fully powered off and on, or moved to a patched host; a guest reboot does not help.",
+     "why": "Hosting providers and anyone running Proxmox must schedule power-cycles, not just patch.",
+     "note": "No known exploitation in the wild; exploit code withheld. Researchers report host root on Proxmox VE; Red Hat says sVirt limits the impact.",
+     "source_name": "Red Hat",
+     "source_url": "https://access.redhat.com/security/cve/CVE-2026-137688",
+     "keywords": [
+      "vhost-net",
+      "CVSS 8.2",
+      "a guest reboot does not help"
+     ]
+    },
+    {
+     "title": "TUI Airline and Belgian agency Connections report traveller data breach",
+     "date": "Breach 27 Dec · reported 30 Dec",
+     "published": "2026-12-30T12",
+     "what": "Belgian media report that TUI Airline and the travel agency Connections were hit by a breach on 27 December, detected the next day. Names, emails, travel dates and destinations may be exposed.",
+     "why": "Real trip details make scam messages look genuine. TUI Belgium had a separate breach in October.",
+     "note": "UK tabloids say passport and bank details may be involved; Aviation24 lists only names, emails and trip data. Number affected not stated.",
+     "source_name": "Aviation24.be",
+     "source_url": "https://www.aviation24.be/airlines/tui-aviation/tui-fly-belgium/tui-airline-and-travel-organisation-connections-reportedly-affected-by-data-breach/",
+     "keywords": [
+      "27 December",
+      "travel dates and destinations",
+      "scam messages"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Saudi electricity, water and sewage tariffs rise from today",
+     "date": "Effective 1 Jan",
+     "published": "2027-01-01T00",
+     "what": "New tariffs from the Saudi Energy Company and the National Water Company take effect on 1 January 2027. They were announced in late October. King Salman ordered offsetting support, including a SR500 monthly increase in allowances for some employees, pensioners and social security beneficiaries, plus steps to raise Saudi private-sector wages.",
+     "why": "Your next electricity and water bills in Dammam will use the new rates.",
+     "note": "Older announcement (25–26 Oct), included because it takes effect today. Exact new rates are on se.com.sa; the groups that get the SR500 were not fully defined in the source.",
+     "source_name": "Gulf News",
+     "source_url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-to-raise-electricity-water-and-sewage-tariffs-from-january-2027-1.500723516",
+     "keywords": [
+      "1 January 2027",
+      "SR500 monthly increase",
+      "National Water Company"
+     ]
+    },
+    {
+     "title": "Coalition downs Houthi cruise missile and drones toward Riyadh, and a boat bomb",
+     "date": "31 Dec",
+     "published": "2026-12-31T21",
+     "what": "Follow-up (first covered 31 Dec: ballistic missile at Riyadh intercepted after the Al Majdoul Tower warning). New: later on 31 Dec, coalition spokesman Turki al-Maliki said air defences destroyed a cruise missile and a drone fired toward the Riyadh region and a drone toward the west. Naval forces destroyed an explosive-laden boat in the southern Red Sea.",
+     "why": "Riyadh was targeted twice on New Year's Eve, and Red Sea boat attacks add a new threat to Saudi ports.",
+     "note": "No damage or casualties reported. Interception times not given.",
+     "source_name": "Middle East Eye",
+     "source_url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-cruise-missile-two-drones",
+     "keywords": [
+      "cruise missile",
+      "Riyadh region",
+      "explosive-laden boat"
+     ]
+    },
+    {
+     "title": "Trump weighs resuming major strikes on Iran; \"no decisions yet\"",
+     "date": "28–31 Dec",
+     "published": "2026-12-31T18",
+     "what": "Axios reported Trump is weighing a return to major combat against Iran within days, to force Tehran back to talks. He met his national security team on 28 Dec and again at Mar-a-Lago on 30 Dec, with Hegseth and Gen. Dan Caine. On 31 Dec he told Axios: \"No decisions yet.\" A senior Iranian source told CNN Iran would unleash a \"painful\" wider war if attacked.",
+     "why": "New US strikes would raise the risk of Iranian fire at Gulf states, including Saudi Arabia.",
+     "source_name": "JNS (Axios/CNN)",
+     "source_url": "https://www.jns.org/news/u-s-news/trump-no-decisions-yet-on-renewed-iran-strikes",
+     "keywords": [
+      "major combat",
+      "No decisions yet",
+      "painful"
+     ]
+    },
+    {
+     "title": "Iran's army claims 7 more tankers hit mines; 13 in two nights",
+     "date": "Night 30–31 Dec",
+     "published": "2026-12-31T05",
+     "what": "Follow-up (first covered 31 Dec: 4 + 2 tanker mine claims). New: Iran's army navy said seven \"violating\" tankers caught fire after hitting mines east of Hormuz between 11:30 p.m. on 30 Dec and 2 a.m. on 31 Dec. It says that makes 13 tankers in two nights, and blamed ships for trusting Trump's remarks.",
+     "why": "Iran is pressing its claim to control the strait as Washington weighs strikes.",
+     "note": "Reuters could not verify the claim. CENTCOM has disputed earlier mine claims and says main routes were cleared; an AFP review of about 200 attacks found no mine strikes.",
+     "source_name": "MarineLink (Reuters)",
+     "source_url": "https://www.marinelink.com/news/seven-tankers-catch-fire-striking-mines-545423",
+     "keywords": [
+      "seven",
+      "11:30 p.m.",
+      "13 tankers in two nights"
+     ]
+    },
+    {
+     "title": "New Year truce largely holds; Kharkiv teen killed; 1,400 POWs swapped",
+     "date": "31 Dec – 1 Jan",
+     "published": "2027-01-01T06",
+     "what": "Follow-up (first covered 31 Dec: 48h truce began 21:01 GMT 30 Dec). New: the truce mostly held, with no air alerts heard in Kyiv. Russian drones hit Kharkiv twice, killing a teenager in a car. Ukraine says violations killed three civilians and wounded 11; Moscow claims 420 Ukrainian violations. 350 more prisoners each were swapped on 31 Dec, 1,400 over two days. Another swap of 500 each is planned around 7 January.",
+     "why": "The truce ends at 23:01 Kyiv time tonight (1 Jan). The next one is 5–7 January.",
+     "note": "Kremlin aide Ushakov says new US-brokered talks could come in January; a US official said nothing is confirmed.",
+     "source_name": "The New Arab (AFP)",
+     "source_url": "https://www.newarab.com/news/russia-ukraine-new-year-truce-appears-hold",
+     "keywords": [
+      "Kharkiv",
+      "420",
+      "1,400",
+      "around 7 January"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [
+    {
+     "title": "Rose Parade postponed for the first time in its history",
+     "date": "30–31 Dec",
+     "published": "2026-12-31T22",
+     "what": "Follow-up (first covered 31 Dec: LA flood watch and rainy Rose Parade forecast). New: the Tournament of Roses moved the 138th Rose Parade from Friday 1 January to Saturday 2 January at 8 a.m., the first weather postponement ever. The National Weather Service issued a rare \"high risk\" of excessive rainfall for New Year's Day across central and southern LA County. The Rose Bowl game still goes ahead on Friday at 5 p.m.",
+     "why": "The parade has run on New Year's Day since 1890, apart from four cancellations.",
+     "note": "Evacuation warnings cover homes near the Palisades, Hurst and Sunset burn scars.",
+     "source_name": "City of Pasadena",
+     "source_url": "https://www.cityofpasadena.net/city-manager/news/city-of-pasadena-and-tournament-of-roses-issue-rescheduled-rose-parade-date-and-provide-tips-for-rose-bowl-game-goers/",
+     "keywords": [
+      "Saturday 2 January",
+      "first weather postponement",
+      "high risk"
+     ]
+    },
+    {
+     "title": "Congo's Ebola outbreak passes 14,000 cases and 7,100 deaths",
+     "date": "Sitrep 28 Dec",
+     "published": "2026-12-29T12",
+     "what": "Follow-up (first covered 17 Dec: CDC 13,377 cases/6,682 deaths). New: Congolese data for 28 December show more than 14,000 confirmed cases and 7,184 deaths across eight provinces. A new health zone, Kamango in North Kivu, reported cases. All 55 new cases came from Ituri and North Kivu.",
+     "why": "About half of confirmed patients die, and there is still no approved vaccine for this strain.",
+     "note": "Totals differ: CDC 14,172 cases/7,143 deaths (to 27 Dec); Congo's ministry 14,001/7,066 (to 25 Dec).",
+     "source_name": "UN via Mirage News",
+     "source_url": "https://www.miragenews.com/ebola-outbreak-in-dr-congo-tops-14000-cases-1801019/",
+     "keywords": [
+      "14,000",
+      "7,184 deaths",
+      "Kamango"
+     ]
+    },
+    {
+     "title": "Study: six in ten people kept their New Year's resolution all year",
+     "date": "30 Dec",
+     "published": "2026-12-30T08",
+     "what": "A Stockholm University study in PLOS One followed 554 people, with 453 answering a year later. 59.4% said they fully or partly kept their resolution by December. Adherence was 81% in January and 67% in April. Goals to start a new habit worked better (61%) than goals to stop one (56%).",
+     "why": "Set a specific, measurable goal: the SMART-goal group reached about 70%.",
+     "note": "Based on self-reports from volunteers.",
+     "source_name": "ScienceDaily (Stockholm University)",
+     "source_url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+     "keywords": [
+      "59.4%",
+      "554 people",
+      "SMART-goal group"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [
+    {
+     "title": "'Largest ever scorpion' may actually be a crustacean",
+     "date": "30 Dec",
+     "published": "2026-12-30T10",
+     "what": "A new study in Lethaia by Simon Braddy argues that Praearcturus gigas, a 1-metre animal from 415-million-year-old rocks in Herefordshire, England, is a malacostracan crustacean (the group with crabs and lobsters), not a scorpion. Its claws, shell grooves and first body segment look more like a crustacean's.",
+     "why": "If right, giant scorpions appeared only about 340 million years ago, much later than thought.",
+     "note": "Written up by the study's own author; outside experts commented but the view is not yet settled.",
+     "source_name": "Sci.News",
+     "source_url": "https://www.sci.news/paleontology/praearcturus-gigas-crustacean-15299.html",
+     "keywords": [
+      "Praearcturus gigas",
+      "malacostracan crustacean",
+      "340 million years ago"
+     ]
+    },
+    {
+     "title": "New armoured dinosaur Crosspelta deblieuxi found in Utah",
+     "date": "Paper 25 Dec · reported 28 Dec",
+     "published": "2026-12-28T10",
+     "what": "Utah Geological Survey researchers described Crosspelta deblieuxi, a polacanthid ankylosaur from about 142 million years ago in the Cedar Mountain Formation. Remains come from at least three animals, an adult and two juveniles. It had rows of broad rectangular back plates with upright spines.",
+     "why": "It is called the oldest diagnostic Cretaceous ankylosaur in North America.",
+     "note": "The idea that wide plates stopped predators flipping it over is a hypothesis.",
+     "source_name": "Sci.News",
+     "source_url": "https://www.sci.news/paleontology/crosspelta-deblieuxi-15296.html",
+     "keywords": [
+      "Crosspelta deblieuxi",
+      "142 million years ago",
+      "two juveniles"
+     ]
+    },
+    {
+     "title": "Baby squid grow brain cells in 'neural fountain' organs outside the brain",
+     "date": "3 Dec",
+     "published": "2026-12-03T14",
+     "older": true,
+     "what": "A Science study on the hummingbird bobtail squid found that new neurons come from a pair of organs behind the eyes, not from inside the brain. The squid grows from about 200,000 neurons at hatching to about 200 million in three to four months. The team proposes calling these organs fontes neurales.",
+     "why": "Vertebrates make neurons inside the brain, so squid evolved a different way to build a big brain.",
+     "source_name": "Johns Hopkins Medicine",
+     "source_url": "https://www.hopkinsmedicine.org/news/newsroom/news-releases/2026/12/scientists-discover-a-new-organ-that-supports-rapid-brain-growth-in-squid",
+     "keywords": [
+      "behind the eyes",
+      "about 200 million",
+      "fontes neurales"
+     ]
+    }
+   ]
+  }
+ ],
+ "terms": {
+  "Sift": "A US company that sells fraud-detection tools. Its script watches sign-ins and page visits to spot fake accounts.",
+  "Umber Finch": "A hidden device-check module found in Claude Desktop in December, which Anthropic says was a limited anti-fraud test and has now removed.",
+  "TeslaBench": "SpaceX's own test of whether an AI can do the software work of a Tesla engineer on cars and Optimus robots.",
+  "Ultra plan": "Grok's top paid subscription, about $200 a month.",
+  "Artificial Analysis index": "An independent score that combines many benchmarks to rank AI models' overall intelligence.",
+  "diffusion-style decoding": "Generating many words at once and refining them in steps, instead of writing one word at a time.",
+  "post-quantum cryptography": "Encryption designed to stay safe even against future quantum computers or new attacks.",
+  "P-256 and Ed25519": "Two very common 256-bit elliptic-curve methods used to secure web connections and digital signatures.",
+  "deprecated": "Still allowed for now, but officially on the way out; you should plan to replace it.",
+  "Diffie-Hellman": "A classic way for two computers to agree on a secret key over an open network.",
+  "social engineering": "Tricking people, for example with fake emails or calls, into giving access instead of hacking software.",
+  "KEV": "CISA's Known Exploited Vulnerabilities list: flaws confirmed to be attacked in the real world, which US agencies must fix by a deadline.",
+  "HaloPSA": "Software IT service companies use to manage support tickets, billing and clients.",
+  "zero-day": "A flaw attackers exploit before a fix exists.",
+  "n-day": "A flaw attacked after its fix is already out.",
+  "use-after-free": "A bug where a program keeps using memory it already released, which attackers can abuse to run their own code.",
+  "vhost-net": "A Linux feature that speeds up virtual-machine networking by moving work into the host kernel.",
+  "Proxmox": "A popular free platform for running virtual machines.",
+  "cruise missile": "A guided missile that flies low like a small jet plane, so radar sees it late.",
+  "explosive-laden boat": "A small unmanned boat packed with explosives and steered into ships or ports.",
+  "Hormuz": "The narrow strait between Iran and Oman that about a fifth of the world's oil normally passes through.",
+  "CENTCOM": "US Central Command, the US military command for the Middle East.",
+  "Ebola": "A severe virus disease that causes bleeding and organ failure; it spreads through body fluids.",
+  "SMART": "Goals that are Specific, Measurable, Achievable, Relevant and Time-bound.",
+  "malacostracan crustacean": "The large crustacean group that includes crabs, lobsters, shrimp and woodlice.",
+  "ankylosaur": "A plant-eating dinosaur covered in bony armour plates, some with tail clubs.",
+  "polacanthid": "An early family of ankylosaurs with spiky armour but no tail club.",
+  "fontes neurales": "Latin for 'neural fountains': the proposed name for the squid organs that make new brain cells."
+ },
+ "radar": [
+  {
+   "title": "Iran:",
+   "text": "Watch whether Trump orders renewed strikes in the coming days, and whether Iran or its allies fire at Gulf states in response."
+  },
+  {
+   "title": "Ukraine:",
+   "text": "The New Year truce ends at 23:01 Kyiv time tonight; watch for a large Russian strike, as happened after the Christmas truce."
+  },
+  {
+   "title": "Anthropic:",
+   "text": "Anthropic promised to publish privacy principles and vendor-audit findings 'in the coming days'."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Investing.com — Anthropic Sift disclosure",
+   "url": "https://investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634"
+  },
+  {
+   "name": "Sulat — Anthropic notice details",
+   "url": "https://news.sulat.com/2027/01/01/anthropic-sift-data-sharing/"
+  },
+  {
+   "name": "Tesla North — Grok 5 beta",
+   "url": "https://teslanorth.com/2026/12/31/grok-5-vs-claude-gpt-gemini-beta/"
+  },
+  {
+   "name": "Euronews — Anthropic blocks hack",
+   "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft"
+  },
+  {
+   "name": "Hugging Face — LLaDA3.0-Air-Preview",
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+  },
+  {
+   "name": "BeevR — December model releases",
+   "url": "https://beevr.ai/blog/ai-model-releases-december-2026"
+  },
+  {
+   "name": "PC Guide — Claude iOS purchases",
+   "url": "https://www.pcguide.com/news/is-claude-down-anthropic-confirms-problems-with-claude-ai/"
+  },
+  {
+   "name": "NIST CSRC — algorithm transition",
+   "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+  },
+  {
+   "name": "The Hacker News — Zoho",
+   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+  },
+  {
+   "name": "Becker's — Baylor Scott & White",
+   "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/baylor-scott-white-data-breach-hits-nearly-8-million-people/"
+  },
+  {
+   "name": "CISA — HaloPSA KEV",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+  },
+  {
+   "name": "Karmactive — HaloPSA KEV details",
+   "url": "https://www.karmactive.com/halopsa-authentication-bypass-cve-2026-160777-cisa-kev"
+  },
+  {
+   "name": "CSA — CISO Daily Briefing 31 Dec",
+   "url": "https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-31/"
+  },
+  {
+   "name": "Red Hat — CVE-2026-137688",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-137688"
+  },
+  {
+   "name": "Aviation24 — TUI/Connections",
+   "url": "https://www.aviation24.be/airlines/tui-aviation/tui-fly-belgium/tui-airline-and-travel-organisation-connections-reportedly-affected-by-data-breach/"
+  },
+  {
+   "name": "Gulf News — Saudi tariffs",
+   "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-to-raise-electricity-water-and-sewage-tariffs-from-january-2027-1.500723516"
+  },
+  {
+   "name": "Middle East Eye — coalition interceptions",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-cruise-missile-two-drones"
+  },
+  {
+   "name": "JNS — Trump Iran",
+   "url": "https://www.jns.org/news/u-s-news/trump-no-decisions-yet-on-renewed-iran-strikes"
+  },
+  {
+   "name": "Iran International — Axios report",
+   "url": "https://www.iranintl.com/en/202612306369"
+  },
+  {
+   "name": "MarineLink — tanker mine claim",
+   "url": "https://www.marinelink.com/news/seven-tankers-catch-fire-striking-mines-545423"
+  },
+  {
+   "name": "The New Arab — New Year truce",
+   "url": "https://www.newarab.com/news/russia-ukraine-new-year-truce-appears-hold"
+  },
+  {
+   "name": "City of Pasadena — Rose Parade",
+   "url": "https://www.cityofpasadena.net/city-manager/news/city-of-pasadena-and-tournament-of-roses-issue-rescheduled-rose-parade-date-and-provide-tips-for-rose-bowl-game-goers/"
+  },
+  {
+   "name": "NBC LA — high risk rainfall",
+   "url": "https://www.nbclosangeles.com/weather-news/high-risk-excessive-rainfall-la-storm-rain/3987459/"
+  },
+  {
+   "name": "Mirage News (UN) — Ebola",
+   "url": "https://www.miragenews.com/ebola-outbreak-in-dr-congo-tops-14000-cases-1801019/"
+  },
+  {
+   "name": "Contagion Live — CDC Ebola",
+   "url": "https://www.contagionlive.com/view/ebola-outbreak-passes-14000-cases-as-drc-deaths-top-7100"
+  },
+  {
+   "name": "ScienceDaily — resolutions study",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+  },
+  {
+   "name": "Sci.News — Praearcturus",
+   "url": "https://www.sci.news/paleontology/praearcturus-gigas-crustacean-15299.html"
+  },
+  {
+   "name": "Sci.News — Crosspelta",
+   "url": "https://www.sci.news/paleontology/crosspelta-deblieuxi-15296.html"
+  },
+  {
+   "name": "Johns Hopkins — squid neurons",
+   "url": "https://www.hopkinsmedicine.org/news/newsroom/news-releases/2026/12/scientists-discover-a-new-organ-that-supports-rapid-brain-growth-in-squid"
+  }
+ ]
+}
