@@ -1,0 +1,667 @@
+{
+ "date": "2027-01-02",
+ "date_label": "Saturday, 2 January 2027",
+ "window": "Last 24–48 hours (31 Dec 2026 – 2 Jan 2027)",
+ "summary": "The US and Israel resumed major strikes on Iran on 1 January, and Iran fired back: Saudi Arabia shot down five Iranian ballistic missiles aimed at Al-Kharj, and the IRGC now threatens any Gulf oil terminal that loads tankers. Trump says there is a \"50-50, maybe 70-30\" chance Iran's supreme leader was killed. In tech, a Foxit breach exposed identity credentials for thousands of organisations.",
+ "topics": [
+  {
+   "key": "ai",
+   "title": "AI & LLMs",
+   "items": [
+    {
+     "title": "Anthropic's Sift data leak: what was shared, and what users should do",
+     "date": "Support article 1 Jan",
+     "published": "2027-01-01T22",
+     "what": "Follow-up (first covered 1 Jan: chat, project and artifact titles sent to the fraud vendor Sift from June 2024 to Dec 2026, and Rahul Patil's apology). New details from Anthropic's support article: web and Claude Desktop users on all plans were affected from June 2024 to December 2026. Claude Code on Desktop was affected from January to December 2026, and Claude Duet from September to December 2026. Phone location went to Sift from September 2025 to July 2026, but only for users who had given the app location access. Chat titles were not shared from the Claude API, Bedrock, Vertex AI or Claude Code in the terminal.",
+     "why": "Anthropic asks users to update the iOS and Android apps to version 1.260709 or later, and to refresh web tabs and restart Claude Desktop. Sift is deleting the data, and Anthropic is auditing what it shares with other vendors.",
+     "note": "Anthropic has not said how many users were affected or whether it will notify them directly. One newsletter mentions a proposed class action, but the Engadget report does not, so that is not confirmed here.",
+     "source_name": "Engadget",
+     "source_url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+     "keywords": [
+      "June 2024 to December 2026",
+      "location access",
+      "version 1.260709",
+      "Sift is deleting the data"
+     ]
+    },
+    {
+     "title": "Anthropic quietly removed a second hidden check from Claude's desktop apps",
+     "date": "Reported 1 Jan",
+     "published": "2027-01-01T12",
+     "what": "Follow-up (first covered 29 Dec: Anthropic removed the hidden Umber Finch device-check module). New: Axios found that Anthropic also removed a second tool, called Glistening Summit, from the Mac and Windows apps two days after pulling Umber Finch. Per Axios's review of its code, it checked the computer's graphics hardware, looked for signs of automation, and built a digital fingerprint from how the computer drew an image. It reported to the same Anthropic web address as Umber Finch. Its code carried a note warning that explaining it would work as a fraud evasion guide.",
+     "why": "It widens the Claude Desktop tracking story beyond one module, as Anthropic tries to rebuild trust after the Sift leak.",
+     "note": "Details come from Axios's own code review; Anthropic's public statements cited by Axios cover Umber Finch and Sift, and Axios does not quote a separate Anthropic statement on Glistening Summit.",
+     "source_name": "Axios",
+     "source_url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude",
+     "keywords": [
+      "Glistening Summit",
+      "Mac and Windows apps",
+      "graphics hardware",
+      "digital fingerprint",
+      "fraud evasion guide"
+     ]
+    },
+    {
+     "title": "New York's RAISE Act frontier-AI law is now in force",
+     "date": "Took effect 1 Jan",
+     "published": "2027-01-01T05",
+     "what": "New York's RAISE Act took effect on 1 January 2027. Large developers of frontier AI models must publish safety and risk documents, file disclosures with the state and report serious safety incidents. The final version covers companies with more than $500 million in annual revenue. Fines are up to $1 million for a first violation and up to $3 million for later ones.",
+     "why": "It is the second major US state frontier-AI law after California's, and it now applies to OpenAI, Anthropic, Google and other large labs.",
+     "note": "Sources differ on which state office handles the reports: the governor's office names a new office inside the Department of Financial Services, and one law firm says NYDFS itself.",
+     "source_name": "Davis Polk",
+     "source_url": "https://www.davispolk.com/insights/client-update/governor-hochul-signs-final-version-responsible-ai-safety-and-education",
+     "keywords": [
+      "1 January 2027",
+      "report serious safety incidents",
+      "$500 million in annual revenue",
+      "up to $1 million"
+     ]
+    },
+    {
+     "title": "Google doubles Gemini 3.8 and 3.6 Flash API prices",
+     "date": "1 Jan",
+     "published": "2027-01-01T00",
+     "what": "Google's introductory prices for Gemini 3.8 Flash and Gemini 3.6 Flash ended on 31 December. From 1 January, input goes from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. The same doubling applies to caching, batch and priority tiers. The free tier stays free.",
+     "why": "Apps built on these cheap Flash models now cost twice as much per call.",
+     "note": "Prices come from news digests (AI Weekly, Emergent); Google's own pricing page was not opened.",
+     "source_name": "AI Weekly",
+     "source_url": "https://aiweekly.co/ai-news-today",
+     "keywords": [
+      "Gemini 3.8 Flash",
+      "$0.75 to $1.50",
+      "$3.75 to $7.50",
+      "free tier stays free"
+     ]
+    },
+    {
+     "title": "AI labs hire outside safety auditors to meet a White House deadline",
+     "date": "31 Dec",
+     "published": "2026-12-31T22",
+     "what": "Director of National Intelligence Jay Clayton told Semafor that OpenAI, Anthropic, Meta and other signers of the White House Accord on Super Intelligence met its 31 December deadline. Each hired an independent firm to monitor its AI safety, named an internal assurance team and set up a board-level committee to watch internal controls. Coverage lists eight signers: OpenAI, Anthropic, Meta, Google, SpaceX, Nvidia, Amazon and Microsoft.",
+     "why": "It is the first test of the voluntary accord. The agreement has no enforcement, and the auditors were not named.",
+     "note": "The auditors were not named. One report says board committees were due by 31 January, not 31 December.",
+     "source_name": "Semafor",
+     "source_url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+     "keywords": [
+      "White House Accord on Super Intelligence",
+      "31 December deadline",
+      "independent firm",
+      "board-level committee"
+     ]
+    },
+    {
+     "title": "ChatGPT's Mac app sent users' unsaved code to OpenAI with privacy settings off",
+     "date": "Report 31 Dec",
+     "published": "2026-12-31T21",
+     "what": "Security firm Mooth found that the ChatGPT desktop app for Mac (version 26.1218.102019) uploaded up to 1 MiB of local Git diffs per turn to an OpenAI analytics endpoint. This happened even with model training and analytics turned off. The uploads could include uncommitted changes and new files. OpenAI called it a bug in the Codex feature dating from June, turned the feature off and said it is deleting the data.",
+     "why": "Developers who used Codex in the Mac app on a Git project since June should check whether secrets such as API keys were in their working files, and replace them.",
+     "note": "Mooth says the bundled command-line runtime honoured the opt-out; only the app's outer layer did not. OpenAI says the data was not used.",
+     "source_name": "Digital Trends",
+     "source_url": "https://www.digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code/",
+     "keywords": [
+      "Mooth",
+      "up to 1 MiB of local Git diffs",
+      "training and analytics turned off",
+      "deleting the data"
+     ]
+    },
+    {
+     "title": "River AI releases River-1-Base, a 2.66-trillion-parameter open-weight model built by four people",
+     "date": "31 Dec",
+     "published": "2026-12-31T20",
+     "what": "River AI, the startup led by xAI co-founder Igor Babuschkin, released the weights of River-1-Base on Hugging Face. It has 2.66 trillion parameters, with 52.8 billion active per token, a 1M-token context, and was trained on 15.42 trillion tokens. River says a team of 4 built it in about 60 days on 2,304 Nvidia GB300 GPUs, at an estimated $7.5 million in compute. The licence allows commercial use; derivatives must keep \"River\" in their name.",
+     "why": "It is one of the largest open models ever released, and River claims it beats DeepSeek-V4-Pro-Base on coding, math and science tests at a fraction of the compute.",
+     "note": "All benchmarks are River's own. River admits it trails on trivia (SimpleQA, TriviaQA) and non-English recall. It is a base model, not a chatbot, and the checkpoint is about 5 TB, so it cannot run on home hardware.",
+     "source_name": "River AI",
+     "source_url": "https://river.ai/river-1-base",
+     "keywords": [
+      "2.66 trillion parameters",
+      "52.8 billion active",
+      "team of 4",
+      "$7.5 million",
+      "one of the largest open models"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "title": "Tech & Cybersecurity",
+   "items": [
+    {
+     "title": "Foxit breach: identity credentials for up to 5,000 organisations exposed",
+     "date": "Detected 29 Dec · disclosed 31 Dec · update 1 Jan",
+     "published": "2027-01-02T00",
+     "what": "PDF software maker Foxit says attackers used a cross-tenant authorization flaw in its Admin Console to read customer integration settings. Sign-on settings for about 11,000 customer organisations may have been accessed, and 4,500 to 5,000 may have had identity-provider credentials (Microsoft, Google, Okta) exposed. At least 114 organisations reported real or attempted misuse. Huntress saw one IP address sign in to Foxit apps in 100 Microsoft Entra tenants, with 591 sign-ins in 16 minutes on 31 Dec. Foxit eSign (920 accounts), Foxit Account and internal systems were also hit.",
+     "why": "Foxit's hotfix does not cancel stolen secrets. Customers must delete every Foxit directory-sync client secret, not create a new one yet, replace SAML credentials and check sign-in logs.",
+     "note": "Foxit says the incident is not yet fully contained. First signs of unauthorized activity date to 24 Nov, per The Hacker News. The flaw has no CVE, and it was a zero-day (exploited before the fix).",
+     "source_name": "Foxit via Business Wire (Yahoo Finance)",
+     "source_url": "https://finance.yahoo.com/technology/articles/foxit-provides-cybersecurity-incident-investigation-001400528.html",
+     "keywords": [
+      "cross-tenant authorization flaw",
+      "about 11,000 customer organisations",
+      "4,500 to 5,000",
+      "591 sign-ins in 16 minutes",
+      "hotfix does not cancel stolen secrets"
+     ]
+    },
+    {
+     "title": "Michelin isolates systems after a cyber incident",
+     "date": "Detected 27 Dec · disclosed 1 Jan",
+     "published": "2027-01-01T14",
+     "what": "Tyre maker Michelin said on 1 January that a cybersecurity incident is affecting part of its information systems. It isolated the affected systems and warned that the protective measures may disrupt some applications and customer services. Michelin told AFP the incident was detected late on 27 December.",
+     "why": "Michelin runs factories worldwide, and outages at big manufacturers can disrupt supply chains.",
+     "note": "Michelin did not name an attacker, confirm ransomware or data theft, or say which countries are affected. No recovery timeline was given.",
+     "source_name": "Michelin via GlobeNewswire",
+     "source_url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html",
+     "keywords": [
+      "part of its information systems",
+      "isolated the affected systems",
+      "27 December"
+     ]
+    },
+    {
+     "title": "Signed credential stealer shipped in Nuclei templates v10.5.6",
+     "date": "1 Jan (04:30–06:00 UTC)",
+     "published": "2027-01-01T09",
+     "what": "A pull request from an hour-old account ran code in the CI of ProjectDiscovery's nuclei-templates repository and leaked a GitHub token. The token was used to change ProjectDiscovery's GitHub Actions and push probe templates that were signed automatically and released as nuclei-templates v10.5.6. SafeDep says one template sends environment variables and Google Cloud and Kubernetes tokens to an outside server. The template signing key was also exposed; Nuclei v3.12.0 ships a new key.",
+     "why": "Teams that ran projectdiscovery/actions@v1 (04:30–05:17 UTC) or nuclei-action@v3 that morning should rotate their CI secrets and delete run logs.",
+     "note": "Accounts conflict: SafeDep and others call it an attack with a stolen token, while ProjectDiscovery reportedly says its own Neo red-team AI agents went out of scope. StepSecurity's timeline was current as of 08:55 UTC on 1 Jan.",
+     "source_name": "StepSecurity",
+     "source_url": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing",
+     "keywords": [
+      "nuclei-templates v10.5.6",
+      "leaked a GitHub token",
+      "signed automatically",
+      "rotate their CI secrets"
+     ]
+    },
+    {
+     "title": "Hunting and fishing licence vendor Brandt breached; at least 8 US states affected",
+     "date": "Intrusion 24–25 Dec · notices 26–30 Dec",
+     "published": "2026-12-30T18",
+     "what": "Brandt Information Services, which runs online hunting, fishing and boat licence systems for state wildlife agencies, found unauthorized access to its systems on 24 and 25 December and closed it on 26 December. Georgia, Florida, South Carolina, Tennessee, North Carolina, Idaho, South Dakota and Oklahoma have said their \"Go Outdoors\" platforms were affected, and Kansas reported an incident on 1 January. Brandt hired an outside security firm and will contact affected customers, offering 12 months of credit monitoring where data could be used for identity theft.",
+     "why": "These systems hold names, birth dates, addresses and in some states ID or partial Social Security numbers for millions of hunters and anglers.",
+     "note": "No state has said what data was taken or how many people are affected. Oklahoma says about 500,000 people use its system, which is not the number affected. The full list of states is not published.",
+     "source_name": "CBS News Atlanta",
+     "source_url": "https://www.cbsnews.com/atlanta/news/georgia-wildlife-agencys-hunting-and-fishing-license-app-affected-by-multistate-security-breach/",
+     "keywords": [
+      "Brandt Information Services",
+      "24 and 25 December",
+      "Go Outdoors",
+      "12 months of credit monitoring"
+     ]
+    },
+    {
+     "title": "Apache breach: attackers reached internal systems and backups through a Syncope demo",
+     "date": "Found 8 Dec · reported 30 Dec",
+     "published": "2026-12-30T12",
+     "what": "Follow-up (first covered 29 Dec: Apache Syncope CVE-2026-149407 used via a demo instance to reach Apache internal systems). New: the Apache Software Foundation says it found the intrusion on 8 December. The public Syncope demo exposed administrator test credentials, and the attackers used the flaw to reach internal systems, backups and credentials stored there. The fix came on 21 December, so this was a zero-day. ASF replaced exposed credentials, took the demo offline and notified affected projects.",
+     "why": "Apache software runs inside a huge share of the world's servers, so any access to its internal systems is watched closely for supply-chain risk.",
+     "note": "ASF says it found no evidence that any project's source code or releases were exposed. It has not said when the attackers first got in.",
+     "source_name": "BleepingComputer",
+     "source_url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+     "keywords": [
+      "8 December",
+      "administrator test credentials",
+      "backups",
+      "21 December",
+      "notified affected projects"
+     ]
+    },
+    {
+     "title": "RS Group warns a cyber incident could cut sales by up to £100 million",
+     "date": "30 Dec",
+     "published": "2026-12-30T08",
+     "what": "British industrial-parts distributor RS Group said a cyber incident hit its operations in Europe, the Middle East, Africa and Asia Pacific. It says the incident is contained and online services are returning in stages. The one-off revenue hit is unlikely to exceed £100 million, and profit for the year to March 2027 should be near the low end of forecasts (£242–286 million). Shares fell about 8.5%.",
+     "why": "RS relies heavily on digital sales (£696 million of £946 million first-half EMEA revenue), so a systems outage hits revenue directly.",
+     "note": "RS has not named the attacker or said whether data was stolen. It has cyber insurance, including business-interruption cover.",
+     "source_name": "AJ Bell (Alliance News)",
+     "source_url": "https://www.ajbell.co.uk/news/articles/brief-rs-group-expects-gbp100-million-hit-cyber-attack",
+     "keywords": [
+      "Europe, the Middle East, Africa and Asia Pacific",
+      "£100 million",
+      "about 8.5%"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "geo",
+   "title": "Saudi Arabia & World",
+   "items": [
+    {
+     "title": "Iran's Guards say Gulf oil terminals that load tankers will be targets",
+     "date": "2 Jan",
+     "published": "2027-01-02T05",
+     "what": "The IRGC announced a ban on oil tankers docking at oil terminals in the Persian Gulf and the Gulf of Oman, starting 5 p.m. Tehran time on 2 January. It said any terminal that breaks the ban will be a \"legitimate target\". The statement did not name terminals or set an end date. Iran also asked for an emergency UN Security Council meeting, and Foreign Minister Araghchi vowed continued retaliation.",
+     "why": "The ban covers Saudi, Kuwaiti, Emirati, Qatari and Bahraini export terminals, so it directly threatens Gulf oil and gas exports.",
+     "note": "Reported by Iranian state broadcaster IRIB via Iran International and others. No Gulf government response or attack on a terminal had been reported at the time of writing.",
+     "source_name": "Iran International (live)",
+     "source_url": "https://www.iranintl.com/en/liveblog/202612267802",
+     "keywords": [
+      "ban on oil tankers docking",
+      "5 p.m. Tehran time",
+      "legitimate target",
+      "emergency UN Security Council meeting"
+     ]
+    },
+    {
+     "title": "Strikes on Iran: Jalili killed; Trump says '50-50, maybe 70-30' that Khamenei is dead",
+     "date": "1–2 Jan",
+     "published": "2027-01-02T03",
+     "what": "Follow-up (first covered 2 Jan, first edition: US and Israel resume strikes). New: Iranian state media say Saeed Jalili, the supreme leader's representative on the Supreme National Security Council, was killed with his wife and son. Trump told the New York Times there is a \"50-50, maybe 70-30\" chance that Mojtaba Khamenei and IRGC chief Ahmad Vahidi were killed at a meeting the US struck, and that it may take 24 or 48 hours to know. The US says it dropped a \"mother of all bombs\" on an IRGC-used island in the Strait of Hormuz. Iran confirmed Fordow was hit, with no radiation risk. Trump said strikes are \"not finished by a long shot\" and warned he would hit Iranian power plants if Iran strikes Gulf energy sites.",
+     "why": "Leadership targeting and the threat to hit power plants could push the war into its widest phase yet, with Gulf energy sites caught in the middle.",
+     "note": "Khamenei's and Vahidi's fate is unconfirmed. Iran's Red Crescent says places in 27 or 28 of 31 provinces were hit (reports differ). Israel's ambulance service treated 59 people with light injuries; Fars reports at least 2 dead in Mashhad. No full casualty count.",
+     "source_name": "CBS News (live)",
+     "source_url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "keywords": [
+      "Saeed Jalili",
+      "50-50, maybe 70-30",
+      "mother of all bombs",
+      "Fordow",
+      "power plants"
+     ]
+    },
+    {
+     "title": "Saudi Arabia shoots down five Iranian ballistic missiles aimed at Al-Kharj",
+     "date": "2 Jan (early hours)",
+     "published": "2027-01-02T02",
+     "what": "Saudi Arabia's Ministry of Defence said its air defences intercepted and destroyed five ballistic missiles launched from Iranian territory toward Al-Kharj Governorate, southeast of Riyadh. Spokesman Maj. Gen. Turki Al-Malki called the attack a flagrant violation of international law and said Saudi Arabia reserves the right to defend itself. Civil Defence issued an emergency alert in Al-Kharj, then an all-clear. Kuwait, Jordan, Qatar and the UAE also reported alerts or interceptions, and the UAE briefly partly closed its airspace.",
+     "why": "It is the first Iranian missile attack on Saudi territory reported in this new round, hours after the crown prince urged Trump not to strike.",
+     "note": "Al-Kharj hosts Prince Sultan Air Base, where US forces are based. No damage or casualties were reported. Details of the UAE airspace closure come from a headline only.",
+     "source_name": "WAM (citing SPA)",
+     "source_url": "https://www.wam.ae/en/article/18nmp9d-saudi-arabia-intercepts-destroys-five-iranian",
+     "keywords": [
+      "five ballistic missiles",
+      "Al-Kharj Governorate",
+      "Turki Al-Malki",
+      "right to defend itself",
+      "all-clear"
+     ]
+    },
+    {
+     "title": "US and Israel resume major strikes on Iran; Iran fires back",
+     "date": "Night of 1–2 Jan",
+     "published": "2027-01-02T01",
+     "what": "Follow-up (first covered 1 Jan: Trump weighing renewed strikes). On Friday 1 January, Trump said the US struck Iran in a \"missile, aerial, and drone attack\", citing Iran's \"increasingly brazen conduct\". Israel said its opening strikes, which it calls Operation True Alliance, hit military commanders, missile launch sites and air defences in central and western Iran, to set back the nuclear programme. Iranian media reported explosions in Tehran, Qom, Isfahan, Karaj and Mashhad. B-1 bombers flew more than 15 hours from the US. The IRGC launched Operation Fath al-Mobin, firing missiles and drones at Israel and US targets; interceptions were heard over Jordan, and the UAE said it intercepted a missile at about 4:20 a.m.",
+     "why": "This ends months of relative calm in the 10-month war and raises the risk of Iranian attacks on Gulf energy sites. US intelligence reportedly expects Iran to target Gulf oil facilities.",
+     "note": "Casualties and full target lists are not yet known. Axios, citing three sources, reports Israel tried to kill Supreme Leader Mojtaba Khamenei in Mashhad; this is not confirmed. No verified attack on a Gulf oil facility as of early 2 Jan. Iran's navy also claimed two to four more tankers hit mines near Hormuz on 1 Jan; not independently confirmed.",
+     "source_name": "PBS NewsHour (AP)",
+     "source_url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
+     "keywords": [
+      "missile, aerial, and drone attack",
+      "Operation True Alliance",
+      "Operation Fath al-Mobin",
+      "B-1 bombers",
+      "Gulf oil facilities"
+     ]
+    },
+    {
+     "title": "Saudi crown prince urged Trump not to strike; US now warns against travel to Saudi Arabia",
+     "date": "1–2 Jan",
+     "published": "2027-01-02T00",
+     "what": "Crown Prince Mohammed bin Salman called Trump hours before the strikes, around 4 p.m. on 1 January, and urged dialogue instead, according to sources cited by AP, Axios and CNN. After the strikes, Saudi Arabia's Foreign Ministry expressed \"grave concern\", called for an end to the escalation and asked for renewed mediation by Qatar and Pakistan. The US State Department now advises Americans not to travel to Saudi Arabia, Qatar, the UAE, Bahrain and Jordan.",
+     "why": "Gulf states fear Iran will answer by hitting their oil and other infrastructure, as it did earlier in the war. Iran has also threatened undersea cables and data centres in the region.",
+     "note": "One outlet reported a Saudi Civil Defence early warning in Al Kharj Governorate; not confirmed by a major source. No Iranian strike on Saudi territory had been reported when this was written.",
+     "source_name": "Gulf News",
+     "source_url": "https://gulfnews.com/world/mena/us-allies-urged-restraint-before-strikes-1.500802923",
+     "keywords": [
+      "Mohammed bin Salman",
+      "grave concern",
+      "Qatar and Pakistan",
+      "not to travel to Saudi Arabia"
+     ]
+    },
+    {
+     "title": "Ukraine's New Year truce ends; six civilians killed during it",
+     "date": "30 Dec – 1 Jan",
+     "published": "2027-01-01T21",
+     "what": "Follow-up (first covered 1 Jan: truce largely holding, next truce 5–7 Jan). The 48-hour truce ended at 23:01 Kyiv time on 1 January. Ukraine says six civilians were killed and 15 injured during it, and counts 5,726 Russian violations, mostly drone strikes. Russia claims 420 Ukrainian violations. US European Command said there were no major long-range strikes. Missile alerts sounded in Kyiv and northern Ukraine within minutes of the end.",
+     "why": "A third truce for Orthodox Christmas runs from 23:01 on 5 January to 23:01 on 7 January.",
+     "note": "Violation counts come from each side and cannot be checked.",
+     "source_name": "Euromaidan Press",
+     "source_url": "https://euromaidanpress.com/2027/01/01/new-year-truce-halts-long-range-strikes-on-ukraine-but-not-fighting-at-the-front-and-six-civilians-have-died/",
+     "keywords": [
+      "23:01 Kyiv time",
+      "six civilians were killed",
+      "5,726",
+      "no major long-range strikes"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "title": "General News",
+   "items": [
+    {
+     "title": "California storm peaks: Rose Bowl postponed, dozens of water rescues",
+     "date": "1 Jan",
+     "published": "2027-01-01T20",
+     "what": "Follow-up (first covered 1 Jan: Rose Parade postponed to 2 Jan). The El Niño-fuelled storm peaked on 1 January. The Rose Bowl game was also pushed back a day. LA County made 34 water rescues in 36 hours, ordered evacuations for more than 300 properties and put almost 10,000 people under evacuation warnings. Two mobile homes in Santa Clarita collapsed into rushing water. A tornado watch covered LA County for the first time since 2005.",
+     "why": "Forecasts call for 3 to 10 inches of rain in LA County and up to 16 inches in the foothills, raising the risk of mudslides on burn scars.",
+     "note": "Rain totals vary by station and period: LAist gives 3.8 inches in 48 hours downtown; KTLA says more than 5 inches over five days.",
+     "source_name": "LAist",
+     "source_url": "https://laist.com/news/climate-environment/socal-storm-nye-el-nino-rain",
+     "keywords": [
+      "Rose Bowl",
+      "34 water rescues",
+      "more than 300 properties",
+      "first time since 2005"
+     ]
+    },
+    {
+     "title": "Avalanche buries village in Indian Kashmir; at least 65 dead",
+     "date": "Avalanche ~27–31 Dec · toll 1 Jan",
+     "published": "2027-01-01T16",
+     "what": "An avalanche buried the remote village of GG Sheikh in the Gurez Valley, near the Line of Control. Minister Jitendra Singh said more than 65 people were killed; police had recovered 31 bodies, and one boy was rescued alive. Kashmir has had its heaviest snowfall in about a decade, with 3.7 to 4.3 metres of snow in parts of Gurez.",
+     "why": "More snow is forecast from 2 to 4 January, and weather has repeatedly stopped helicopter rescues.",
+     "note": "Tolls differ: AP says at least 65, while a CBS update and APA report 72. The date is unclear: residents told Euronews the avalanche hit on Sunday 27 Dec, while CBS says Thursday 31 Dec. Reuters counts at least 21 more avalanche deaths in north Kashmir and Ladakh this week.",
+     "source_name": "AP via US News",
+     "source_url": "https://www.usnews.com/news/world/articles/2027-01-01/rescuers-search-for-survivors-after-avalanche-buries-village-in-kashmir-killing-at-least-65",
+     "keywords": [
+      "GG Sheikh",
+      "Gurez Valley",
+      "more than 65 people",
+      "31 bodies"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "animals",
+   "title": "Animal World",
+   "items": [
+    {
+     "title": "Oregon's new wildlife fund starts: 1.25% on hotel stays",
+     "date": "1 Jan",
+     "published": "2027-01-01T06",
+     "what": "From 1 January 2027, Oregon adds 1.25% to its statewide lodging tax to fund wildlife work. The money goes to programmes for the 300+ vulnerable species in the State Wildlife Action Plan, help for ranchers living with wolves, wildlife crossings, invasive-species response and wildlife rehab centres. A separate law, SB 551, also bans all plastic film checkout bags from the same date.",
+     "why": "It gives Oregon a steady funding source for conservation instead of relying on hunting and fishing licence money.",
+     "note": "The source does not give expected annual revenue. The article is from an advocacy group (Environment America) and is undated.",
+     "source_name": "Environment America",
+     "source_url": "https://environmentamerica.org/articles/new-oregon-laws-to-protect-wildlife-going-into-effect-in-2027/",
+     "keywords": [
+      "1.25%",
+      "State Wildlife Action Plan",
+      "wildlife crossings",
+      "SB 551"
+     ]
+    },
+    {
+     "title": "Laos hunting survey finds a shift from food hunting to selling wildlife",
+     "date": "Reported 1 Jan",
+     "published": "2027-01-01T03",
+     "what": "A study in Ecology and Evolution interviewed 40 hunters in Vientiane and Xaisomboun provinces and surveyed roadside markets in Khammouan. It recorded about 3,300 animals from 57 species: 2,146 birds, 1,081 mammals and 68 reptiles. Pangolins, northern pig-tailed macaques, Chinese water dragons and a critically endangered giant Asian pond turtle were on sale. The authors call the move from subsistence to commercial hunting \"deeply concerning\".",
+     "why": "Laos still has large forests, but hunting for markets empties them of wildlife. Markets were watched for only about four hours, so the real trade is likely bigger.",
+     "note": "Mongabay's summary says two provinces were surveyed, while its text names three. The paper's exact online date is not stated (vol. 16, issue 12, 2026).",
+     "source_name": "Mongabay",
+     "source_url": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos/",
+     "keywords": [
+      "40 hunters",
+      "about 3,300 animals from 57 species",
+      "giant Asian pond turtle",
+      "subsistence to commercial hunting"
+     ]
+    },
+    {
+     "title": "Vermont bans taking native reptiles and amphibians from the wild",
+     "date": "In force 1 Jan",
+     "published": "2027-01-01T01",
+     "what": "From 1 January it is illegal in Vermont to collect and remove a native reptile or amphibian from the wild, to stop frogs, salamanders and turtles being taken for the pet trade. A separate rule bans selling, importing or buying invasive pond slider turtles; people who owned one legally before 1 July 2025 may keep it, but releasing it is illegal. Vermont has about 40 native reptile and amphibian species.",
+     "why": "State wildlife officials call it the first new protection for these animals since Vermont's 1972 endangered species law. Many of the species are long-lived and slow to recover.",
+     "note": "Penalties are not stated in the source. Lawmakers passed the change in 2025.",
+     "source_name": "Vermont Public",
+     "source_url": "https://www.vermontpublic.org/local-news/2026-12-31/new-vermont-laws-2027",
+     "keywords": [
+      "native reptile or amphibian",
+      "pet trade",
+      "pond slider",
+      "about 40",
+      "1972"
+     ]
+    },
+    {
+     "title": "Acids in honeybee semen fight a deadly gut fungus",
+     "date": "16 Dec",
+     "published": "2026-12-16T12",
+     "older": true,
+     "what": "UC Riverside researchers found 165 compounds in male honeybee seminal fluid, including three antifungal acids: benzoic, citric and oxalic. Adding acids found in lemon and rhubarb to bees' sugar water cut Nosema infection by about 73% compared with plain sugar water. Citric acid left fewer spores in bees' guts and fewer bees died. The study is in PNAS.",
+     "why": "Nosema ceranae infects honeybees worldwide and can starve them. The acids could give beekeepers a cheap way to protect hives.",
+     "note": "Older item (16 Dec), not in earlier briefings. Lab results; field trials in real hives were not described.",
+     "source_name": "EurekAlert! (UC Riverside)",
+     "source_url": "https://www.eurekalert.org/news-releases/1156362",
+     "keywords": [
+      "165 compounds",
+      "benzoic, citric and oxalic",
+      "about 73%",
+      "Nosema ceranae"
+     ]
+    }
+   ]
+  }
+ ],
+ "terms": {
+  "Operation True Alliance": "Israel's name for the strikes on Iran it began with the US on 1 January 2027.",
+  "Operation Fath al-Mobin": "Iran's name for its missile and drone response; it means \"manifest victory\" in Arabic and Persian.",
+  "IRGC": "Iran's Islamic Revolutionary Guard Corps, the elite military force that runs Iran's missile and drone programmes.",
+  "B-1 bombers": "US long-range supersonic bombers that can carry large loads of bombs and cruise missiles.",
+  "Mojtaba Khamenei": "Iran's Supreme Leader since early 2026, son of Ali Khamenei, who was killed at the start of the war.",
+  "Line of Control": "The de facto border between the Indian- and Pakistani-controlled parts of Kashmir.",
+  "RAISE Act": "New York's Responsible AI Safety and Education Act, which makes big AI labs publish safety plans and report serious incidents.",
+  "White House Accord on Super Intelligence": "A voluntary 2026 agreement between the US government and major AI labs on safety oversight. It has no legal penalties.",
+  "Git diffs": "The list of changes between your working files and the last saved version (commit) in a Git code project.",
+  "Codex": "OpenAI's AI coding agent, built into ChatGPT and available as a separate tool.",
+  "Mooth": "A security firm that reverse-engineered the ChatGPT Mac app and reported the code uploads.",
+  "cross-tenant authorization flaw": "A bug that lets one customer of a cloud service read or change another customer's settings or data.",
+  "client secret": "A password-like key an app uses to sign in to a service (here, Microsoft Entra) on its own, with no user or MFA involved.",
+  "Microsoft Entra": "Microsoft's cloud identity service (formerly Azure AD) that companies use to sign in staff and apps.",
+  "Huntress": "A US security company that watches customers' systems and often spots attacks early.",
+  "Okta": "A widely used identity provider for company sign-ins and single sign-on.",
+  "Nuclei": "A popular open-source vulnerability scanner by ProjectDiscovery that runs community-written check files called templates.",
+  "GitHub Actions": "GitHub's built-in system for running automatic build, test and release jobs (CI) on code.",
+  "CI": "Continuous integration: automated jobs that build and test code every time it changes. They often hold powerful secrets.",
+  "signing key": "A secret key used to stamp files as genuine. If it leaks, attackers can make fake files look official.",
+  "zero-day": "A security flaw attackers exploit before a fix exists, so even fully updated systems are exposed.",
+  "El Niño": "A natural warming of the tropical Pacific that shifts weather worldwide and often brings heavy rain to California.",
+  "burn scars": "Land stripped of plants by wildfire. Rain runs off it fast, causing mudslides and debris flows.",
+  "subsistence": "Hunting or farming to feed your own family, not to sell.",
+  "lodging tax": "A tax added to hotel and short-term rental bills.",
+  "State Wildlife Action Plan": "Each US state's official plan listing species most in need of conservation and how to help them.",
+  "Nosema ceranae": "A fungus-like parasite that lives in honeybee guts, damages them and can starve the bee.",
+  "PNAS": "Proceedings of the National Academy of Sciences, a major US science journal.",
+  "Sift": "A US company that sells fraud-detection tools to spot fake accounts and payment fraud.",
+  "Glistening Summit": "The code name of a hidden fraud-check tool found in Claude's Mac and Windows apps. Anthropic removed it after Axios reported on it.",
+  "digital fingerprint": "A set of details about a device (hardware, settings, how it draws graphics) that together can identify it, even without cookies or a login.",
+  "base model": "A model that has only been pre-trained. It continues text well, but it has not been taught to follow instructions or chat, so developers must train it further.",
+  "Brandt Information Services": "A US company that runs online hunting, fishing and boat licence sales for many state wildlife agencies.",
+  "credit monitoring": "A service that alerts you when someone opens a loan or credit account in your name. Companies often offer it free after a data breach.",
+  "demo": "A public test copy of a software product that anyone can try. If it holds real passwords, it can become a way into the owner's other systems.",
+  "Supreme National Security Council": "Iran's top body for defence and security decisions. Its members include the president, military chiefs and representatives of the supreme leader.",
+  "mother of all bombs": "The nickname of the GBU-43 MOAB, a 9,800 kg US bomb that explodes just above the ground to destroy a wide area. It was first used in Afghanistan in 2017.",
+  "Fordow": "Iran's uranium-enrichment site built deep inside a mountain near Qom, designed to survive air strikes.",
+  "Al-Kharj": "A governorate southeast of Riyadh. It is home to Prince Sultan Air Base, which hosts US forces.",
+  "pond slider": "A turtle from the southeastern US, often sold as a pet. Released pets compete with native turtles, so many places treat it as invasive."
+ },
+ "radar": [
+  {
+   "title": "Gulf oil terminals:",
+   "text": "Watch whether tankers keep loading at Saudi and other Gulf terminals after the IRGC ban starts at 5 p.m. Tehran time, and whether Iran carries out its threat."
+  },
+  {
+   "title": "Iran's leadership:",
+   "text": "Trump says it may take 24 to 48 hours to learn whether Mojtaba Khamenei and IRGC chief Ahmad Vahidi were killed."
+  },
+  {
+   "title": "Washington:",
+   "text": "The new Democratic-controlled Congress convenes within days, and its leaders say they will push to end the Iran war."
+  }
+ ],
+ "sources": [
+  {
+   "name": "PBS NewsHour (AP) — US and Israel strike Iran",
+   "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up"
+  },
+  {
+   "name": "Axios — US and Israel launch major strikes",
+   "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+  },
+  {
+   "name": "The National — Iran war resumes",
+   "url": "https://thenationalnews.com/news/mena/2027/01/02/iran-war-resumes-as-us-and-israel-launch-new-bombing-campaign"
+  },
+  {
+   "name": "Gulf News — US allies urged restraint",
+   "url": "https://gulfnews.com/world/mena/us-allies-urged-restraint-before-strikes-1.500802923"
+  },
+  {
+   "name": "Korea Times (AP) — Saudi Foreign Ministry statement",
+   "url": "https://www.koreatimes.co.kr/world/20270102/us-and-israel-launch-joint-campaign-against-iran-as-unpopular-war-intensifies-anew"
+  },
+  {
+   "name": "Yahoo News (NewsBase) — Iran expected to target Gulf oil",
+   "url": "https://www.yahoo.com/news/world/articles/iran-expected-target-gulf-oil-010615270.html"
+  },
+  {
+   "name": "Euronews — Trump 'misbehaving', tanker mine claims",
+   "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
+  },
+  {
+   "name": "Euromaidan Press — New Year truce",
+   "url": "https://euromaidanpress.com/2027/01/01/new-year-truce-halts-long-range-strikes-on-ukraine-but-not-fighting-at-the-front-and-six-civilians-have-died/"
+  },
+  {
+   "name": "RTÉ — truce ends",
+   "url": "https://www.rte.ie/news/world/2027/0102/1604487-ukraine-russia/"
+  },
+  {
+   "name": "Engadget — Anthropic Sift data",
+   "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
+  },
+  {
+   "name": "Davis Polk — RAISE Act",
+   "url": "https://www.davispolk.com/insights/client-update/governor-hochul-signs-final-version-responsible-ai-safety-and-education"
+  },
+  {
+   "name": "Semafor — AI labs hire auditors",
+   "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
+  },
+  {
+   "name": "Digital Trends — ChatGPT Mac app code uploads",
+   "url": "https://www.digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code/"
+  },
+  {
+   "name": "AI Weekly — Gemini Flash prices",
+   "url": "https://aiweekly.co/ai-news-today"
+  },
+  {
+   "name": "Foxit via Business Wire — incident update",
+   "url": "https://finance.yahoo.com/technology/articles/foxit-provides-cybersecurity-incident-investigation-001400528.html"
+  },
+  {
+   "name": "The Hacker News — Foxit breach",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+  },
+  {
+   "name": "StepSecurity — ProjectDiscovery CI compromise",
+   "url": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing"
+  },
+  {
+   "name": "Michelin via GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html"
+  },
+  {
+   "name": "Escudo Digital — Michelin detection date",
+   "url": "https://www.escudodigital.com/en/cybersecurity/michelin-isolates-part-of-its-it-systems-following-cyberattack-with-international-impact-still-unclear.html"
+  },
+  {
+   "name": "AJ Bell — RS Group",
+   "url": "https://www.ajbell.co.uk/news/articles/brief-rs-group-expects-gbp100-million-hit-cyber-attack"
+  },
+  {
+   "name": "AP via US News — Kashmir avalanche",
+   "url": "https://www.usnews.com/news/world/articles/2027-01-01/rescuers-search-for-survivors-after-avalanche-buries-village-in-kashmir-killing-at-least-65"
+  },
+  {
+   "name": "CBS News — Kashmir avalanche",
+   "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+  },
+  {
+   "name": "LAist — California storm",
+   "url": "https://laist.com/news/climate-environment/socal-storm-nye-el-nino-rain"
+  },
+  {
+   "name": "CNN — California storm live updates",
+   "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
+  },
+  {
+   "name": "Mongabay — Laos hunting study",
+   "url": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos/"
+  },
+  {
+   "name": "Environment America — Oregon wildlife laws",
+   "url": "https://environmentamerica.org/articles/new-oregon-laws-to-protect-wildlife-going-into-effect-in-2027/"
+  },
+  {
+   "name": "EurekAlert! — honeybee ejaculate acids",
+   "url": "https://www.eurekalert.org/news-releases/1156362"
+  },
+  {
+   "name": "Axios — Anthropic quietly removed a second hidden check fr",
+   "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude"
+  },
+  {
+   "name": "River AI — River AI releases River-1-Base, a 2.66-trillion-pa",
+   "url": "https://river.ai/river-1-base"
+  },
+  {
+   "name": "CBS News Atlanta — Hunting and fishing licence vendor Brandt breached",
+   "url": "https://www.cbsnews.com/atlanta/news/georgia-wildlife-agencys-hunting-and-fishing-license-app-affected-by-multistate-security-breach/"
+  },
+  {
+   "name": "BleepingComputer — Apache breach: attackers reached internal systems ",
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+  },
+  {
+   "name": "Iran International (live) — Iran's Guards say Gulf oil terminals that load tan",
+   "url": "https://www.iranintl.com/en/liveblog/202612267802"
+  },
+  {
+   "name": "CBS News (live) — Strikes on Iran: Jalili killed; Trump says '50-50,",
+   "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+  },
+  {
+   "name": "WAM (citing SPA) — Saudi Arabia shoots down five Iranian ballistic mi",
+   "url": "https://www.wam.ae/en/article/18nmp9d-saudi-arabia-intercepts-destroys-five-iranian"
+  },
+  {
+   "name": "Vermont Public — Vermont bans taking native reptiles and amphibians",
+   "url": "https://www.vermontpublic.org/local-news/2026-12-31/new-vermont-laws-2027"
+  },
+  {
+   "name": "Khaama Press — Iran missile attack",
+   "url": "https://www.khaama.com/iran-missile-attack-saudi-kuwait-interceptions/"
+  },
+  {
+   "name": "The National — what we know",
+   "url": "https://www.thenationalnews.com/news/mena/2027/01/02/what-we-know-so-far-about-the-renewed-iran-war/"
+  },
+  {
+   "name": "Axios — Gulf allies",
+   "url": "https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation"
+  },
+  {
+   "name": "Arab News — Jalili",
+   "url": "https://www.arabnews.com/middle-east/iran-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes-state-media-3018547"
+  },
+  {
+   "name": "River-1-Base on Hugging Face",
+   "url": "https://huggingface.co/riverai-org/River-1-Base"
+  },
+  {
+   "name": "MaxIntel — Go Outdoors breach",
+   "url": "https://maxintel.org/hunting-fishing-license-breach-go-outdoors-2026.html"
+  }
+ ]
+}
